@@ -1,0 +1,53 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import drafts from '../data/kursunlu.json';
+import { localeHref, type Locale } from '../i18n';
+const { locale } = Astro.props as {locale: Locale};
+const c = drafts[locale];
+const labels = {
+ tr: {name:'Kurşunlu Şelalesi Tabiat Parkı',home:'Aspendos rehberine dön',visit:'Ziyareti planlayın',facilities:'Yollar ve olanaklar',transport:'Aspendos ile birleştirmek',map:'Parkın haritasını aç',sources:'Kaynaklar ve fotoğraf',date:'Editoryal kontrol: 1 Aralık 2026',credit:'Fotoğraf: Jiuguang Wang, 16 Eylül 2012. Flickr sürümü; görsel değiştirilmedi.',contact:'Saat, ücret ve açık yollar için giriş görevlilerinden güncel bilgi alın.'},
+ en: {name:'Kurşunlu Waterfall Nature Park',home:'Return to the Aspendos guide',visit:'Plan your visit',facilities:'Paths and facilities',transport:'Combining it with Aspendos',map:'Open the park map',sources:'Sources and photograph',date:'Editorial check: 1 December 2026',credit:'Photo: Jiuguang Wang, 16 September 2012. Flickr rendition; image unmodified.',contact:'Ask entrance staff for current hours, admission fees and open paths.'},
+ de: {name:'Naturpark Kurşunlu-Wasserfall',home:'Zurück zum Aspendos-Reiseführer',visit:'Den Besuch planen',facilities:'Wege und Einrichtungen',transport:'Mit Aspendos verbinden',map:'Parkkarte öffnen',sources:'Quellen und Foto',date:'Redaktionell geprüft: 1. Dezember 2026',credit:'Foto: Jiuguang Wang, 16. September 2012. Flickr-Version; Bild unverändert.',contact:'Aktuelle Zeiten, Eintrittspreise und offene Wege beim Eingangspersonal erfragen.'}
+}[locale];
+const image = '/images/kursunlu-jiuguang-wang.jpg';
+const alt = {tr:'Kurşunlu’da yeşil kayalardan orman içindeki suya dökülen şelale',en:'Waterfall over green rocks into a woodland pool at Kurşunlu',de:'Wasserfall über grüne Felsen in ein Waldbecken bei Kurşunlu'}[locale];
+const schema = [{ '@context':'https://schema.org','@type':'Article',headline:c.title,description:c.description,inLanguage:locale,image:`https://aspendostheater.com${image}`,mainEntityOfPage:`https://aspendostheater.com${c.proposedPath}` }];
+---
+<BaseLayout locale={locale} path={c.proposedPath} title={c.title} description={c.description} ogTitle={c.title} ogDescription={c.description} schema={schema} pageImage={image} pageImageAlt={alt}>
+  <section class="nearby-intro bg-[#28382d] text-white">
+    <div class="shell">
+      <a href={localeHref(locale,'/')} class="text-sm underline">← {labels.home}</a>
+      <p class="mt-8 text-xs font-bold tracking-widest">AKSU · ANTALYA</p>
+      <h1 class="display mt-4 max-w-4xl text-4xl leading-tight md:text-6xl">{labels.name}</h1>
+      <p class="mt-6 max-w-3xl leading-8">{c.intro}</p><p class="mt-4 max-w-3xl leading-8">{c.landscape}</p>
+      <a class="mt-6 inline-block rounded-full border border-white/60 px-5 py-3" href="https://www.google.com/maps?cid=2263249630360251084" target="_blank" rel="noopener noreferrer">{labels.map} ↗</a>
+    </div>
+  </section>
+  <div class="shell grid gap-10 py-14 md:grid-cols-[1fr_1fr] md:items-start">
+    <figure class="stone-card overflow-hidden rounded-2xl p-4">
+      <img src={image} width="499" height="333" alt={alt} class="nearby-photo" />
+      <figcaption class="photo-caption leading-6">{labels.credit} <a href="https://www.flickr.com/photos/jiuguangw/8003016766" class="underline">Flickr</a> · <a href="https://creativecommons.org/licenses/by-sa/2.0/" class="underline">CC BY-SA 2.0</a></figcaption>
+    </figure>
+    <section><p class="eyebrow">{labels.date}</p><h2 class="display mt-4 text-3xl">{labels.visit}</h2><p class="prose-copy mt-5">{c.visitPlan}</p></section>
+  </div>
+  <div class="shell grid gap-8 pb-14 md:grid-cols-2">
+    <section class="stone-card rounded-2xl p-7"><h2 class="display text-3xl">{labels.facilities}</h2><p class="prose-copy mt-5">{c.facilities}</p></section>
+    <section class="stone-card rounded-2xl p-7"><h2 class="display text-3xl">{labels.transport}</h2><p class="prose-copy mt-5">{c.logistics}</p></section>
+  </div>
+  <section class="shell pb-16">
+    <h2 class="display text-3xl">{labels.sources}</h2>
+    <p class="prose-copy mt-4">{labels.contact}</p>
+    <p class="prose-copy mt-4">Kursunlu Şelalesi, 07119 Aksu/Antalya, Türkiye</p>
+    <ul class="mt-5 list-disc space-y-3 pl-6 text-sm leading-7">
+      <li><a class="underline" href="https://www.kulturportali.gov.tr/turkiye/antalya/gezilecekyer/kursunlu-selalesi">Türkiye Kültür Portalı — Kurşunlu Şelalesi</a></li>
+      <li><a class="underline" href="https://bolge6.tarimorman.gov.tr/Menu/31/Tabiat-Parklari">Tarım ve Orman Bakanlığı · 6. Bölge Müdürlüğü — Kurşunlu Şelalesi Tabiat Parkı</a></li>
+      <li><a class="underline" href="https://www.google.com/maps?cid=2263249630360251084">Google Maps — Kurşunlu Waterfall</a></li>
+      <li><a class="underline" href="https://www.flickr.com/photos/jiuguangw/8003016766">Jiuguang Wang — Kursunlu Waterfall, Antalya (2012)</a></li>
+    </ul>
+  </section>
+</BaseLayout>
+<style>
+  .nearby-intro {padding: 50px 0;}
+  .nearby-photo {width:100%;max-width:499px;height:auto;margin-inline:auto;}
+  @media(max-width:767px){.nearby-intro{padding-top:35px;}}
+</style>

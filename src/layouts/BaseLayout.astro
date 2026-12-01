@@ -22,9 +22,11 @@ interface Props {
   ogTitle: string;
   ogDescription: string;
   schema: Record<string, unknown>[];
+  pageImage?: string;
+  pageImageAlt?: string;
 }
 
-const { locale, path = '/', title, description, ogTitle, ogDescription, schema } = Astro.props;
+const { locale, path = '/', title, description, ogTitle, ogDescription, schema, pageImage = PHOTOS.hero, pageImageAlt = getContent(Astro.props.locale).hero.imageAlt } = Astro.props;
 
 const content = getContent(locale);
 const disclosure = {"en": {"title": "Privacy and external resources", "ga": "This site loads Google Analytics when the page opens for navigation statistics. It has no consent settings of its own and does not claim to be tracking-free. Google may receive technical information and use storage as part of its service.", "map": "The embedded map is a separate Google resource. Cloudflare hosting may add a performance beacon independently of Google Analytics; script presence alone does not prove a transmission in your visit.", "cache": "The service worker caches resources and visited pages in this browser for offline use; clear site data in your browser to remove them. We provide no accounts, contact forms, booking or ticket sales. Checked 26 October 2026."}, "tr": {"title": "Gizlilik ve dış kaynaklar", "ga": "Bu site sayfa açıldığında gezinme istatistikleri için Google Analytics yükler. Kendi onay ayarları yoktur; izlemesiz hizmet iddiasında bulunmaz. Google hizmetin işleyişi kapsamında teknik bilgi alabilir ve depolama kullanabilir.", "map": "Gömülü harita ayrı bir Google kaynağıdır. Cloudflare barındırması Google Analytics’ten bağımsız performans beacon’ı ekleyebilir; bir scriptin bulunması o ziyarette veri gönderildiğini tek başına kanıtlamaz.", "cache": "Service worker çevrimdışı kullanım için kaynakları ve ziyaret edilen sayfaları bu tarayıcıda önbelleğe alır; kaldırmak için tarayıcıdaki site verilerini temizleyin. Hesap, iletişim formu, rezervasyon veya bilet satışı sunmuyoruz. Kontrol: 26 Ekim 2026."}, "de": {"title": "Datenschutz und externe Ressourcen", "ga": "Diese Website lädt beim Seitenaufruf Google Analytics für Navigationsstatistiken. Sie hat keine eigene Einwilligungseinstellung und behauptet keine Trackingfreiheit. Google kann technische Informationen erhalten und im Rahmen des Dienstes Speicher verwenden.", "map": "Die eingebettete Karte ist eine getrennte Google-Ressource. Cloudflare-Hosting kann unabhängig von Google Analytics einen Performance-Beacon hinzufügen; ein vorhandenes Script allein beweist keine Übertragung beim Besuch.", "cache": "Der Service Worker speichert Ressourcen und besuchte Seiten im Browser für die Offlinenutzung; zum Entfernen die Website-Daten im Browser löschen. Keine Konten, Kontaktformulare, Buchungen oder Ticketverkäufe. Geprüft: 26. Oktober 2026."}}[locale];
@@ -32,17 +34,18 @@ const site = Astro.site;
 const origin = site ? site.toString().replace(/\/$/, '') : '';
 const canonicalURL = site ? new URL(path, site).toString() : undefined;
 const alternates = hreflangAlternates(path, origin);
-const ogImage = site ? new URL(PHOTOS.hero, site).toString() : undefined;
+const ogImage = site ? new URL(pageImage, site).toString() : undefined;
 const homeHref = localeHref(locale, '/');
 const mobileMenuLabel = { tr: 'Bölümler', en: 'Sections', de: 'Abschnitte' }[locale];
 
+const isHome = path === homeHref;
 const navItems = [
-  { href: `#${sectionIds.history}`, label: content.nav.history },
-  { href: `#${sectionIds.visit}`, label: content.nav.visit },
-  { href: `#${sectionIds.transport}`, label: content.nav.transport },
-  { href: `#${sectionIds.route}`, label: content.nav.route },
-  { href: `#${sectionIds.sources}`, label: content.nav.sources },
-  { href: `#${sectionIds.faq}`, label: content.nav.faq },
+  { href: `${isHome ? '' : homeHref}#${sectionIds.history}`, label: content.nav.history },
+  { href: `${isHome ? '' : homeHref}#${sectionIds.visit}`, label: content.nav.visit },
+  { href: `${isHome ? '' : homeHref}#${sectionIds.transport}`, label: content.nav.transport },
+  { href: `${isHome ? '' : homeHref}#${sectionIds.route}`, label: content.nav.route },
+  { href: `${isHome ? '' : homeHref}#${sectionIds.sources}`, label: content.nav.sources },
+  { href: `${isHome ? '' : homeHref}#${sectionIds.faq}`, label: content.nav.faq },
 ];
 ---
 
@@ -57,7 +60,7 @@ const navItems = [
     <meta name="robots" content="index,follow,max-image-preview:large" />
     {canonicalURL && <link rel="canonical" href={canonicalURL} />}
     {alternates.map((alt) => <link rel="alternate" hreflang={alt.lang} href={alt.href} />)}
-    <link rel="preload" as="image" href={PHOTOS.hero} />
+    <link rel="preload" as="image" href={pageImage} />
     <link rel="manifest" href="/manifest.webmanifest" />
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
@@ -70,7 +73,7 @@ const navItems = [
     <meta property="og:description" content={ogDescription} />
     {canonicalURL && <meta property="og:url" content={canonicalURL} />}
     {ogImage && <meta property="og:image" content={ogImage} />}
-    <meta property="og:image:alt" content={content.hero.imageAlt} />
+    <meta property="og:image:alt" content={pageImageAlt} />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
@@ -99,7 +102,7 @@ const navItems = [
     </script>
   </head>
   <body>
-    <header class="site-header absolute inset-x-0 top-0 z-30 border-b border-white/15 text-white">
+    <header class:list={["site-header inset-x-0 top-0 z-30 border-b border-white/15 text-white", isHome ? "absolute" : "relative bg-[#28382d]"]}>
       <div class="header-inner shell flex h-20 items-center justify-between gap-6">
         <a href={homeHref} aria-label={SITE_NAMES[locale]} class="flex items-center gap-3 no-underline">
           <svg width="48" height="48" viewBox="0 0 64 64" aria-hidden="true">
@@ -117,7 +120,7 @@ const navItems = [
         <nav class="language-switcher flex items-center gap-2 text-xs font-bold" aria-label="Dil">
           {locales.map((code) => (
             <a
-              href={localeHref(code, '/')}
+              href={localeHref(code, path)}
               hreflang={htmlLang[code]}
               aria-current={code === locale ? 'true' : undefined}
               class:list={[
@@ -162,7 +165,7 @@ const navItems = [
           <a href={ATTRACTION.mapsUrl} target="_blank" rel="noopener noreferrer" class="underline decoration-white/20 underline-offset-4">{content.footer.directions}</a>
           <div class="mt-4 flex gap-2 md:justify-end">
             {locales.map((code) => (
-              <a href={localeHref(code, '/')} hreflang={htmlLang[code]} class:list={['rounded-full border px-3 py-1 no-underline', code === locale ? 'border-white bg-white text-[#161410]' : 'border-white/30']}>{localeShort[code]}</a>
+              <a href={localeHref(code, path)} hreflang={htmlLang[code]} class:list={['rounded-full border px-3 py-1 no-underline', code === locale ? 'border-white bg-white text-[#161410]' : 'border-white/30']}>{localeShort[code]}</a>
             ))}
           </div>
         </div>

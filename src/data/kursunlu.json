@@ -1,0 +1,32 @@
+{
+  "tr": {
+    "proposedPath": "/kursunlu-selalesi/",
+    "title": "Kurşunlu Şelalesi: Aspendos gezisine doğa molası",
+    "description": "Aksu'daki bağımsız tabiat parkını Aspendos gezisine eklemek için ulaşım, yürüyüş ve ziyaret planı.",
+    "intro": "Aspendos'taki arkeoloji ziyaretine bir doğa durağı eklemek istiyorsanız, Aksu'daki Kurşunlu Şelalesi Tabiat Parkı farklı bir seçenek sunar. Burası Aspendos ören yerinin bir bölümü değildir; ayrı ulaşım ve ziyaret planı gerekir.",
+    "visitPlan": "Önce parkın o günkü giriş durumunu ve dönüş ulaşımını doğrulayın. Ziyaretçi girişindeki görevlilere açık yürüyüş yollarını sorun; şelale ve seyir alanlarına yalnızca işaretli yollardan gidin. Islak zeminde tutuş sağlayan ayakkabı seçin. Fotoğraf için korkulukları aşmayın, kapalı yollara girmeyin.",
+    "facilities": "Bölge Müdürlüğü yürüyüş yolu, seyir terası, köprüler, piknik masaları ve tuvaletleri listeliyor. Tesislerin o günkü kullanılabilirliğini girişte sorun; parkın tamamı için engelsiz erişim varsaymayın.",
+    "logistics": "Aspendos'tan yürüyüş bağlantısı veya doğrudan toplu taşıma seferi doğrulanmadı. Ayrı bir araç transferi planlayın; taksiyle gidiyorsanız dönüşü de önceden konuşun. Geziyi ancak her iki yerin son giriş saatine yetişebiliyorsanız aynı güne ekleyin. Güncel fiyat ve saatleri işletmeden doğrulayın.",
+    "landscape": "Kültür Portalı, şelalenin yaklaşık 18 metreden döküldüğünü ve iki kilometrelik kanyonda küçük akıntılarla birbirine bağlanan yedi gölet bulunduğunu anlatıyor. Bu kanyon uzunluğu, ziyaretçiye açık yürüyüş yolunun uzunluğu değildir."
+  },
+  "en": {
+    "proposedPath": "/en/kursunlu-selalesi/",
+    "title": "Kurşunlu Waterfall: a nature stop with Aspendos",
+    "description": "Plan a separate nature visit in Aksu alongside Aspendos, with practical advice on transport, paths and admission checks.",
+    "intro": "Kurşunlu Waterfall Nature Park in Aksu offers a nature stop alongside an archaeological visit to Aspendos. It is a separate destination, with its own journey and visit arrangements.",
+    "visitPlan": "Confirm that the park is admitting visitors that day and arrange your return journey first. At the staffed visitor entrance, ask which paths are open. Follow marked paths to the waterfall and viewing areas. Choose shoes with grip for wet surfaces; remain behind barriers when taking photographs and respect closed paths.",
+    "facilities": "The regional authority lists walking paths, a viewing terrace, bridges, picnic tables and toilets. Ask about current availability at the entrance. An accessible entrance does not establish that the entire park is accessible.",
+    "logistics": "A walking connection or direct public transport service from Aspendos has not been verified. Plan a separate vehicle transfer and agree a return pickup if using a taxi. Combine the destinations only after checking both last admission times. Confirm current fees and opening hours with the operator.",
+    "landscape": "The Culture Portal describes an approximately 18-metre waterfall and seven linked pools in a two-kilometre canyon. The canyon length is not a measurement of the visitor walking route."
+  },
+  "de": {
+    "proposedPath": "/de/kursunlu-selalesi/",
+    "title": "Kurşunlu-Wasserfall: Naturausflug zu Aspendos",
+    "description": "Den eigenständigen Naturpark in Aksu mit Aspendos verbinden: Anreise, Wege und Besuchsplanung.",
+    "intro": "Der Naturpark am Kurşunlu-Wasserfall in Aksu ergänzt einen Archäologiebesuch in Aspendos um ein Naturziel. Er gehört nicht zum Ruinengelände von Aspendos und erfordert eine eigene Anreise und Besuchsplanung.",
+    "visitPlan": "Prüfen Sie vorab, ob der Park an Ihrem Besuchstag geöffnet ist, und organisieren Sie die Rückfahrt. Fragen Sie am besetzten Besuchereingang nach den geöffneten Wegen. Folgen Sie den markierten Wegen zu Wasserfall und Aussichtspunkten. Tragen Sie Schuhe mit gutem Halt auf nassem Untergrund. Bleiben Sie beim Fotografieren hinter den Absperrungen und betreten Sie keine gesperrten Wege.",
+    "facilities": "Die Regionalverwaltung führt Wanderwege, eine Aussichtsterrasse, Brücken, Picknicktische und Toiletten auf. Fragen Sie am Eingang nach der aktuellen Verfügbarkeit. Ein barrierefreier Eingang bedeutet nicht, dass alle Parkwege barrierefrei sind.",
+    "logistics": "Eine Fußwegverbindung oder direkte öffentliche Verkehrsverbindung ab Aspendos ist nicht verifiziert. Planen Sie einen gesonderten Fahrzeugtransfer und vereinbaren Sie bei einer Taxifahrt auch die Abholung. Verbinden Sie beide Ziele erst nach Prüfung der jeweiligen letzten Einlasszeit. Aktuelle Preise und Öffnungszeiten beim Betreiber bestätigen lassen.",
+    "landscape": "Das Kulturportal beschreibt einen etwa 18 Meter hohen Wasserfall und sieben verbundene Becken in einem zwei Kilometer langen Canyon. Die Canyonlänge ist keine Angabe zur Länge des Besucherwegs."
+  }
+}

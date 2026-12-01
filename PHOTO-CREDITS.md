@@ -11,3 +11,11 @@ Beş yerel dosya Wikimedia Commons’taki aşağıdaki fotoğrafların web türe
 https://creativecommons.org/licenses/by-sa/3.0/ · https://creativecommons.org/licenses/by-sa/4.0/
 
 Dosseman dış cephe açıklamasındaki eski onarım/kuzey giriş anlatısı bugünkü giriş yönlendirmesi değildir. Su kemeri fotoğrafı tiyatro içi değildir. Eski görüntüler güncel güvenlik, açık alan veya etkinlik düzeni kanıtı sayılmaz.
+
+## Kurşunlu Waterfall
+
+Kursunlu Waterfall, Antalya — Jiuguang Wang, 16 September 2012.
+Source: https://www.flickr.com/photos/jiuguangw/8003016766
+License: CC BY-SA 2.0, https://creativecommons.org/licenses/by-sa/2.0/
+Local file: public/images/kursunlu-jiuguang-wang.jpg (499 × 333 Flickr rendition; bytes unmodified).
+This is a historical photograph, not evidence of current water levels or access.

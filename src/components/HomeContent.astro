@@ -1,4 +1,5 @@
 ---
+import { localeHref } from '../i18n';
 import { ATTRACTION, PHOTOS, PHOTO_DETAILS } from '../data/site';
 import { getContent } from '../content';
 import { sectionIds } from '../i18n';
@@ -177,6 +178,10 @@ const crumbCount = c.crumbs.length;
         ))}
       </div>
     </div>
+    <a class="stone-card mt-8 inline-block rounded-xl p-6 no-underline" href={localeHref(locale, '/kursunlu-selalesi/')}>
+      <strong class="display text-2xl">{ {tr:'Kurşunlu Şelalesi Tabiat Parkı',en:'Kurşunlu Waterfall Nature Park',de:'Naturpark Kurşunlu-Wasserfall'}[locale] }</strong>
+      <span class="mt-2 block text-sm">{ {tr:'Aspendos gezisine ayrı bir doğa durağı ekleyin →',en:'Plan a separate nature stop alongside Aspendos →',de:'Einen eigenen Naturausflug mit Aspendos verbinden →'}[locale] }</span>
+    </a>
     <figure class="mt-12 overflow-hidden rounded-[2rem]">
       <img src={PHOTOS.aqueduct} width={PHOTO_DETAILS[PHOTOS.aqueduct].width} height={PHOTO_DETAILS[PHOTOS.aqueduct].height} alt={c.surroundings.aqueductAlt} class="aspect-[16/7] object-cover" loading="lazy" />
       <figcaption class="photo-caption px-3">{c.surroundings.aqueductCaption}</figcaption><PhotoCredit src={PHOTOS.aqueduct} locale={locale}/>
