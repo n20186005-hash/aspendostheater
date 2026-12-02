@@ -19,3 +19,14 @@ Source: https://www.flickr.com/photos/jiuguangw/8003016766
 License: CC BY-SA 2.0, https://creativecommons.org/licenses/by-sa/2.0/
 Local file: public/images/kursunlu-jiuguang-wang.jpg (499 × 333 Flickr rendition; bytes unmodified).
 This is a historical photograph, not evidence of current water levels or access.
+
+
+## Perge stadium
+
+- File: `/images/perge-stadium-carlos-delgado.jpg`
+- Work: [Perge - Estadio.jpg](https://commons.wikimedia.org/wiki/File:Perge_-_Estadio.jpg), Carlos Delgado, 24 July 2011.
+- Licence: [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+- Original JPEG retained without editing, resizing or recompression. Displayed responsively.
+- SHA-256: `abfae7345d4cead47ce964a3dc32a4a55e074a5b6cca556cfda2f27f9cbf321b`.
+- Shows the stadium, not a ticket entrance or the theatre; historical photograph is not evidence of current access.
+- Visible credit and source/licence links appear beside the photo in every Perge language page.
