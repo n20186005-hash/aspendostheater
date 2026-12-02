@@ -30,3 +30,11 @@ This is a historical photograph, not evidence of current water levels or access.
 - SHA-256: `abfae7345d4cead47ce964a3dc32a4a55e074a5b6cca556cfda2f27f9cbf321b`.
 - Shows the stadium, not a ticket entrance or the theatre; historical photograph is not evidence of current access.
 - Visible credit and source/licence links appear beside the photo in every Perge language page.
+
+## Köprülü Kanyon National Park
+
+- File: `/images/koprulu-kanyon-gokhan-aktas.jpg` (3251 × 2419, original unmodified JPEG).
+- Author: Gokhan aktas 07; photograph date: 24 June 2021.
+- Source: https://commons.wikimedia.org/wiki/File:K%C3%B6pr%C3%BCl%C3%BC_Kanyon_National_Park.jpg
+- Licence: CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+- SHA256: `1feaf6f0be32fa7271b7469a9bd6cfa7b490ac3f3e7cd0c129c3d60ed1d302c8`. No pixel changes; displayed proportionally.

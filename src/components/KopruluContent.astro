@@ -1,0 +1,21 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import content from '../data/koprulu.json';
+import { localeHref, type Locale } from '../i18n';
+const { locale } = Astro.props as { locale: Locale };
+const c = content[locale];
+const path = localeHref(locale, '/koprulu-kanyon/');
+const map = 'https://www.google.com/maps/search/?api=1&query=37.124900%2C31.206700';
+const image = '/images/koprulu-kanyon-gokhan-aktas.jpg';
+const schema = [{ '@context':'https://schema.org', '@type':'Article', headline:c.title, description:c.description, inLanguage:locale, url:new URL(path, Astro.site).href, author:{'@type':'Organization',name:c.by}, about:{'@type':'Park',name:c.name}}];
+---
+<BaseLayout locale={locale} path={path} title={c.title} description={c.description} ogTitle={c.title} ogDescription={c.description} schema={schema} pageImage={image} pageImageAlt={c.alt}>
+  <section class="bg-[#221e19] pt-52 pb-16 text-white"><div class="shell max-w-4xl"><p class="text-sm tracking-widest">MANAVGAT · ANTALYA</p><h1 class="display mt-6 text-4xl sm:text-5xl md:text-7xl">{c.name}</h1><p class="mt-8 max-w-3xl text-lg leading-8">{c.intro}</p><p class="mt-6 text-sm">{c.by} · {c.checked}</p></div></section>
+  <div class="shell max-w-4xl py-16">
+    <figure class="mb-12"><img src={image} width="3251" height="2419" alt={c.alt} /><figcaption class="photo-caption mt-3"><a href="https://commons.wikimedia.org/wiki/File:K%C3%B6pr%C3%BCl%C3%BC_Kanyon_National_Park.jpg">Gokhan aktas 07 · Köprülü Kanyon National Park · 24.06.2021</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · {c.unmodified}</figcaption></figure>
+    {c.sections.map((section)=><section class="mb-14"><h2 class="display text-3xl md:text-4xl">{section.heading}</h2>{section.paragraphs.map(p=><p class="prose-copy mt-5">{p}</p>)}</section>)}
+    <section class="stone-card rounded-2xl p-6"><h2 class="display text-3xl">{c.sourceLabel}</h2><ul class="mt-5 list-disc pl-5 leading-8"><li><a href="https://www.kulturportali.gov.tr/turkiye/antalya/gezilecekyer/koprulu-kanyon-milli-parki">Türkiye Kültür Portalı — Köprülü Kanyon Milli Parkı</a></li><li><a href="https://bolge6.tarimorman.gov.tr/Sayfalar/Detay.aspx?TermId=dcbda54d-586f-4170-8f13-9bd6f4df4eed&amp;TermSetId=2dc961d9-93d6-4f45-b5f5-91797dbbf703&amp;TermStoreId=368e785b-af33-487d-a98d-c11d5495130b&amp;UrlSuffix=17">DKMP 6. Bölge Müdürlüğü — Köprülü Kanyon Milli Parkı</a></li></ul></section>
+    <section class="mt-10"><h2 class="display text-3xl">{c.mapLabel}</h2><p class="prose-copy mt-5">Bozyaka Mahallesi · Manavgat · Antalya</p><p class="prose-copy mt-3">{c.mapNote}</p><a href={map} class="mt-5 inline-block rounded-full border px-6 py-3">{c.mapLabel} ↗</a></section>
+    <a href={localeHref(locale,'/')} class="mt-10 inline-block text-lg underline">{c.backLabel}</a>
+  </div>
+</BaseLayout>
