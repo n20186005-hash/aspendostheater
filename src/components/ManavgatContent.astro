@@ -1,0 +1,21 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import content from '../data/manavgat.json';
+import { localeHref, type Locale } from '../i18n';
+const { locale } = Astro.props as { locale: Locale };
+const c = content[locale];
+const path = localeHref(locale, '/manavgat-selalesi/');
+const map = 'https://www.openstreetmap.org/node/964660111';
+const image = '/images/manavgat-waterfall-pufacz.jpg';
+const schema = [{ '@context':'https://schema.org', '@type':'Article', headline:c.title, description:c.description, inLanguage:locale, url:new URL(path, Astro.site).href, author:{'@type':'Organization',name:c.by}, about:{'@type':'Waterfall',name:c.name}}];
+---
+<BaseLayout locale={locale} path={path} title={c.title} description={c.description} ogTitle={c.title} ogDescription={c.description} schema={schema} pageImage={image} pageImageAlt={c.alt}>
+  <section class="bg-[#221e19] pt-52 pb-16 text-white"><div class="shell max-w-4xl"><p class="text-sm tracking-widest">MANAVGAT · ANTALYA</p><h1 class="display mt-6 text-4xl sm:text-5xl md:text-7xl">{c.name}</h1><p class="mt-8 max-w-3xl text-lg leading-8">{c.intro}</p><p class="mt-6 text-sm">{c.by} · {c.checked}</p></div></section>
+  <div class="shell max-w-4xl py-16">
+    <figure class="mb-12"><img src={image} width="800" height="600" style="width:100%;max-width:800px;height:auto" alt={c.alt} /><figcaption class="photo-caption mt-3"><a href="https://commons.wikimedia.org/wiki/File:Manavgat_Waterfall.jpg">Pufacz · Manavgat Waterfall · 23.06.2003</a> · {c.pd} · {c.unmodified}</figcaption></figure>
+    {c.sections.map((section)=><section class="mb-14"><h2 class="display text-3xl md:text-4xl">{section.heading}</h2>{section.paragraphs.map(p=><p class="prose-copy mt-5">{p}</p>)}</section>)}
+    <section class="stone-card rounded-2xl p-6"><h2 class="display text-3xl">{c.sourceLabel}</h2><ul class="mt-5 list-disc pl-5 leading-8"><li><a href="https://www.manavgat.bel.tr/gezi-rehberi">Manavgat Belediyesi — Gezi Rehberi</a></li><li><a href="https://d25tea7qfcsjlw.cloudfront.net/14370/kicerik/267805/8928.pdf">Manavgat Belediyesi — 2026 Gelir Tarifesi (PDF)</a></li><li><a href="https://www.manavgat.bel.tr/meclis-kararlari/aralik-ayi-meclis-kararlari">Manavgat Belediyesi — 03.12.2024 / 164</a></li><li><a href={map}>OpenStreetMap — Manavgat Waterfall</a></li></ul></section>
+    <section class="mt-10"><h2 class="display text-3xl">{c.mapLabel}</h2><p class="prose-copy mt-5">Sarılar · Manavgat · Antalya</p><p class="prose-copy mt-3">{c.mapNote}</p><a href={map} class="mt-5 inline-block rounded-full border px-6 py-3">{c.mapLabel} ↗</a></section>
+    <a href={localeHref(locale,'/')} class="mt-10 inline-block text-lg underline">{c.backLabel}</a>
+  </div>
+</BaseLayout>

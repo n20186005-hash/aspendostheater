@@ -38,3 +38,12 @@ This is a historical photograph, not evidence of current water levels or access.
 - Source: https://commons.wikimedia.org/wiki/File:K%C3%B6pr%C3%BCl%C3%BC_Kanyon_National_Park.jpg
 - Licence: CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/
 - SHA256: `1feaf6f0be32fa7271b7469a9bd6cfa7b490ac3f3e7cd0c129c3d60ed1d302c8`. No pixel changes; displayed proportionally.
+
+## Manavgat Waterfall
+
+- File: `/images/manavgat-waterfall-pufacz.jpg`, unmodified original800 ×600JPEG.
+- Photographer: Pufacz; date23June2003.
+- Source: https://commons.wikimedia.org/wiki/File:Manavgat_Waterfall.jpg
+- Rights: public-domain release by photographer (PD-self); credit retained.
+- SHA256: `91a8a54c367898bf5df640ede73b1770209d084df012d646adbaa19d5107040e`.
+- Historical view, not evidence of present water conditions/access.
