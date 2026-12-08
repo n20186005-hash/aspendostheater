@@ -24,3 +24,7 @@ export function nearbyHref(locale: Locale, slug?: string) {
 export function mapSearch(place: string, district: string) {
   return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${place}, ${district}, Türkiye`)}`;
 }
+
+export function attractionMap(place: NearbyPlace) {
+  return mapSearch(place.tr.name, `${place.area}, ${place.district}, Antalya`);
+}

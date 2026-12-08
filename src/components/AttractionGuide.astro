@@ -1,15 +1,26 @@
 ---
 import { coastalHref, coastalRoute, coastalStops, coastalConnections } from "../data/coastal-route";
+import coastalDetails from '../data/coastal-guide-details.json';
 import ReviewSnapshot from "./ReviewSnapshot.astro";
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { type Locale } from '../i18n';
 import { visitingNotes } from '../data/nearby-visit';
-import { mapSearch, nearbyHref, nearbyTitles, places, type NearbyPlace } from '../data/nearby';
+import { attractionMap, nearbyHref, nearbyTitles, places, type NearbyPlace } from '../data/nearby';
 
 const { locale, place } = Astro.props as { locale: Locale; place: NearbyPlace };
 const copy = place[locale];
 const address = `${place.area} · ${place.district} · Antalya`;
-const map = mapSearch(place.tr.name, address);
+const map = attractionMap(place);
+const detail = coastalDetails[place.slug as keyof typeof coastalDetails];
+const expanded = detail?.[locale];
+const managementSource = detail && 'managementSource' in detail ? detail.managementSource : place.source;
+const historySource = detail && 'historySource' in detail ? detail.historySource : undefined;
+const detailPhoto = detail && 'photo' in detail ? detail.photo : undefined;
+const sectionWords = {
+  tr: { history: 'Geçmişi ve kıyı düzeni', management: 'Yönetim ve ziyaretçi hizmetleri' },
+  en: { history: 'Background and site layout', management: 'Management and visitor services' },
+  de: { history: 'Geschichte und Gestaltung', management: 'Verwaltung und Besucherservice' },
+}[locale];
 const path = nearbyHref(locale, place.slug);
 const photo = place.photo;
 const image = photo ? `/images/nearby/${place.slug}.webp` : undefined;
@@ -55,7 +66,8 @@ const labels = {
 const notes = visitingNotes(place.slug, place.district, place.kind, locale);
 const hours = notes.hours ?? labels.current;
 const tickets = notes.admission ?? labels.tickets;
-const answers = [address, copy.highlight, copy.route, hours, tickets];
+const faq = labels.questions.map((question, index) => ({ question, answer: [address, copy.highlight, copy.route, hours, tickets][index] }));
+if (expanded) faq.push({ question: expanded.question, answer: expanded.answer });
 const title = `${copy.name} | ${place.district}, Antalya`;
 const schema = [{
   '@context': 'https://schema.org', '@type': 'TouristAttraction',
@@ -82,15 +94,34 @@ const schema = [{
   <div class="shell grid gap-10 py-14 md:grid-cols-2 md:items-start">
     <section>
       <h2 class="display text-3xl">{labels.about}</h2>
-      <p class="prose-copy mt-5">{copy.intro}</p>
-      {place.manager && <p class="prose-copy mt-3"><a class="underline" href={place.source}>{place.manager}</a></p>}
+      {expanded ? (
+        <>
+          <h3 class="display mt-5 text-2xl">{sectionWords.management}</h3>
+          <p class="prose-copy mt-3">{expanded.management}</p>
+          <a class="mt-3 inline-block underline" href={managementSource}>{labels.source} ↗</a>
+          <h3 class="display mt-6 text-2xl">{sectionWords.history}</h3>
+          <p class="prose-copy mt-3">{expanded.history}</p>
+          {historySource && <a class="mt-3 inline-block underline" href={historySource}>{labels.source} ↗</a>}
+        </>
+      ) : (
+        <>
+          <p class="prose-copy mt-5">{copy.intro}</p>
+          {place.manager && <p class="prose-copy mt-3"><a class="underline" href={place.source}>{place.manager}</a></p>}
+        </>
+      )}
       <h2 class="display mt-8 text-3xl">{labels.highlights}</h2>
       <p class="prose-copy mt-5">{copy.highlight}</p>
     </section>
+    <div class="space-y-4">
     {image && photo && <figure class="stone-card overflow-hidden rounded-2xl p-4">
       <img src={image} alt={copy.name} width={photo.width} height={photo.height} class="w-full rounded-xl" />
       <figcaption class="photo-caption mt-3">{copy.name} · <a class="underline" href={photo.url}>{labels.credit}</a></figcaption>
     </figure>}
+    {detailPhoto && <figure class="stone-card overflow-hidden rounded-2xl p-4">
+      <img src={`/images/nearby/${place.slug}-detail.webp`} alt={copy.name} width={detailPhoto.width} height={detailPhoto.height} class="w-full rounded-xl" loading="lazy" />
+      <figcaption class="photo-caption mt-3">{copy.name} · <a class="underline" href={photo?.url}>{labels.credit}</a></figcaption>
+    </figure>}
+    </div>
   </div>
   <div class="shell grid gap-8 pb-14 md:grid-cols-2">
     <section class="stone-card rounded-2xl p-7">
@@ -108,22 +139,22 @@ const schema = [{
     <section class="stone-card rounded-2xl p-7">
       <h2 class="display text-3xl">{labels.visit}</h2>
       <h3 class="display mt-5 text-2xl">{labels.arrival}</h3>
-      <p class="prose-copy mt-2">{labels.transit}</p>
+      <p class="prose-copy mt-2">{expanded?.transport ?? labels.transit}</p>
       <ol class="prose-copy mt-4 list-decimal space-y-2 pl-5">
         {copy.route.split(/(?<=\.) /).map(step => <li>{step}</li>)}
       </ol>
       <h3 class="display mt-6 text-2xl">{labels.rules}</h3><p class="prose-copy mt-2">{notes.prep}</p>
-      <h3 class="display mt-6 text-2xl">{labels.photo}</h3><p class="prose-copy mt-2">{copy.highlight}</p>
+      <h3 class="display mt-6 text-2xl">{labels.photo}</h3><p class="prose-copy mt-2">{expanded?.viewpoint ?? copy.highlight}</p>
       <h3 class="display mt-6 text-2xl">{labels.stay}</h3><p class="prose-copy mt-2">{notes.stay}</p>
     </section>
   </div>
   <section class="shell pb-12">
     <h2 class="display text-3xl">{labels.faq}</h2>
     <div class="mt-5 space-y-3">
-      {labels.questions.map((question, index) => (
+      {faq.map(({ question, answer }) => (
         <details class="stone-card rounded-xl p-4">
           <summary class="cursor-pointer font-semibold">{question}</summary>
-          <p class="prose-copy mt-2">{answers[index]}</p>
+          <p class="prose-copy mt-2">{answer}</p>
         </details>
       ))}
     </div>
