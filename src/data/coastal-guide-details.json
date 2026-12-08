@@ -6,7 +6,21 @@
       "transport": "Araçla Belek merkezinden İleribaşı yönüne gidin ve Günübirlik Caddesi No. 8’i hedefleyin. Taksiyle geliyorsanız dönüş için aynı girişi kaydedin.",
       "viewpoint": "Gölgeliklerin açık kenarından kum çizgisini denize doğru çapraz kadraja alın. Tesisin düzenini göstermek için gölgeliği ön planda bırakın.",
       "question": "Hangi girişi kullanmalıyım?",
-      "answer": "Günübirlik Caddesi No. 8’deki Bakanlık tesisini seçin. Plaja inmeden önce duş ve soyunma bölümünü girişte belirleyin."
+      "answer": "Günübirlik Caddesi No. 8’deki Bakanlık tesisini seçin. Plaja inmeden önce duş ve soyunma bölümünü girişte belirleyin.",
+      "tagline": "İleribaşı’nda kumlu kıyı ve gölgeli dinlenme alanları",
+      "tips": "Önce girişte buluşma yerinizi belirleyin. Kıyıda yürüyüşü kısa tutmak isterseniz gölgeliklerin önündeki açık bölüme inip aynı geçitten dönün.",
+      "facilities": "Gölgelikler, duş, soyunma alanı, restoran ve otopark.",
+      "admission": "Yaya girişi ücretsiz. Otopark ve kiralık plaj ekipmanının tarifesini tesis girişinde okuyun.",
+      "extraFaq": [
+        {
+          "question": "Sadece kıyıda yürümek için şezlong gerekir mi?",
+          "answer": "Yaya girişini kullanıp açık kıyı bölümünde yürüyün. Şezlong kiralama isteğe bağlıdır."
+        },
+        {
+          "question": "Yürüyüşten sonra nerede buluşalım?",
+          "answer": "Günübirlik Caddesi’ndeki tesis girişini seçin. Benzer isimli otel girişlerinin bulunduğu kıyıda grubunuza aynı harita bağlantısını gönderin."
+        }
+      ]
     },
     "en": {
       "management": "TURAŞ runs the ministry’s Belek day-use beach facility and its visitor services.",
@@ -14,7 +28,21 @@
       "transport": "From central Belek drive toward İleribaşı and set Günübirlik Caddesi No. 8 as the destination. If arriving by taxi, save the same entrance for pickup.",
       "viewpoint": "From the open side of the shade structure, shoot diagonally across the sand toward the sea. Include the shelter in the foreground to show the layout.",
       "question": "Which entrance should I use?",
-      "answer": "Choose the ministry facility at Günübirlik Caddesi No. 8. Locate the showers and changing area before heading to the sand."
+      "answer": "Choose the ministry facility at Günübirlik Caddesi No. 8. Locate the showers and changing area before heading to the sand.",
+      "tagline": "Sandy shoreline and shaded rest areas in İleribaşı",
+      "tips": "Pick a meeting point at the entrance. For a short walk, go down to the open shore in front of the shelters and return along the same approach.",
+      "facilities": "Shade structures, showers, changing area, restaurant and parking.",
+      "admission": "Pedestrian entry is free. Check the posted rates for parking and beach equipment at the entrance.",
+      "extraFaq": [
+        {
+          "question": "Do I need a sunbed to walk along the shore?",
+          "answer": "Use the pedestrian entrance and walk along the open shore. Sunbed rental is optional."
+        },
+        {
+          "question": "Where should we meet after the walk?",
+          "answer": "Meet at the facility entrance on Günübirlik Caddesi. Share the same map link with your group since hotel entrances along the coast can have similar names."
+        }
+      ]
     },
     "de": {
       "management": "TURAŞ betreibt die Tagesstrandanlage des Ministeriums in Belek und betreut deren Besucherangebote.",
@@ -22,7 +50,21 @@
       "transport": "Fahren Sie vom Zentrum von Belek Richtung İleribaşı zur Günübirlik Caddesi Nr. 8. Speichern Sie bei einer Taxifahrt denselben Eingang als Abholpunkt.",
       "viewpoint": "Fotografieren Sie von der offenen Seite des Schattendachs schräg über den Sand zum Meer. Nehmen Sie das Dach in den Vordergrund, um die Anlage zu zeigen.",
       "question": "Welchen Eingang nehme ich?",
-      "answer": "Wählen Sie die Anlage des Ministeriums an der Günübirlik Caddesi Nr. 8. Orientieren Sie sich vor dem Strandgang bei Duschen und Umkleiden."
+      "answer": "Wählen Sie die Anlage des Ministeriums an der Günübirlik Caddesi Nr. 8. Orientieren Sie sich vor dem Strandgang bei Duschen und Umkleiden.",
+      "tagline": "Sandküste und schattige Ruheplätze in İleribaşı",
+      "tips": "Vereinbaren Sie am Eingang einen Treffpunkt. Für einen kurzen Spaziergang gehen Sie zum offenen Ufer vor den Schattendächern und kehren über denselben Zugang zurück.",
+      "facilities": "Schattendächer, Duschen, Umkleidebereich, Restaurant und Parkplatz.",
+      "admission": "Der Eintritt zu Fuß ist kostenlos. Die Preise für Parken und Strandausrüstung stehen am Eingang.",
+      "extraFaq": [
+        {
+          "question": "Brauche ich für einen Küstenspaziergang eine Liege?",
+          "answer": "Nutzen Sie den Fußgängereingang und den offenen Uferabschnitt. Eine Liege zu mieten ist freiwillig."
+        },
+        {
+          "question": "Wo treffen wir uns nach dem Spaziergang?",
+          "answer": "Treffen Sie sich am Eingang an der Günübirlik Caddesi. Teilen Sie denselben Kartenlink mit Ihrer Gruppe, da Hoteleingänge an der Küste ähnliche Namen haben können."
+        }
+      ]
     },
     "photo": {
       "width": 1024,
@@ -36,7 +78,21 @@
       "transport": "Boğazkent Mahallesi’nde belediye halk plajı tabelasını takip edin. Tekerlekli sandalye veya bebek arabasıyla geliyorsanız rampadan başlayıp kum şeridinden önce dönüş noktanızı seçin.",
       "viewpoint": "Giriş yolunun kıyıya açıldığı yerde geriye bakarak yeşil alanı ve yürüyüş hattını birlikte kadraja alın. Kumdaki işaretli yuvalara yaklaşmayın.",
       "question": "Rampa doğrudan suya ulaşıyor mu?",
-      "answer": "TÜRÇEV giriş rampasını ve erişilebilir tuvaleti listeler. Denize küpeşteli rampa listelenmediğinden denize giriş planını görevliyle konuşun."
+      "answer": "TÜRÇEV giriş rampasını ve erişilebilir tuvaleti listeler. Denize küpeşteli rampa listelenmediğinden denize giriş planını görevliyle konuşun.",
+      "tagline": "Kum ve çakıl kıyısı, rampalı giriş ve kaplumbağa yuvalama alanı",
+      "tips": "Önce rampanın plaja ulaştığı noktaya bakın. Yüzmek yerine yürüyüş yapacaksanız geniş açık bölümü seçin ve kumdaki yuva işaretlerinden uzak durun.",
+      "facilities": "Kum ve çakıl zemin, giriş rampası ve erişilebilir tuvalet.",
+      "admission": "Halk plajına giriş ücretsiz. Belediye tesisindeki kiralık ekipman ve yeme içme hizmetlerinin fiyatlarını girişteki tarifeden öğrenin.",
+      "extraFaq": [
+        {
+          "question": "Buradan kuş gözlem alanına sahilden geçilir mi?",
+          "answer": "Kuş gözlemi için Sahil Caddesi çevresindeki ayrı harita hedefini kullanın. Açık kamusal yoldan yaklaşın ve yuvalama şeridini kestirme olarak kullanmayın."
+        },
+        {
+          "question": "Denize girmek için hangi ayakkabı uygun?",
+          "answer": "Su kenarında kumla çakıl birbirine karışır. Çakılda rahat yürümek için deniz ayakkabısı getirin."
+        }
+      ]
     },
     "en": {
       "management": "Serik Municipality oversees the public beach facilities and seasonal preparations in Boğazkent. TÜRÇEV publishes the beach’s Blue Flag record.",
@@ -44,7 +100,21 @@
       "transport": "Follow the municipal public beach signs in Boğazkent. With a wheelchair or stroller, start at the ramp and choose a turnaround point before the sand.",
       "viewpoint": "Where the access path opens onto the coast, look back to frame the landscaped area and walkway. Give marked nests on the sand a wide berth.",
       "question": "Does the ramp lead directly into the water?",
-      "answer": "TÜRÇEV lists an access ramp and an accessible toilet. Ask staff about entering the sea if you need assistance or a handrail."
+      "answer": "TÜRÇEV lists an access ramp and an accessible toilet. Ask staff about entering the sea if you need assistance or a handrail.",
+      "tagline": "Sand and pebble shore, ramped access and turtle nesting habitat",
+      "tips": "Start by locating where the access ramp reaches the beach. For a walk, choose the broad open stretch and give any nest markers on the sand a wide berth.",
+      "facilities": "Sand and pebbles, access ramp and accessible toilet.",
+      "admission": "Public beach admission is free. Check the facility’s posted prices for rentals and food.",
+      "extraFaq": [
+        {
+          "question": "Can I reach the birdwatching area along the beach?",
+          "answer": "Use the separate birdwatching map pin around Sahil Caddesi. Approach on open public roads and leave the nesting strip undisturbed."
+        },
+        {
+          "question": "Which footwear works for entering the sea?",
+          "answer": "Sand and pebbles mix at the waterline. Bring water shoes if you prefer more grip and comfort on pebbles."
+        }
+      ]
     },
     "de": {
       "management": "Die Gemeinde Serik betreut die Besucheranlage und die Saisonvorbereitungen in Boğazkent. TÜRÇEV veröffentlicht den Eintrag zur Blauen Flagge.",
@@ -52,7 +122,21 @@
       "transport": "Folgen Sie in Boğazkent den Schildern zum Gemeindestrand. Mit Rollstuhl oder Kinderwagen beginnen Sie an der Rampe und wählen vor dem Sand einen Wendepunkt.",
       "viewpoint": "Blicken Sie am Übergang vom Zugangsweg zum Strand zurück, um Grünfläche und Weg zusammen aufzunehmen. Halten Sie Abstand zu markierten Nestern im Sand.",
       "question": "Führt die Rampe direkt ins Wasser?",
-      "answer": "TÜRÇEV nennt eine Zugangsrampe und eine barrierefreie Toilette. Fragen Sie das Personal nach dem Einstieg ins Meer, wenn Sie Hilfe oder ein Geländer benötigen."
+      "answer": "TÜRÇEV nennt eine Zugangsrampe und eine barrierefreie Toilette. Fragen Sie das Personal nach dem Einstieg ins Meer, wenn Sie Hilfe oder ein Geländer benötigen.",
+      "tagline": "Sand- und Kiesufer mit Rampe und Nistgebiet für Meeresschildkröten",
+      "tips": "Schauen Sie zuerst, wo die Rampe den Strand erreicht. Wählen Sie zum Spazieren den breiten offenen Abschnitt und halten Sie Abstand zu Nestmarkierungen.",
+      "facilities": "Sand- und Kiesstrand, Zugangsrampe und barrierefreie Toilette.",
+      "admission": "Der Eintritt zum öffentlichen Strand ist kostenlos. Preise für Ausrüstung und Gastronomie stehen an der Anlage.",
+      "extraFaq": [
+        {
+          "question": "Erreiche ich das Vogelbeobachtungsgebiet über den Strand?",
+          "answer": "Nutzen Sie den eigenen Kartenpunkt für die Vogelbeobachtung an der Sahil Caddesi. Gehen Sie über öffentliche Wege und meiden Sie den Niststreifen als Abkürzung."
+        },
+        {
+          "question": "Welche Schuhe eignen sich für den Einstieg ins Meer?",
+          "answer": "An der Wasserlinie mischen sich Sand und Kies. Badeschuhe bieten auf Kies mehr Halt und Komfort."
+        }
+      ]
     },
     "photo": {
       "width": 1024,
@@ -66,7 +150,21 @@
       "transport": "Boğazkent merkezinden Sahil Caddesi çevresine ulaşın. Aracı uygun yerde bırakıp açık kamusal yoldan gözlem yapın, özel geçitleri ve istasyon girişini boş bırakın.",
       "viewpoint": "Uzaktan açık suyla sazın birleştiği çizgiyi tarayın. Habitat fotoğrafında suyu ön plana alın ve kuşlar için teleobjektif kullanın.",
       "question": "Halkalama etkinliğine katılabilir miyim?",
-      "answer": "Düzenlenen ziyaretler için Kuçeder’in duyurularını izleyin. Kendi başınıza gözlem için açık kamusal yolda kalın."
+      "answer": "Düzenlenen ziyaretler için Kuçeder’in duyurularını izleyin. Kendi başınıza gözlem için açık kamusal yolda kalın.",
+      "tagline": "Köprüçay kıyısında sazlık ve göçmen kuş gözlemi",
+      "tips": "Dürbünle su yüzeyini ve saz kenarını ayrı ayrı tarayın. Sessiz bir noktada bekleyin ve gözlem için açık kamusal yolda kalın.",
+      "facilities": "Sazlık, açık su ve kıyı çalılığı. Araştırma istasyonu ayrı bir çalışma alanıdır.",
+      "admission": "Kamusal yoldan dışarıdan gözlem için tesis bileti gerekmez. Düzenlenen istasyon ziyaretleri için Kuçeder’in etkinlik koşullarına bakın.",
+      "extraFaq": [
+        {
+          "question": "Ziyaret için ne getirmeliyim?",
+          "answer": "Dürbün, su ve güneş koruması alın. Kuş fotoğraflarında mesafeyi korumak için teleobjektif kullanın."
+        },
+        {
+          "question": "Kuşları görmek için sazlığa girmeli miyim?",
+          "answer": "Sazlığın dışındaki açık kamusal yolda durun. Kuşlar saz çizgisine yaklaştığında dürbünle takip edin."
+        }
+      ]
     },
     "en": {
       "management": "Research at the bird-ringing station operates under a protocol between the regional DKMP office, Alanya Alaaddin Keykubat University and Serik Municipality. That remit covers the research station.",
@@ -74,7 +172,21 @@
       "transport": "Approach Sahil Caddesi from central Boğazkent. Park where permitted and observe from an open public road, keeping private and station entrances clear.",
       "viewpoint": "Scan the line between reeds and open water from a distance. Include water in the foreground of habitat shots and use a long lens for birds.",
       "question": "Can I join a bird-ringing session?",
-      "answer": "Check Kuçeder’s notices for organized visits. For independent birdwatching, stay on open public roads."
+      "answer": "Check Kuçeder’s notices for organized visits. For independent birdwatching, stay on open public roads.",
+      "tagline": "Reedbeds and migrant birds along the Köprüçay",
+      "tips": "Scan the water and the reed edge separately with binoculars. Wait quietly from an open public road.",
+      "facilities": "Reedbeds, open water and riverside scrub. The research station is a separate working area.",
+      "admission": "Viewing from the public road requires no facility ticket. Check Kuçeder’s event terms for organized station visits.",
+      "extraFaq": [
+        {
+          "question": "What should I bring?",
+          "answer": "Bring binoculars, water and sun protection. A long lens lets you photograph birds while keeping your distance."
+        },
+        {
+          "question": "Should I enter the reeds to see birds?",
+          "answer": "Stay on the public road outside the reeds. Follow the birds with binoculars as they approach the reed edge."
+        }
+      ]
     },
     "de": {
       "management": "Die Forschung an der Vogelberingungsstation erfolgt auf Grundlage einer Vereinbarung zwischen der regionalen DKMP-Stelle, der Alanya-Alaaddin-Keykubat-Universität und der Gemeinde Serik. Die Zuständigkeit bezieht sich auf die Forschungsstation.",
@@ -82,7 +194,21 @@
       "transport": "Fahren Sie vom Zentrum von Boğazkent in die Umgebung der Sahil Caddesi. Parken Sie erlaubt und beobachten Sie vom öffentlichen Weg aus. Halten Sie Zufahrten und den Stationseingang frei.",
       "viewpoint": "Suchen Sie aus der Distanz die Grenze zwischen Schilf und offenem Wasser ab. Nehmen Sie Wasser in den Vordergrund und verwenden Sie für Vögel ein Teleobjektiv.",
       "question": "Kann ich bei einer Beringung dabei sein?",
-      "answer": "Achten Sie auf die Hinweise von Kuçeder zu organisierten Besuchen. Bleiben Sie bei eigener Beobachtung auf offenen öffentlichen Wegen."
+      "answer": "Achten Sie auf die Hinweise von Kuçeder zu organisierten Besuchen. Bleiben Sie bei eigener Beobachtung auf offenen öffentlichen Wegen.",
+      "tagline": "Schilf und Zugvögel am Köprüçay",
+      "tips": "Suchen Sie Wasserfläche und Schilfrand getrennt mit dem Fernglas ab. Warten Sie ruhig an einem offenen öffentlichen Weg.",
+      "facilities": "Schilf, offenes Wasser und Ufergebüsch. Die Forschungsstation ist ein eigener Arbeitsbereich.",
+      "admission": "Für die Beobachtung vom öffentlichen Weg ist kein Anlagenticket erforderlich. Für organisierte Besuche gelten die Hinweise von Kuçeder.",
+      "extraFaq": [
+        {
+          "question": "Was sollte ich mitbringen?",
+          "answer": "Nehmen Sie Fernglas, Wasser und Sonnenschutz mit. Ein Teleobjektiv ermöglicht Vogelfotos aus Abstand."
+        },
+        {
+          "question": "Sollte ich zur Vogelbeobachtung ins Schilf gehen?",
+          "answer": "Bleiben Sie auf dem öffentlichen Weg außerhalb des Schilfs. Beobachten Sie die Vögel mit dem Fernglas, wenn sie sich dem Schilfrand nähern."
+        }
+      ]
     },
     "managementSource": "https://www.tarimorman.gov.tr/DKMP/Belgeler/AV%20Y%C3%96NET%C4%B0M%C4%B0%20DA%C4%B0RES%C4%B0/Halkalama%20Raporu%202024.pdf#page=15"
   },
@@ -93,7 +219,21 @@
       "transport": "D400’den Gündoğdu yönüne dönün ve haritada belediye plajını seçin. Girişe ulaştığınızda şezlong kiralama ve otopark koşullarını panodan okuyun.",
       "viewpoint": "Şemsiye sıralarını arkanızda bırakıp kıyıyı eğik açıdan çekin. Tesis girişini belgelemek için açık geçişi yandan kadraja alın.",
       "question": "Kısa plaj molasında hangi olanaklar var?",
-      "answer": "Belediye duş, tuvalet, soyunma kabini ve otopark listeler. Plaj hizmetlerini kullanmadan önce girişteki tarifeyi okuyun."
+      "answer": "Belediye duş, tuvalet, soyunma kabini ve otopark listeler. Plaj hizmetlerini kullanmadan önce girişteki tarifeyi okuyun.",
+      "tagline": "Manavgat’ın batısında belediye işletmeli kum plaj",
+      "tips": "Yol molası için önce duş ve soyunma bölümünün yerini görün. Suya inen geçişi açık bırakıp yürüyüşü kıyı boyunca yapın.",
+      "facilities": "İnce kum, duş, tuvalet, soyunma kabini, şezlong ve otopark.",
+      "admission": "Şezlong, şemsiye ve otopark kullanımını girişte belediyenin yayımladığı tarifeden kontrol edin.",
+      "extraFaq": [
+        {
+          "question": "Otelde kalmadan hangi girişi kullanırım?",
+          "answer": "Haritada Manavgat Belediyesi Gündoğdu Halk Plajı’nı seçin ve belediye girişini kullanın."
+        },
+        {
+          "question": "Side’ye devam etmek için hangi yolu kullanayım?",
+          "answer": "Gündoğdu kavşağından D400’e dönüp doğuya ilerleyin. Side Antik Kenti için güzergâhı ayrı başlatın."
+        }
+      ]
     },
     "en": {
       "management": "Manavgat Municipality opened Gündoğdu Public Beach and took responsibility for the facility’s daily upkeep and cleaning.",
@@ -101,7 +241,21 @@
       "transport": "Turn off the D400 for Gündoğdu and choose the municipal beach on the map. At the entrance, read the board for sunbed hire and parking terms.",
       "viewpoint": "Shoot obliquely along the shoreline with the umbrella rows behind you. To show the entrance, frame the open access path from the side.",
       "question": "What facilities are available for a short beach stop?",
-      "answer": "The municipality lists showers, toilets, changing cabins and parking. Read the posted tariff before using beach services."
+      "answer": "The municipality lists showers, toilets, changing cabins and parking. Read the posted tariff before using beach services.",
+      "tagline": "Municipal sandy beach west of Manavgat",
+      "tips": "For a coastal stop, locate the showers and changing area first. Keep the main beach approach clear and walk along the shore.",
+      "facilities": "Fine sand, showers, toilets, changing cabins, sunbeds and parking.",
+      "admission": "Use the municipal tariff at the entrance to check sunbed, parasol and parking charges.",
+      "extraFaq": [
+        {
+          "question": "Which entrance should I use without a hotel booking?",
+          "answer": "Select Manavgat Municipality’s Gündoğdu Public Beach on the map and use the municipal entrance."
+        },
+        {
+          "question": "Which way should I continue to Side?",
+          "answer": "Return to the D400 at the Gündoğdu junction and continue east. Start separate navigation for Side Ancient City."
+        }
+      ]
     },
     "de": {
       "management": "Die Gemeinde Manavgat eröffnete den öffentlichen Strand von Gündoğdu und übernahm die tägliche Pflege und Reinigung der Anlage.",
@@ -109,7 +263,21 @@
       "transport": "Biegen Sie von der D400 Richtung Gündoğdu ab und wählen Sie auf der Karte den Gemeindestrand. Am Eingang finden Sie Hinweise zu Liegenmiete und Parken.",
       "viewpoint": "Fotografieren Sie schräg entlang des Ufers mit den Schirmreihen im Rücken. Für ein Foto des Eingangs nehmen Sie den freien Zugangsweg seitlich auf.",
       "question": "Welche Einrichtungen gibt es für einen kurzen Strandhalt?",
-      "answer": "Die Gemeinde nennt Duschen, Toiletten, Umkleiden und Parkplätze. Lesen Sie die ausgehängten Preise, bevor Sie Leistungen nutzen."
+      "answer": "Die Gemeinde nennt Duschen, Toiletten, Umkleiden und Parkplätze. Lesen Sie die ausgehängten Preise, bevor Sie Leistungen nutzen.",
+      "tagline": "Gemeindestrand mit Sand westlich von Manavgat",
+      "tips": "Suchen Sie für einen kurzen Küstenhalt zuerst Duschen und Umkleiden. Halten Sie den Strandzugang frei und gehen Sie am Ufer entlang.",
+      "facilities": "Feiner Sand, Duschen, Toiletten, Umkleiden, Liegen und Parkplätze.",
+      "admission": "Informieren Sie sich am Eingang anhand der Gemeindetarife über Liegen, Sonnenschirme und Parken.",
+      "extraFaq": [
+        {
+          "question": "Welchen Eingang nehme ich ohne Hotelbuchung?",
+          "answer": "Wählen Sie auf der Karte den öffentlichen Gemeindestrand Gündoğdu und nutzen Sie dessen Eingang."
+        },
+        {
+          "question": "Wie fahre ich weiter nach Side?",
+          "answer": "Fahren Sie an der Anschlussstelle Gündoğdu auf die D400 zurück und weiter nach Osten. Starten Sie für die antike Stadt Side eine eigene Navigation."
+        }
+      ]
     }
   },
   "sorgun-halk-plaji": {
@@ -119,7 +287,21 @@
       "transport": "Manavgat yönünden Sorgun–Titreyengöl bağlantısını izleyin. Acısu Caddesi No. 27’yi hedefleyin ve göle yürümek istiyorsanız plajdan çıktıktan sonra ayrı göl girişine yönelin.",
       "viewpoint": "Kıyıdan tesis yönüne bakarak kum ile arka taraftaki ağaç çizgisini tek karede gösterin. Denizi çekmek için yürüyüş hattından kıyıya açılan geniş noktayı seçin.",
       "question": "Göl gezisi için hangi harita hedefini seçmeliyim?",
-      "answer": "Göl için Titreyengöl’ü, denize giriş için Acısu Caddesi’ndeki Sorgun Halk Plajı’nı seçin. İki durak için ayrı giriş kullanılır."
+      "answer": "Göl için Titreyengöl’ü, denize giriş için Acısu Caddesi’ndeki Sorgun Halk Plajı’nı seçin. İki durak için ayrı giriş kullanılır.",
+      "tagline": "Sorgun’da orman kuşağı ile Akdeniz arasında halk plajı",
+      "tips": "Araçtan indikten sonra soyunma kabinlerinin yerini belirleyin. Kıyı yürüyüşünü göl gezisine bağlamak için dönüşte aynı çıkışı kullanın.",
+      "facilities": "Duş, erişilebilir kabin ve tuvalet, çocuk parkı ve otopark.",
+      "admission": "Bakanlık plajına yaya girişi ücretsiz. Kiralık ekipman ve yiyecek içecek ücretlerini tesis tarifesinde inceleyin.",
+      "extraFaq": [
+        {
+          "question": "Kabin ve tuvalet için nereden girmeliyim?",
+          "answer": "Acısu Caddesi No. 27’deki Bakanlık girişini kullanın. Kabinler ve tuvaletler tesis hizmetleri arasında yer alır."
+        },
+        {
+          "question": "Günün sonunda plaja uğramak için hangi saati esas alayım?",
+          "answer": "Tesisin yayımladığı kapanış saati 18.00. Geliş saatinizi plajdan dönüşü de hesaba katarak seçin."
+        }
+      ]
     },
     "en": {
       "management": "TURAŞ runs the ministry’s public beach facility and visitor services at Acısu Caddesi No. 27.",
@@ -127,7 +309,21 @@
       "transport": "Follow the Sorgun–Titreyengöl road from Manavgat. Set Acısu Caddesi No. 27 as your destination. For a lakeside walk, leave the beach facility and use the separate lake access.",
       "viewpoint": "Look back from the shore to frame the sand and the tree line behind the facility. For a sea view, choose a broad point where the walkway opens onto the beach.",
       "question": "Which map destination should I use for the lakeside walk?",
-      "answer": "Choose Titreyengöl for the lake and Sorgun Public Beach on Acısu Caddesi for the sea. The two stops use separate entrances."
+      "answer": "Choose Titreyengöl for the lake and Sorgun Public Beach on Acısu Caddesi for the sea. The two stops use separate entrances.",
+      "tagline": "Public beach between the pine belt and the Mediterranean",
+      "tips": "Locate the changing cabins as you arrive. Use the same exit after the beach walk before continuing separately to the lake.",
+      "facilities": "Showers, accessible changing cabin and toilet, playground and parking.",
+      "admission": "Pedestrian entry to the ministry beach is free. Check the facility tariff for rentals and food.",
+      "extraFaq": [
+        {
+          "question": "Where do I enter for the changing cabins and toilets?",
+          "answer": "Enter through the ministry facility at Acısu Caddesi No. 27. Changing cabins and toilets are part of its visitor facilities."
+        },
+        {
+          "question": "Which time should I use for a late beach stop?",
+          "answer": "The facility lists 18:00 as closing time. Allow enough time to walk back to the entrance before closing."
+        }
+      ]
     },
     "de": {
       "management": "TURAŞ betreibt die öffentliche Strandanlage des Ministeriums an der Acısu Caddesi Nr. 27 und betreut die Besucherangebote.",
@@ -135,7 +331,21 @@
       "transport": "Folgen Sie von Manavgat aus der Verbindung Sorgun–Titreyengöl zur Acısu Caddesi Nr. 27. Für den Uferweg verlassen Sie die Strandanlage und nutzen den eigenen Seezugang.",
       "viewpoint": "Blicken Sie vom Ufer zurück und nehmen Sie Sand und Baumlinie hinter der Anlage gemeinsam auf. Für den Meerblick eignet sich die breite Öffnung des Weges zum Strand.",
       "question": "Welches Kartenziel nehme ich für den Seespaziergang?",
-      "answer": "Wählen Sie für den See Titreyengöl und fürs Meer den Sorgun-Strand an der Acısu Caddesi. Beide Ziele haben eigene Zugänge."
+      "answer": "Wählen Sie für den See Titreyengöl und fürs Meer den Sorgun-Strand an der Acısu Caddesi. Beide Ziele haben eigene Zugänge.",
+      "tagline": "Öffentlicher Strand zwischen Kiefernwald und Mittelmeer",
+      "tips": "Orientieren Sie sich bei der Ankunft an den Umkleiden. Kehren Sie nach dem Strandspaziergang zum selben Ausgang zurück, bevor Sie separat zum See weitergehen.",
+      "facilities": "Duschen, barrierefreie Umkleide und Toilette, Spielplatz und Parkplätze.",
+      "admission": "Der Eintritt zu Fuß ist kostenlos. Preise für Ausrüstung und Gastronomie stehen im Tarif der Anlage.",
+      "extraFaq": [
+        {
+          "question": "Wo komme ich zu Umkleiden und Toiletten?",
+          "answer": "Nutzen Sie den Eingang des Ministeriums an der Acısu Caddesi Nr. 27. Umkleiden und Toiletten gehören zur Anlage."
+        },
+        {
+          "question": "Welche Zeit gilt für einen späten Strandbesuch?",
+          "answer": "Die Anlage nennt 18:00 Uhr als Schließzeit. Planen Sie den Rückweg zum Eingang vor der Schließung ein."
+        }
+      ]
     },
     "photo": {
       "width": 600,
@@ -149,7 +359,21 @@
       "transport": "Göl hedefini seçip Titreyengöl Caddesi’nden açık yaya yoluna geçin. Kıyıda sazların su manzarasını açtığı yere kadar ilerleyip aynı yoldan dönün.",
       "viewpoint": "Sazları kadrajın kenarına alıp su yüzeyinin yansımasına yer verin. Kuşları çekerken kıyı çizgisine inmeyin ve açık yürüyüş yolunda kalın.",
       "question": "Yağmurdan sonra yürüyüşü nasıl planlamalıyım?",
-      "answer": "Açık kalan kıyı kesiminde gidiş dönüş yürüyün. Su birikintilerini aşmak için sazlığa veya yolun kapatılmış bölümüne girmeyin."
+      "answer": "Açık kalan kıyı kesiminde gidiş dönüş yürüyün. Su birikintilerini aşmak için sazlığa veya yolun kapatılmış bölümüne girmeyin.",
+      "tagline": "Sazlık, çam ve su yansımaları arasında göl kıyısı yürüyüşü",
+      "tips": "Sakin bir yürüyüş için Titreyengöl Caddesi’nden kıyıya çıkın. Sazların arasından suyu görebildiğiniz açıklıkta kısa bir gözlem molası verin.",
+      "facilities": "Göl kenarı yaya yolu, açık su ve sazlık. Yüzme için ayrı halk plajı girişi kullanılır.",
+      "admission": "Açık kıyı yolunda yürümek için bilet gerekmez. Yakındaki otel ve restoranların hizmetleri kendi koşullarına tabidir.",
+      "extraFaq": [
+        {
+          "question": "Göl ve plaj için aynı harita hedefi mi?",
+          "answer": "Göl yürüyüşü için Titreyengöl’ü seçin. Deniz için Acısu Caddesi’ndeki Sorgun Halk Plajı’na ayrı navigasyon açın."
+        },
+        {
+          "question": "Kısa yürüyüş için nereden döneyim?",
+          "answer": "Gölü ve sazlığı aynı anda gördüğünüz ilk açık noktayı dönüş yeri yapın. Aynı yoldan Titreyengöl Caddesi’ne dönün."
+        }
+      ]
     },
     "en": {
       "management": "Manavgat Municipality lists Titreyengöl in its district visitor guide and carries out road works on the Sorgun–Titreyengöl link. At the lake, follow the open pedestrian path.",
@@ -157,7 +381,21 @@
       "transport": "Set the lake as the destination and join the open footpath from Titreyengöl Caddesi. Walk to a gap in the reeds where the water opens into view, then return the same way.",
       "viewpoint": "Frame the reeds at one edge and leave room for reflections in the water. Photograph birds from the open path above the shoreline.",
       "question": "How should I plan the walk after rain?",
-      "answer": "Make it an out-and-back walk on the open section. If water covers a stretch, turn back at the closure and stay out of the reeds."
+      "answer": "Make it an out-and-back walk on the open section. If water covers a stretch, turn back at the closure and stay out of the reeds.",
+      "tagline": "Lakeside walk with reeds, pines and reflections",
+      "tips": "For an easy stroll, join the shore from Titreyengöl Caddesi. Pause at a gap in the reeds where you can see the water.",
+      "facilities": "Lakeside footpath, open water and reedbeds. Use the separate public beach entrance for swimming.",
+      "admission": "No ticket is required for a walk on the open lakeside path. Hotels and restaurants nearby set their own terms.",
+      "extraFaq": [
+        {
+          "question": "Do the lake and beach use the same map pin?",
+          "answer": "Choose Titreyengöl for the lakeside walk. For the sea, start separate navigation to Sorgun Public Beach on Acısu Caddesi."
+        },
+        {
+          "question": "Where should I turn back on a short walk?",
+          "answer": "Turn at the first open point with a view of both the lake and the reeds. Follow the same path back to Titreyengöl Caddesi."
+        }
+      ]
     },
     "de": {
       "management": "Die Gemeinde Manavgat führt Titreyengöl in ihrem Reiseführer und arbeitet an der Straßenverbindung Sorgun–Titreyengöl. Folgen Sie am See dem offenen Fußweg.",
@@ -165,7 +403,21 @@
       "transport": "Wählen Sie den See als Ziel und nehmen Sie von der Titreyengöl Caddesi den offenen Fußweg. Gehen Sie bis zu einer Lücke im Schilf mit freiem Wasserblick und kehren Sie auf demselben Weg zurück.",
       "viewpoint": "Setzen Sie das Schilf an den Bildrand und lassen Sie Platz für Spiegelungen. Fotografieren Sie Vögel vom offenen Weg oberhalb der Uferlinie.",
       "question": "Wie plane ich den Spaziergang nach Regen?",
-      "answer": "Wählen Sie einen Hin- und Rückweg auf dem offenen Abschnitt. Kehren Sie an überschwemmten oder gesperrten Stellen um und bleiben Sie außerhalb des Schilfs."
+      "answer": "Wählen Sie einen Hin- und Rückweg auf dem offenen Abschnitt. Kehren Sie an überschwemmten oder gesperrten Stellen um und bleiben Sie außerhalb des Schilfs.",
+      "tagline": "Uferspaziergang mit Schilf, Kiefern und Spiegelungen",
+      "tips": "Für einen ruhigen Spaziergang gehen Sie von der Titreyengöl Caddesi ans Ufer. Machen Sie an einer Lücke im Schilf mit freiem Blick aufs Wasser Halt.",
+      "facilities": "Uferweg, offene Wasserfläche und Schilf. Zum Baden nutzen Sie den eigenen Zugang des öffentlichen Strands.",
+      "admission": "Für den Spaziergang auf dem offenen Uferweg brauchen Sie kein Ticket. Hotels und Restaurants in der Nähe haben eigene Bedingungen.",
+      "extraFaq": [
+        {
+          "question": "Haben See und Strand denselben Kartenpunkt?",
+          "answer": "Wählen Sie Titreyengöl für den Uferweg. Zum Meer starten Sie eine eigene Navigation zum Sorgun-Strand an der Acısu Caddesi."
+        },
+        {
+          "question": "Wo kehre ich bei einem kurzen Spaziergang um?",
+          "answer": "Kehren Sie an der ersten freien Stelle mit Blick auf See und Schilf um. Gehen Sie auf demselben Weg zur Titreyengöl Caddesi zurück."
+        }
+      ]
     },
     "photo": {
       "width": 1024,
