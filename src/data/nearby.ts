@@ -1,4 +1,5 @@
 import { localeHref, type Locale } from '../i18n';
+import { nearbyGooglePlace } from './nearby-ratings';
 import records from './nearby-places.json';
 
 export const places = records;
@@ -26,5 +27,9 @@ export function mapSearch(place: string, district: string) {
 }
 
 export function attractionMap(place: NearbyPlace) {
-  return mapSearch(place.tr.name, `${place.area}, ${place.district}, Antalya`);
+  if (place.slug === 'oluk-kopru') {
+    // The bridge shares its coordinates with the separately named rafting start.
+    return 'https://www.google.com/maps/search/?api=1&query=37.19197%2C31.18103';
+  }
+  return nearbyGooglePlace(place.slug) ?? mapSearch(place.tr.name, `${place.area}, ${place.district}, Antalya`);
 }

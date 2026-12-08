@@ -1,5 +1,6 @@
 ---
 import { coastalHref, coastalRoute } from "../data/coastal-route";
+import { nearbyGooglePlace } from '../data/nearby-ratings';
 import ReviewSnapshot from "./ReviewSnapshot.astro";
 import { mapSearch, nearbyHref, nearbyTitles, existingPlaces } from '../data/nearby';
 import type { Locale } from '../i18n';
@@ -53,9 +54,9 @@ const labels = {
   en: ['Visitor information', 'Location', 'Management', 'Getting there', 'Read visitor reviews in Google Maps'],
   de: ['Besucherinformationen', 'Lage', 'Verwaltung', 'Anreise', 'Besucherbewertungen in Google Maps lesen'],
 }[locale];
-const map = slug === 'kursunlu-selalesi'
+const map = nearbyGooglePlace(slug) ?? (slug === 'kursunlu-selalesi'
   ? 'https://www.google.com/maps?cid=2263249630360251084'
-  : mapSearch(place.tr, facts.address);
+  : mapSearch(place.tr, facts.address));
 ---
 <section class="stone-card mb-8 rounded-2xl p-6">
   <h2 class="display text-3xl">{labels[0]}</h2>
