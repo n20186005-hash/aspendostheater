@@ -1145,5 +1145,191 @@
       "highlight": "Fotografieren Sie vom freien Ufer aus Schilf und Spiegelungen. Beobachten Sie Wasservögel aus der Distanz.",
       "route": "Erreichen Sie den offenen Uferweg von der Titreyengöl Caddesi. Gehen Sie am Ufer entlang und auf demselben Weg zurück. Bleiben Sie bei Überflutung oder Sperrung auf den offenen Abschnitten."
     }
+  },
+  {
+    "slug": "kadriye-halk-plaji",
+    "district": "Serik",
+    "area": "Kadriye, Çamlık Caddesi 85. Sokak No. 5",
+    "kind": "beach",
+    "source": "https://ktbhalkplajlari.com/kadriye-antalya/",
+    "manager": "TURAŞ",
+    "photo": {
+      "url": "https://ktbhalkplajlari.com/kadriye-antalya/",
+      "width": 1050,
+      "height": 700
+    },
+    "tr": {
+      "name": "Kadriye Halk Plajı",
+      "intro": "Çamlık Caddesi’ndeki Bakanlık plajı, Kadriye’de kum kıyısını piknik ve çocuk oyun alanlarıyla birleştirir.",
+      "highlight": "Duş, soyunma kabini, erişilebilir tuvalet, çocuk parkı ve otopark.",
+      "route": "Çamlık Caddesi’nden 85. Sokak No. 5’e ulaşın. Girişte piknik ve plaj yönlerini ayırın. Kıyıya inip açık şerit boyunca yürüyün ve aynı geçitten dönün."
+    },
+    "en": {
+      "name": "Kadriye Public Beach",
+      "intro": "The ministry’s public beach on Çamlık Caddesi pairs Kadriye’s sandy shore with picnic and play areas.",
+      "highlight": "Showers, changing cabins, accessible toilet, playground and parking.",
+      "route": "Follow Çamlık Caddesi to 85. Sokak No. 5. At the entrance, identify the picnic and beach approaches. Walk along the open strip of shore and return by the same access."
+    },
+    "de": {
+      "name": "Öffentlicher Strand Kadriye",
+      "intro": "Der öffentliche Strand des Ministeriums an der Çamlık Caddesi verbindet Kadriyes Sandküste mit Picknick- und Spielbereichen.",
+      "highlight": "Duschen, Umkleiden, barrierefreie Toilette, Spielplatz und Parkplatz.",
+      "route": "Folgen Sie der Çamlık Caddesi bis zur 85. Sokak Nr. 5. Orientieren Sie sich am Eingang zu Picknickbereich und Strand. Gehen Sie am offenen Ufer entlang und kehren Sie über denselben Zugang zurück."
+    }
+  },
+  {
+    "slug": "colakli-halk-plaji",
+    "district": "Manavgat",
+    "area": "Çolaklı Mahallesi",
+    "kind": "beach",
+    "source": "https://mavibayrak.org.tr/turkiye/plaj.aspx?plaj_refno=1634",
+    "manager": "Manavgat Belediyesi",
+    "photo": {
+      "url": "https://mavibayrak.org.tr/turkiye/plaj.aspx?plaj_refno=1634",
+      "width": 1040,
+      "height": 780
+    },
+    "tr": {
+      "name": "Çolaklı Halk Plajı",
+      "intro": "Çolaklı’nın belediye plajında Side’nin batısındaki kum kıyıya halk plajı girişinden ulaşılır.",
+      "highlight": "Belediye halk plajı ve kum kıyı.",
+      "route": "D400’den Çolaklı yönüne ayrılın. Haritada belediye halk plajını seçin. Deniz kenarında kısa bir gidiş dönüş yapıp aynı girişten çıkın."
+    },
+    "en": {
+      "name": "Çolaklı Public Beach",
+      "intro": "Çolaklı’s municipal beach gives access to the sandy shoreline west of Side through a public entrance.",
+      "highlight": "Municipal public beach and sandy shoreline.",
+      "route": "Turn off the D400 toward Çolaklı. Select the municipal public beach on the map. Make a short out-and-back walk by the sea and leave through the same entrance."
+    },
+    "de": {
+      "name": "Öffentlicher Strand Çolaklı",
+      "intro": "Der Gemeindestrand von Çolaklı bietet einen öffentlichen Zugang zur Sandküste westlich von Side.",
+      "highlight": "Öffentlicher Gemeindestrand und Sandufer.",
+      "route": "Verlassen Sie die D400 Richtung Çolaklı. Wählen Sie auf der Karte den Gemeindestrand. Gehen Sie am Wasser ein Stück hin und zurück und nehmen Sie denselben Ausgang."
+    }
+  },
+  {
+    "slug": "evrenseki-halk-plaji",
+    "district": "Manavgat",
+    "area": "Evrenseki Mahallesi",
+    "kind": "beach",
+    "source": "https://www.mavibayrak.org.tr/turkiye/plaj.aspx?plaj_refno=1395",
+    "manager": "Manavgat Belediyesi",
+    "photo": {
+      "url": "https://www.mavibayrak.org.tr/turkiye/plaj.aspx?plaj_refno=1395",
+      "width": 850,
+      "height": 387
+    },
+    "tr": {
+      "name": "Evrenseki Halk Plajı",
+      "intro": "Evrenseki’nin kum kıyısında belediye halk plajı, Side’nin batısında sahil molası verir.",
+      "highlight": "Kum kıyı ve belediye halk plajı girişi.",
+      "route": "D400’den Evrenseki yönüne inip belediye plajı işaretini takip edin. Girişten suya ilerleyin. Yürüyüşü açık kıyı şeridinde tamamlayıp aynı yoldan dönün."
+    },
+    "en": {
+      "name": "Evrenseki Public Beach",
+      "intro": "The municipal beach on Evrenseki’s sandy coast makes a beach stop west of Side.",
+      "highlight": "Sandy shoreline and a municipal public beach entrance.",
+      "route": "Leave the D400 for Evrenseki and follow the municipal beach sign. Walk from the entrance to the water. Follow the open shoreline for a short stretch and return the same way."
+    },
+    "de": {
+      "name": "Öffentlicher Strand Evrenseki",
+      "intro": "Der Gemeindestrand an der Sandküste von Evrenseki bietet einen Halt westlich von Side.",
+      "highlight": "Sandufer und öffentlicher Zugang der Gemeinde.",
+      "route": "Verlassen Sie die D400 Richtung Evrenseki und folgen Sie dem Schild zum Gemeindestrand. Gehen Sie vom Eingang ans Wasser. Folgen Sie ein Stück dem offenen Ufer und kehren Sie auf demselben Weg zurück."
+    }
+  },
+  {
+    "slug": "kizilot-halk-plaji",
+    "district": "Manavgat",
+    "area": "Kızılot Mahallesi",
+    "kind": "beach",
+    "source": "https://www.mavibayrak.org.tr/turkiye/plaj.aspx?plaj_refno=1845",
+    "manager": "Manavgat Belediyesi",
+    "photo": {
+      "url": "https://www.mavibayrak.org.tr/turkiye/plaj.aspx?plaj_refno=1845",
+      "width": 720,
+      "height": 540
+    },
+    "tr": {
+      "name": "Kızılot Halk Plajı",
+      "intro": "Manavgat’ın doğusundaki belediye plajında kum ve çakıl aynı kıyıda buluşur.",
+      "highlight": "Kum ve çakıl, erişilebilir tuvalet ve işaretli yuvalama alanları.",
+      "route": "D400’den Kızılot yönüne ayrılın ve belediye halk plajını seçin. Kıyıya ulaştığınızda kum ve çakıl geçişine bakın. Aynı açık geçitten geri dönün."
+    },
+    "en": {
+      "name": "Kızılot Public Beach",
+      "intro": "Sand and pebbles meet at this municipal beach east of Manavgat.",
+      "highlight": "Sand and pebbles, accessible toilet and marked nesting areas.",
+      "route": "Turn off the D400 toward Kızılot and select the municipal beach. At the water, look for where sand gives way to pebbles. Return through the same open access."
+    },
+    "de": {
+      "name": "Öffentlicher Strand Kızılot",
+      "intro": "An diesem Gemeindestrand östlich von Manavgat treffen Sand und Kies aufeinander.",
+      "highlight": "Sand und Kies, barrierefreie Toilette und markierte Nistbereiche.",
+      "route": "Verlassen Sie die D400 Richtung Kızılot und wählen Sie den Gemeindestrand. Achten Sie am Wasser auf den Übergang zwischen Sand und Kies. Kehren Sie über denselben offenen Zugang zurück."
+    }
+  },
+  {
+    "slug": "ulualan-mesire-alani",
+    "district": "Manavgat",
+    "area": "Seydiler, Merkez Sokak No. 272",
+    "kind": "park",
+    "source": "https://ktbhalkplajlari.com/manavgat-antalya/",
+    "manager": "TURAŞ",
+    "photo": {
+      "url": "https://ktbhalkplajlari.com/manavgat-antalya/",
+      "width": 1050,
+      "height": 700
+    },
+    "tr": {
+      "name": "Manavgat Ulualan Mesire Alanı",
+      "intro": "Seydiler’deki Ulualan tesisi piknik, çocuk oyun alanı ve kamp hizmetleriyle kıyı gezisine açık hava molası ekler.",
+      "highlight": "Piknik alanı, çocuk parkı, basketbol sahası, erişilebilir tuvalet, otopark ve kamp hizmetleri.",
+      "route": "Seydiler Mahallesi’nde Merkez Sokak No. 272’yi hedefleyin. Girişte mesire alanı ile kamp bölümlerini ayırt edin. Yürüyüşü ortak dinlenme alanında tamamlayın."
+    },
+    "en": {
+      "name": "Manavgat Ulualan Recreation Area",
+      "intro": "The Ulualan facility in Seydiler adds an outdoor stop with a picnic area, playground and camping services.",
+      "highlight": "Picnic area, playground, basketball court, accessible toilet, parking and camping services.",
+      "route": "Set Merkez Sokak No. 272 in Seydiler as your destination. Identify the recreation and camping sections on arrival. Finish the walk in the shared day-use area."
+    },
+    "de": {
+      "name": "Erholungsgebiet Manavgat Ulualan",
+      "intro": "Die Anlage Ulualan in Seydiler bietet einen Halt im Freien mit Picknickbereich, Spielplatz und Campingangeboten.",
+      "highlight": "Picknickbereich, Spielplatz, Basketballplatz, barrierefreie Toilette, Parkplatz und Campingangebote.",
+      "route": "Wählen Sie Merkez Sokak Nr. 272 in Seydiler als Ziel. Orientieren Sie sich am Eingang zu Erholungs- und Campingbereichen. Beenden Sie den Spaziergang im gemeinsamen Tagesbereich."
+    }
+  },
+  {
+    "slug": "manavgat-kent-muzesi",
+    "district": "Manavgat",
+    "area": "Aşağıhisar, 4517. Sokak No. 3/1",
+    "kind": "museum",
+    "source": "https://okuldisiogrenme-cdn-large.eba.gov.tr/mekan-detay/manavgat-kent-muzesi-6699",
+    "manager": "Manavgat Belediyesi",
+    "photo": {
+      "url": "https://unlockantalya.com/en/place/manavgat-belediyesi-kent-muzesi",
+      "width": 1040,
+      "height": 780
+    },
+    "tr": {
+      "name": "Manavgat Kent Müzesi",
+      "intro": "Rauf Denktaş Köprüsü yakınındaki kent müzesi, Manavgat’ın gündelik hayatını ve Yörük kültürünü ele alır.",
+      "highlight": "Avlu sergisi, etnografik objeler, yerel yayınlar ve gösterim odası.",
+      "route": "Aşağıhisar’da 4517. Sokak No. 3/1’i hedefleyin. Avludaki gündelik yaşam canlandırmalarını görün. Ardından iç mekânda yerel kültür sergisini gezip girişe dönün."
+    },
+    "en": {
+      "name": "Manavgat City Museum",
+      "intro": "The city museum near Rauf Denktaş Bridge explores Manavgat’s everyday life and Yörük culture.",
+      "highlight": "Courtyard displays, ethnographic objects, local publications and a screening room.",
+      "route": "Set 4517. Sokak No. 3/1 in Aşağıhisar as your destination. Start with the everyday-life scenes in the courtyard. Continue to the local culture displays inside and return to the entrance."
+    },
+    "de": {
+      "name": "Stadtmuseum Manavgat",
+      "intro": "Das Stadtmuseum nahe der Rauf-Denktaş-Brücke zeigt den Alltag in Manavgat und die Kultur der Yörük.",
+      "highlight": "Hofausstellung, ethnografische Objekte, lokale Veröffentlichungen und Vorführraum.",
+      "route": "Geben Sie 4517. Sokak Nr. 3/1 in Aşağıhisar als Ziel ein. Beginnen Sie mit den Alltagsszenen im Hof. Sehen Sie sich innen die Ausstellung zur lokalen Kultur an und kehren Sie zum Eingang zurück."
+    }
   }
 ]

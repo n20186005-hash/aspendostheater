@@ -64,7 +64,7 @@ const labels = {
   },
 }[locale];
 const notes = visitingNotes(place.slug, place.district, place.kind, locale);
-const hours = notes.hours ?? labels.current;
+const hours = (expanded && 'hours' in expanded ? expanded.hours : undefined) ?? notes.hours ?? labels.current;
 const tickets = expanded?.admission ?? notes.admission ?? labels.tickets;
 const faq = labels.questions.map((question, index) => ({ question, answer: [address, copy.highlight, copy.route, hours, tickets][index] }));
 if (expanded) faq.push({ question: expanded.question, answer: expanded.answer }, ...expanded.extraFaq);

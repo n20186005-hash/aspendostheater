@@ -425,5 +425,423 @@
     },
     "managementSource": "https://www.manavgat.bel.tr/gezi-rehberi",
     "historySource": "https://tudav.org/wp-content/uploads/2018/04/sucul_2005.pdf#page=55"
+  },
+  "kadriye-halk-plaji": {
+    "tr": {
+      "tagline": "Kum kıyısı, piknik ve oyun alanı",
+      "tips": "Öğle güneşinde plaj yürüyüşünü piknik molasıyla bölün; yanınızda su bulundurun.",
+      "facilities": "Duş, soyunma kabini, erişilebilir tuvalet, çocuk parkı ve otopark.",
+      "admission": "Yaya girişi ücretsiz. Şezlong, kamp ve diğer hizmetlerin ücretlerini tesis tarifesinde kontrol edin.",
+      "management": "Bu ziyaret alanının işletme ve ziyaretçi hizmetlerini TURAŞ yürütür.",
+      "history": "Plaj 2020’de TURAŞ ağına katıldı. Plaj, piknik ve kamp için ayrılan bölümler kıyının farklı kullanımlarına yer açar.",
+      "transport": "Çamlık Caddesi’nden 85.",
+      "viewpoint": "Yürüyüş yolunun kumla buluştuğu açıklıktan kıyıyı çapraz kadraja alın.",
+      "question": "Piknik ve yüzmeyi nasıl birleştirebilirim?",
+      "answer": "Önce piknik bölümünü girişte bulun. Ardından plaj geçidinden kıyıya inin ve dönüşte aynı girişten gruba katılın.",
+      "extraFaq": [
+        {
+          "question": "Ziyaret alanında neler var?",
+          "answer": "Duş, soyunma kabini, erişilebilir tuvalet, çocuk parkı ve otopark."
+        },
+        {
+          "question": "İlk fotoğrafı nereden çekebilirim?",
+          "answer": "Yürüyüş yolunun kumla buluştuğu açıklıktan kıyıyı çapraz kadraja alın."
+        }
+      ],
+      "hours": "09:00–19:00"
+    },
+    "en": {
+      "tagline": "Sandy beach, picnic and play areas",
+      "tips": "Break up the beach walk with a picnic stop around midday and carry water.",
+      "facilities": "Showers, changing cabins, accessible toilet, playground and parking.",
+      "admission": "Pedestrian admission is free. Check the facility tariff for sunbeds, camping and other services.",
+      "management": "TURAŞ operates this visitor site and provides its visitor services.",
+      "history": "The beach joined the TURAŞ network in 2020. Its separate beach, picnic and camping areas accommodate different ways to spend time on the coast.",
+      "transport": "Follow Çamlık Caddesi to 85.",
+      "viewpoint": "Photograph the shore diagonally from the point where the walkway meets the sand.",
+      "question": "How can I combine a picnic and a swim?",
+      "answer": "Locate the picnic area at the entrance first. Walk to the water via the beach approach and rejoin your group through the same entrance.",
+      "extraFaq": [
+        {
+          "question": "What is there at the site?",
+          "answer": "Showers, changing cabins, accessible toilet, playground and parking."
+        },
+        {
+          "question": "Where should I take my first photo?",
+          "answer": "Photograph the shore diagonally from the point where the walkway meets the sand."
+        }
+      ],
+      "hours": "09:00–19:00"
+    },
+    "de": {
+      "tagline": "Sandstrand, Picknick- und Spielbereiche",
+      "tips": "Unterbrechen Sie den Strandspaziergang mittags mit einer Picknickpause und nehmen Sie Wasser mit.",
+      "facilities": "Duschen, Umkleiden, barrierefreie Toilette, Spielplatz und Parkplatz.",
+      "admission": "Der Eintritt zu Fuß ist kostenlos. Preise für Liegen, Camping und weitere Angebote stehen im Tarif der Anlage.",
+      "management": "TURAŞ betreibt diese Anlage und betreut ihre Besucherangebote.",
+      "history": "Der Strand gehört seit 2020 zum TURAŞ-Netz. Getrennte Strand-, Picknick- und Campingbereiche bieten unterschiedliche Möglichkeiten für einen Aufenthalt an der Küste.",
+      "transport": "Folgen Sie der Çamlık Caddesi bis zur 85.",
+      "viewpoint": "Fotografieren Sie das Ufer schräg von der Stelle aus, an der der Weg auf den Sand trifft.",
+      "question": "Wie verbinde ich Picknick und Baden?",
+      "answer": "Suchen Sie am Eingang zuerst den Picknickbereich. Gehen Sie über den Strandzugang ans Wasser und kehren Sie über denselben Eingang zur Gruppe zurück.",
+      "extraFaq": [
+        {
+          "question": "Was gibt es vor Ort?",
+          "answer": "Duschen, Umkleiden, barrierefreie Toilette, Spielplatz und Parkplatz."
+        },
+        {
+          "question": "Wo kann ich mein erstes Foto machen?",
+          "answer": "Fotografieren Sie das Ufer schräg von der Stelle aus, an der der Weg auf den Sand trifft."
+        }
+      ],
+      "hours": "09:00–19:00 Uhr"
+    }
+  },
+  "colakli-halk-plaji": {
+    "tr": {
+      "tagline": "Side’nin batısında belediye kum plajı",
+      "tips": "Yürüyüşe su çizgisinden biraz içeride başlayın ve dönüş noktasını girişe bakarak belirleyin.",
+      "facilities": "Belediye halk plajı ve kum kıyı.",
+      "admission": "Kiralık şezlong veya şemsiye alacaksanız girişteki hizmet fiyatlarına bakın.",
+      "management": "Bu ziyaret alanının işletme ve ziyaretçi hizmetlerini Manavgat Belediyesi yürütür.",
+      "history": "Manavgat’ın kıyı planlarında Çolaklı ayrı bir halk plajı olarak yer alır. Su çizgisi boyunca uzanan kum şeridi kısa bir sahil yürüyüşüne elverişlidir.",
+      "transport": "D400’den Çolaklı yönüne ayrılın.",
+      "viewpoint": "Suyun kenarından kıyı çizgisine paralel bakın ve koyun bir bölümünü geniş açıyla çekin.",
+      "question": "Çolaklı ve Çolaklı 2 aynı giriş mi?",
+      "answer": "Çolaklı Halk Plajı için bu sayfadaki belediye plajı hedefini kullanın. Belediyenin Çolaklı 2 plajı ayrı bir duraktır.",
+      "extraFaq": [
+        {
+          "question": "Ziyaret alanında neler var?",
+          "answer": "Belediye halk plajı ve kum kıyı."
+        },
+        {
+          "question": "İlk fotoğrafı nereden çekebilirim?",
+          "answer": "Suyun kenarından kıyı çizgisine paralel bakın ve koyun bir bölümünü geniş açıyla çekin."
+        }
+      ]
+    },
+    "en": {
+      "tagline": "Municipal sandy beach west of Side",
+      "tips": "Start slightly back from the waterline and use the entrance to orient the return leg.",
+      "facilities": "Municipal public beach and sandy shoreline.",
+      "admission": "If renting a sunbed or parasol, check the posted service rates at the entrance.",
+      "management": "Manavgat Municipality operates this visitor site and provides its visitor services.",
+      "history": "Manavgat’s coastal plans list Çolaklı as a separate public beach. The strip of sand makes a short walk along the waterline easy to plan.",
+      "transport": "Turn off the D400 toward Çolaklı.",
+      "viewpoint": "Look parallel to the waterline and frame a wide stretch of the bay.",
+      "question": "Do Çolaklı and Çolaklı 2 have the same entrance?",
+      "answer": "Use this page’s municipal beach pin for Çolaklı Public Beach. The municipality’s Çolaklı 2 beach is a separate stop.",
+      "extraFaq": [
+        {
+          "question": "What is there at the site?",
+          "answer": "Municipal public beach and sandy shoreline."
+        },
+        {
+          "question": "Where should I take my first photo?",
+          "answer": "Look parallel to the waterline and frame a wide stretch of the bay."
+        }
+      ]
+    },
+    "de": {
+      "tagline": "Gemeindestrand westlich von Side",
+      "tips": "Beginnen Sie etwas oberhalb der Wasserlinie und nutzen Sie den Eingang zur Orientierung für den Rückweg.",
+      "facilities": "Öffentlicher Gemeindestrand und Sandufer.",
+      "admission": "Informieren Sie sich am Eingang über die Preise für Liegen und Sonnenschirme.",
+      "management": "Die Gemeinde Manavgat betreibt diese Anlage und betreut ihre Besucherangebote.",
+      "history": "In Manavgats Küstenplänen ist Çolaklı als eigener öffentlicher Strand verzeichnet. Der Sandstreifen eignet sich für einen kurzen Spaziergang an der Wasserlinie.",
+      "transport": "Verlassen Sie die D400 Richtung Çolaklı.",
+      "viewpoint": "Schauen Sie parallel zur Wasserlinie und nehmen Sie einen breiten Abschnitt der Bucht auf.",
+      "question": "Haben Çolaklı und Çolaklı 2 denselben Eingang?",
+      "answer": "Nutzen Sie den Kartenpunkt dieser Seite für den öffentlichen Strand Çolaklı. Der Gemeindestrand Çolaklı 2 ist ein eigener Halt.",
+      "extraFaq": [
+        {
+          "question": "Was gibt es vor Ort?",
+          "answer": "Öffentlicher Gemeindestrand und Sandufer."
+        },
+        {
+          "question": "Wo kann ich mein erstes Foto machen?",
+          "answer": "Schauen Sie parallel zur Wasserlinie und nehmen Sie einen breiten Abschnitt der Bucht auf."
+        }
+      ]
+    }
+  },
+  "evrenseki-halk-plaji": {
+    "tr": {
+      "tagline": "Evrenseki kıyısında Mavi Bayraklı halk plajı",
+      "tips": "Denize geçmeden önce kumsalda açık bir yürüyüş şeridi seçin ve sahil bayraklarına bakın.",
+      "facilities": "Kum kıyı ve belediye halk plajı girişi.",
+      "admission": "Tesis hizmetlerinin güncel fiyatlarını girişteki tarifeden okuyun.",
+      "management": "Bu ziyaret alanının işletme ve ziyaretçi hizmetlerini Manavgat Belediyesi yürütür.",
+      "history": "Evrenseki–Ilıca kıyı kuşağında belediye plajının kendi Mavi Bayrak kaydı vardır. İşaretli halk plajı girişi kıyı boyunca uzanan otel girişleri arasında doğru durağı bulmayı kolaylaştırır.",
+      "transport": "D400’den Evrenseki yönüne inip belediye plajı işaretini takip edin.",
+      "viewpoint": "Girişe yakın açık kıyıdan su çizgisine paralel bakıp yürüyüş hattını kadraja alın.",
+      "question": "Ilıca’daki Bakanlık plajıyla aynı yer mi?",
+      "answer": "Evrenseki Halk Plajı için belediye plajının girişini seçin. Ilıca’daki Bakanlık plajının ayrı tesis kaydı vardır.",
+      "extraFaq": [
+        {
+          "question": "Ziyaret alanında neler var?",
+          "answer": "Kum kıyı ve belediye halk plajı girişi."
+        },
+        {
+          "question": "İlk fotoğrafı nereden çekebilirim?",
+          "answer": "Girişe yakın açık kıyıdan su çizgisine paralel bakıp yürüyüş hattını kadraja alın."
+        }
+      ]
+    },
+    "en": {
+      "tagline": "Blue Flag public beach on the Evrenseki coast",
+      "tips": "Choose an open stretch of sand for a walk and read the beach flags before swimming.",
+      "facilities": "Sandy shoreline and a municipal public beach entrance.",
+      "admission": "Use the board at the entrance for current facility service prices.",
+      "management": "Manavgat Municipality operates this visitor site and provides its visitor services.",
+      "history": "The municipal beach has its own Blue Flag listing on the Evrenseki–Ilıca coast. The signed public entrance helps distinguish it from hotel accesses along the shore.",
+      "transport": "Leave the D400 for Evrenseki and follow the municipal beach sign.",
+      "viewpoint": "From the open shore near the entrance, look along the waterline to show the walking stretch.",
+      "question": "Is this the ministry beach in Ilıca?",
+      "answer": "Choose the municipal entrance for Evrenseki Public Beach. The ministry beach in Ilıca has a separate facility listing.",
+      "extraFaq": [
+        {
+          "question": "What is there at the site?",
+          "answer": "Sandy shoreline and a municipal public beach entrance."
+        },
+        {
+          "question": "Where should I take my first photo?",
+          "answer": "From the open shore near the entrance, look along the waterline to show the walking stretch."
+        }
+      ]
+    },
+    "de": {
+      "tagline": "Öffentlicher Strand mit Blauer Flagge in Evrenseki",
+      "tips": "Wählen Sie einen freien Sandabschnitt zum Gehen und beachten Sie vor dem Baden die Strandflaggen.",
+      "facilities": "Sandufer und öffentlicher Zugang der Gemeinde.",
+      "admission": "Die aktuellen Preise für die Leistungen der Anlage stehen am Eingang.",
+      "management": "Die Gemeinde Manavgat betreibt diese Anlage und betreut ihre Besucherangebote.",
+      "history": "Der Gemeindestrand hat an der Küste von Evrenseki und Ilıca einen eigenen Eintrag zur Blauen Flagge. Der ausgeschilderte öffentliche Zugang unterscheidet ihn von den Hoteleingängen am Ufer.",
+      "transport": "Verlassen Sie die D400 Richtung Evrenseki und folgen Sie dem Schild zum Gemeindestrand.",
+      "viewpoint": "Blicken Sie vom offenen Ufer nahe dem Eingang entlang der Wasserlinie und nehmen Sie den Spazierabschnitt ins Bild.",
+      "question": "Ist das der Strand des Ministeriums in Ilıca?",
+      "answer": "Wählen Sie für Evrenseki den Gemeindeeingang. Der Strand des Ministeriums in Ilıca ist als eigene Anlage verzeichnet.",
+      "extraFaq": [
+        {
+          "question": "Was gibt es vor Ort?",
+          "answer": "Sandufer und öffentlicher Zugang der Gemeinde."
+        },
+        {
+          "question": "Wo kann ich mein erstes Foto machen?",
+          "answer": "Blicken Sie vom offenen Ufer nahe dem Eingang entlang der Wasserlinie und nehmen Sie den Spazierabschnitt ins Bild."
+        }
+      ]
+    }
+  },
+  "kizilot-halk-plaji": {
+    "tr": {
+      "tagline": "Manavgat’ın doğusunda kum ve çakıl kıyısı",
+      "tips": "Su ve güneş koruması alın. Kıyıda yürümek için işaretli yuva alanlarının dışındaki açık bölümü kullanın.",
+      "facilities": "Kum ve çakıl, erişilebilir tuvalet ve işaretli yuvalama alanları.",
+      "admission": "Kiralık plaj ekipmanının ücretlerini belediye tesisinde kontrol edin.",
+      "management": "Bu ziyaret alanının işletme ve ziyaretçi hizmetlerini Manavgat Belediyesi yürütür.",
+      "history": "Kızılot’un halk plajı Mavi Bayrak programında deniz kaplumbağası yuvalama alanı olarak işaretlenir. Kıyı yürüyüşünüzü işaretli açık şeritle sınırlayıp yuvaların çevresini boş bırakın.",
+      "transport": "D400’den Kızılot yönüne ayrılın ve belediye halk plajını seçin.",
+      "viewpoint": "Islak çakılları ön plana alarak kıyıyı geniş kadraja alın. İşaretli yuvalara yaklaşmayın.",
+      "question": "Deniz ayakkabısı yararlı mı?",
+      "answer": "Su çizgisinde çakıllı kısımlar var. Daha rahat basmak için deniz ayakkabısı getirin.",
+      "extraFaq": [
+        {
+          "question": "Ziyaret alanında neler var?",
+          "answer": "Kum ve çakıl, erişilebilir tuvalet ve işaretli yuvalama alanları."
+        },
+        {
+          "question": "İlk fotoğrafı nereden çekebilirim?",
+          "answer": "Islak çakılları ön plana alarak kıyıyı geniş kadraja alın. İşaretli yuvalara yaklaşmayın."
+        }
+      ]
+    },
+    "en": {
+      "tagline": "Sand and pebble shore east of Manavgat",
+      "tips": "Bring water and sun protection. Walk on the open stretch outside any marked nesting area.",
+      "facilities": "Sand and pebbles, accessible toilet and marked nesting areas.",
+      "admission": "Check beach equipment rental prices at the municipal facility.",
+      "management": "Manavgat Municipality operates this visitor site and provides its visitor services.",
+      "history": "Kızılot Public Beach is identified by the Blue Flag programme as a turtle nesting area. Use the marked open stretch and give nests plenty of space.",
+      "transport": "Turn off the D400 toward Kızılot and select the municipal beach.",
+      "viewpoint": "Use the wet pebbles in the foreground of a wide coastal photograph. Keep away from any marked nests.",
+      "question": "Are water shoes useful?",
+      "answer": "There are pebbly stretches at the waterline. Bring water shoes for a more comfortable footing.",
+      "extraFaq": [
+        {
+          "question": "What is there at the site?",
+          "answer": "Sand and pebbles, accessible toilet and marked nesting areas."
+        },
+        {
+          "question": "Where should I take my first photo?",
+          "answer": "Use the wet pebbles in the foreground of a wide coastal photograph. Keep away from any marked nests."
+        }
+      ]
+    },
+    "de": {
+      "tagline": "Sand- und Kiesufer östlich von Manavgat",
+      "tips": "Nehmen Sie Wasser und Sonnenschutz mit. Gehen Sie auf dem offenen Abschnitt außerhalb markierter Nistbereiche.",
+      "facilities": "Sand und Kies, barrierefreie Toilette und markierte Nistbereiche.",
+      "admission": "Preise für die Strandausrüstung erfahren Sie an der Gemeindeanlage.",
+      "management": "Die Gemeinde Manavgat betreibt diese Anlage und betreut ihre Besucherangebote.",
+      "history": "Das Programm Blaue Flagge führt den öffentlichen Strand Kızılot als Nistgebiet für Meeresschildkröten. Nutzen Sie den offenen markierten Abschnitt und halten Sie Abstand zu Nestern.",
+      "transport": "Verlassen Sie die D400 Richtung Kızılot und wählen Sie den Gemeindestrand.",
+      "viewpoint": "Nehmen Sie nasse Kiesel in den Vordergrund einer breiten Küstenaufnahme. Halten Sie Abstand zu markierten Nestern.",
+      "question": "Sind Badeschuhe sinnvoll?",
+      "answer": "An der Wasserlinie gibt es Kiesabschnitte. Badeschuhe machen das Gehen dort angenehmer.",
+      "extraFaq": [
+        {
+          "question": "Was gibt es vor Ort?",
+          "answer": "Sand und Kies, barrierefreie Toilette und markierte Nistbereiche."
+        },
+        {
+          "question": "Wo kann ich mein erstes Foto machen?",
+          "answer": "Nehmen Sie nasse Kiesel in den Vordergrund einer breiten Küstenaufnahme. Halten Sie Abstand zu markierten Nestern."
+        }
+      ]
+    }
+  },
+  "ulualan-mesire-alani": {
+    "tr": {
+      "tagline": "Seydiler’de piknik ve açık hava molası",
+      "tips": "Piknik yapacaksanız önce ortak oturma bölümünü bulun. Çocuklarla birlikte gelirseniz oyun alanında ayrı zaman ayırın.",
+      "facilities": "Piknik alanı, çocuk parkı, basketbol sahası, erişilebilir tuvalet, otopark ve kamp hizmetleri.",
+      "admission": "Çadır ve karavan hizmeti için güncel ücreti tesis girişinden öğrenin.",
+      "management": "Bu ziyaret alanının işletme ve ziyaretçi hizmetlerini TURAŞ yürütür.",
+      "history": "Ulualan 2021’de TURAŞ ağına katıldı. Güncel tesis kaydında mesire alanı, kamp ve spor birimleri öne çıkar.",
+      "transport": "Seydiler Mahallesi’nde Merkez Sokak No.",
+      "viewpoint": "Ortak mesire alanından yürüyüş yolunu ve yeşil alanı birlikte kadraja alın. Kamp alanında misafirlerin mahremiyetini koruyun.",
+      "question": "Buraya yüzmek için mi gitmeli?",
+      "answer": "Tesis kaydı bu girişi mesire alanı olarak tanıtır. Yüzme için Kızılot gibi ayrı bir halk plajını hedefleyin.",
+      "extraFaq": [
+        {
+          "question": "Ziyaret alanında neler var?",
+          "answer": "Piknik alanı, çocuk parkı, basketbol sahası, erişilebilir tuvalet, otopark ve kamp hizmetleri."
+        },
+        {
+          "question": "İlk fotoğrafı nereden çekebilirim?",
+          "answer": "Ortak mesire alanından yürüyüş yolunu ve yeşil alanı birlikte kadraja alın. Kamp alanında misafirlerin mahremiyetini koruyun."
+        }
+      ],
+      "hours": "09:00–19:00"
+    },
+    "en": {
+      "tagline": "Picnic and outdoor stop in Seydiler",
+      "tips": "For a picnic, locate the shared seating area first. Allow time at the playground if visiting with children.",
+      "facilities": "Picnic area, playground, basketball court, accessible toilet, parking and camping services.",
+      "admission": "Ask at the facility entrance for current tent and caravan rates.",
+      "management": "TURAŞ operates this visitor site and provides its visitor services.",
+      "history": "Ulualan joined the TURAŞ network in 2021. Its current facility listing focuses on recreation, camping and sports.",
+      "transport": "Set Merkez Sokak No.",
+      "viewpoint": "Frame the path and green space from the shared recreation area. Respect campers’ privacy.",
+      "question": "Is this the stop to choose for swimming?",
+      "answer": "The facility lists this entrance as a recreation area. For a swim, choose a public beach such as Kızılot separately.",
+      "extraFaq": [
+        {
+          "question": "What is there at the site?",
+          "answer": "Picnic area, playground, basketball court, accessible toilet, parking and camping services."
+        },
+        {
+          "question": "Where should I take my first photo?",
+          "answer": "Frame the path and green space from the shared recreation area. Respect campers’ privacy."
+        }
+      ],
+      "hours": "09:00–19:00"
+    },
+    "de": {
+      "tagline": "Picknick und Pause im Freien in Seydiler",
+      "tips": "Suchen Sie für ein Picknick zuerst den gemeinsamen Sitzbereich. Planen Sie mit Kindern Zeit auf dem Spielplatz ein.",
+      "facilities": "Picknickbereich, Spielplatz, Basketballplatz, barrierefreie Toilette, Parkplatz und Campingangebote.",
+      "admission": "Aktuelle Zelt- und Wohnmobiltarife erfahren Sie am Eingang.",
+      "management": "TURAŞ betreibt diese Anlage und betreut ihre Besucherangebote.",
+      "history": "Ulualan kam 2021 zum TURAŞ-Netz. Der aktuelle Anlageneintrag nennt vor allem Erholung, Camping und Sport.",
+      "transport": "Wählen Sie Merkez Sokak Nr.",
+      "viewpoint": "Nehmen Sie Weg und Grünfläche vom gemeinsamen Erholungsbereich aus auf. Wahren Sie die Privatsphäre der Campinggäste.",
+      "question": "Eignet sich dieser Halt zum Baden?",
+      "answer": "Der Anlageneintrag führt diesen Zugang als Erholungsgebiet. Wählen Sie zum Baden einen eigenen öffentlichen Strand wie Kızılot.",
+      "extraFaq": [
+        {
+          "question": "Was gibt es vor Ort?",
+          "answer": "Picknickbereich, Spielplatz, Basketballplatz, barrierefreie Toilette, Parkplatz und Campingangebote."
+        },
+        {
+          "question": "Wo kann ich mein erstes Foto machen?",
+          "answer": "Nehmen Sie Weg und Grünfläche vom gemeinsamen Erholungsbereich aus auf. Wahren Sie die Privatsphäre der Campinggäste."
+        }
+      ],
+      "hours": "09:00–19:00 Uhr"
+    }
+  },
+  "manavgat-kent-muzesi": {
+    "managementSource": "https://www.manavgat.bel.tr/haber-arsivi/manavgat-kent-muzesineturist-ilgisi",
+    "tr": {
+      "tagline": "Nehir kıyısında Manavgat’ın gündelik hayatı ve Yörük kültürü",
+      "tips": "Avludaki canlandırmalarla başlayın. Gösterim odasını görmek istiyorsanız girişte programı sorun.",
+      "facilities": "Avlu sergisi, etnografik objeler, yerel yayınlar ve gösterim odası.",
+      "admission": "Giriş koşullarını müze gişesinde öğrenin. Grup ziyaretleri için önceden müzeyle iletişime geçin.",
+      "management": "Bu ziyaret alanının işletme ve ziyaretçi hizmetlerini Manavgat Belediyesi yürütür.",
+      "history": "Manavgat Belediyesi müzeyi kentin tarihini ve yerel yaşamını belgelemek için kurdu. Avludaki canlandırmalarla içerideki etnografya ve yerel yazarlara ait yayınlar ziyareti tamamlar.",
+      "transport": "Aşağıhisar’da 4517.",
+      "viewpoint": "Avludaki hayvancılık canlandırmasını yaya yolundan geniş açıyla çekin. İçeride flaş kullanmayın.",
+      "question": "Müze hangi gün kapalı?",
+      "answer": "Yayımlanan takvimde salı günü kapalıdır. Diğer günler 10.00–18.00 saatleri arasında ziyaret planlayın.",
+      "extraFaq": [
+        {
+          "question": "Ziyaret alanında neler var?",
+          "answer": "Avlu sergisi, etnografik objeler, yerel yayınlar ve gösterim odası."
+        },
+        {
+          "question": "İlk fotoğrafı nereden çekebilirim?",
+          "answer": "Avludaki hayvancılık canlandırmasını yaya yolundan geniş açıyla çekin. İçeride flaş kullanmayın."
+        }
+      ],
+      "hours": "Salı kapalı. Diğer günler 10:00–18:00."
+    },
+    "en": {
+      "tagline": "Everyday life and Yörük culture by the river",
+      "tips": "Start with the courtyard scenes. Ask at reception about the screening schedule if you want to see a film.",
+      "facilities": "Courtyard displays, ethnographic objects, local publications and a screening room.",
+      "admission": "Ask at reception about admission. Contact the museum in advance for group visits.",
+      "management": "Manavgat Municipality operates this visitor site and provides its visitor services.",
+      "history": "Manavgat Municipality created the museum to document the town’s history and local life. Courtyard scenes complement ethnographic displays and works by local authors inside.",
+      "transport": "Set 4517.",
+      "viewpoint": "Photograph the courtyard’s pastoral scene from its pathway. Keep the flash off indoors.",
+      "question": "Which day is the museum closed?",
+      "answer": "The published schedule lists Tuesday as closed. Plan a visit between 10:00 and 18:00 on the other days.",
+      "extraFaq": [
+        {
+          "question": "What is there at the site?",
+          "answer": "Courtyard displays, ethnographic objects, local publications and a screening room."
+        },
+        {
+          "question": "Where should I take my first photo?",
+          "answer": "Photograph the courtyard’s pastoral scene from its pathway. Keep the flash off indoors."
+        }
+      ],
+      "hours": "Closed Tuesday. Other days 10:00–18:00."
+    },
+    "de": {
+      "tagline": "Alltagsleben und Yörük-Kultur am Fluss",
+      "tips": "Beginnen Sie mit den Szenen im Hof. Fragen Sie am Empfang nach dem Vorführplan, wenn Sie einen Film sehen möchten.",
+      "facilities": "Hofausstellung, ethnografische Objekte, lokale Veröffentlichungen und Vorführraum.",
+      "admission": "Erfragen Sie die Eintrittsbedingungen am Empfang. Gruppen sollten das Museum vorher kontaktieren.",
+      "management": "Die Gemeinde Manavgat betreibt diese Anlage und betreut ihre Besucherangebote.",
+      "history": "Die Gemeinde Manavgat gründete das Museum zur Dokumentation der Stadtgeschichte und des örtlichen Lebens. Szenen im Hof ergänzen innen die ethnografischen Exponate und Werke lokaler Autoren.",
+      "transport": "Geben Sie 4517.",
+      "viewpoint": "Fotografieren Sie die Hirtenszene im Hof vom Weg aus. Verwenden Sie innen keinen Blitz.",
+      "question": "An welchem Tag ist das Museum geschlossen?",
+      "answer": "Laut veröffentlichtem Plan ist dienstags geschlossen. An den übrigen Tagen ist ein Besuch von 10:00 bis 18:00 Uhr möglich.",
+      "extraFaq": [
+        {
+          "question": "Was gibt es vor Ort?",
+          "answer": "Hofausstellung, ethnografische Objekte, lokale Veröffentlichungen und Vorführraum."
+        },
+        {
+          "question": "Wo kann ich mein erstes Foto machen?",
+          "answer": "Fotografieren Sie die Hirtenszene im Hof vom Weg aus. Verwenden Sie innen keinen Blitz."
+        }
+      ],
+      "hours": "Dienstags geschlossen. Sonst 10:00–18:00 Uhr."
+    }
   }
 }
