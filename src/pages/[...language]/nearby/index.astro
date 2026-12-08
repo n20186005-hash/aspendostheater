@@ -1,0 +1,56 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { locales, localeHref } from '../../../i18n';
+import { existingPlaces, nearbyHref, nearbyTitles, places } from '../../../data/nearby';
+
+export function getStaticPaths() {
+  return locales.map(locale => ({
+    params: { language: locale === 'tr' ? undefined : locale },
+    props: { locale },
+  }));
+}
+const { locale } = Astro.props;
+const title = nearbyTitles[locale];
+const description = {
+  tr: 'Serik, Side, Manavgat ve Antalya’da antik kentleri, şelaleleri ve kıyı duraklarını ayrı gezi rotalarıyla keşfedin.',
+  en: 'Plan separate trips to the ancient cities, waterfalls and coastal stops of Serik, Side, Manavgat and Antalya.',
+  de: 'Planen Sie eigene Ausflüge zu antiken Städten, Wasserfällen und Küstenzielen in Serik, Side, Manavgat und Antalya.',
+}[locale];
+const entries = [
+  ...places.map(place => ({
+    district: place.district,
+    name: place[locale].name,
+    href: nearbyHref(locale, place.slug),
+    intro: place[locale].intro,
+  })),
+  ...Object.entries(existingPlaces).map(([slug, place]) => ({
+    district: place.district, name: place[locale], href: localeHref(locale, `/${slug}/`), intro: '',
+  })),
+];
+const districts = [...new Set(entries.map(place => place.district))];
+const path = nearbyHref(locale);
+---
+<BaseLayout {locale} {path} {title} {description} ogTitle={title} ogDescription={description}
+  schema={[{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: title, description, inLanguage: locale }]}>
+  <section class="bg-[#28382d] py-16 text-white">
+    <div class="shell">
+      <h1 class="display text-4xl md:text-6xl">{title}</h1>
+      <p class="mt-6 max-w-3xl leading-8">{description}</p>
+    </div>
+  </section>
+  <div class="shell space-y-12 py-14">
+    {districts.map(district => (
+      <section>
+        <h2 class="display text-3xl">{district}</h2>
+        <ul class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {entries.filter(place => place.district === district).map(place => (
+            <li class="stone-card rounded-xl p-6">
+              <a class="display text-2xl underline" href={place.href}>{place.name}</a>
+              {place.intro && <p class="mt-2 text-sm leading-6">{place.intro}</p>}
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))}
+  </div>
+</BaseLayout>

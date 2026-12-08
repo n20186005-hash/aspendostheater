@@ -1,4 +1,5 @@
 ---
+import ExistingPlaceFacts from "./ExistingPlaceFacts.astro";
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { perge } from '../content/perge';
 import { localeHref, sectionIds, type Locale } from '../i18n';
@@ -13,6 +14,7 @@ const schema = [{ '@context':'https://schema.org', '@type':'Article', headline:c
 <BaseLayout locale={locale} path={path} title={c.title} description={c.description} ogTitle={c.title} ogDescription={c.description} schema={schema} pageImage="/images/perge-stadium-carlos-delgado.jpg" pageImageAlt={photoAlt}>
   <section class="bg-[#221e19] pt-52 pb-16 text-white"><div class="shell max-w-4xl"><p class="text-sm tracking-widest">AKSU · ANTALYA</p><h1 class="display mt-6 text-4xl sm:text-5xl md:text-7xl">{c.name}</h1><p class="mt-8 max-w-3xl text-lg leading-8">{c.intro}</p><p class="mt-6 text-sm">{c.by}</p><a href={map} class="mt-6 inline-block rounded-full border px-6 py-3">{c.map}</a></div></section>
   <div class="shell max-w-4xl py-16">
+    <ExistingPlaceFacts {locale} slug="perge" />
     <figure class="mb-12"><img src="/images/perge-stadium-carlos-delgado.jpg" width="3558" height="2668" alt={photoAlt} /><figcaption class="photo-caption mt-3"><a href="https://commons.wikimedia.org/wiki/File:Perge_-_Estadio.jpg">Carlos Delgado · Perge Stadium · 24.07.2011</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a> · {{tr:'Değiştirilmemiş fotoğraf',en:'Unmodified photograph',de:'Unveränderte Aufnahme'}[locale]}</figcaption></figure>
     {c.headings.map((heading,i)=><section id={ids[i]} class="mb-14 scroll-mt-8"><h2 class="display text-3xl md:text-4xl">{heading}</h2>{c.sections[i]?.map(p=><p class="prose-copy mt-5">{p}</p>)}</section>)}
     <section class="stone-card rounded-2xl p-6"><h2 class="display text-3xl">{c.source}</h2><ul class="mt-5 list-disc pl-5 leading-8"><li><a href="https://muze.gov.tr/muze-detay?distId=PRG&amp;sectionId=PRG01">Perge — muze.gov.tr</a></li><li><a href="https://muze.gov.tr/s3/MysFileLibrary/Antalya%20Perge%20%C3%96ren%20Yeri-2f7fbe5d-75f4-4335-9b98-ffaf1a8f3331.pdf">Perge — Turkish Museums (PDF)</a></li><li><a href={map}>{c.map}</a></li></ul></section>

@@ -1,0 +1,963 @@
+[
+  {
+    "slug": "eurymedon-koprusu",
+    "district": "Serik",
+    "area": "Belkıs",
+    "kind": "bridge",
+    "source": "https://www.kulturportali.gov.tr/portal/tarihin-taniklari-kopruler",
+    "manager": null,
+    "tr": {
+      "name": "Aspendos Köprüsü",
+      "intro": "Köprüçay üzerindeki Selçuklu köprüsü, Roma köprüsünün kalıntıları üzerine kurulmuştur.",
+      "highlight": "Köprü tabliyesinin ortadaki kırılmasını ve kemerlerin farklı boylarını karşılaştırın.",
+      "route": "Tiyatroya giderken Belkıs yolundan köprüye ayrı bir durak ayırın. Suya inmeden önce köprü başından kemerleri görün."
+    },
+    "en": {
+      "name": "Aspendos Eurymedon Bridge",
+      "intro": "The Seljuk bridge over the Köprüçay was built on the remains of a Roman crossing.",
+      "highlight": "Compare the kink in the bridge deck with the unequal spans beneath it.",
+      "route": "Make a separate stop on the Belkıs approach to Aspendos. View the arches from the bridgehead without going down to the water."
+    },
+    "de": {
+      "name": "Eurymedon-Brücke bei Aspendos",
+      "intro": "Die Seldschukenbrücke über den Köprüçay entstand auf den Resten eines römischen Übergangs.",
+      "highlight": "Vergleichen Sie den Knick in der Fahrbahn mit den unterschiedlich weiten Bögen darunter.",
+      "route": "Planen Sie auf der Fahrt über Belkıs einen eigenen Halt. Am Brückenkopf sehen Sie die Bögen, ohne ans Wasser hinabzusteigen."
+    },
+    "photo": {
+      "url": "https://commons.wikimedia.org/wiki/File:Aspendos_Eurymedon_Bridge_4578.jpg",
+      "width": 960,
+      "height": 639
+    }
+  },
+  {
+    "slug": "sillyon",
+    "district": "Serik",
+    "area": "Yanköy, Asarköy",
+    "kind": "ruin",
+    "source": "https://antalya.ktb.gov.tr/TR-68433/muzeler-ve-oren-yerleri.html",
+    "manager": null,
+    "tr": {
+      "name": "Sillyon Antik Kenti",
+      "intro": "Pamfilya ovasının üzerinde yükselen Sillyon, savunmaya elverişli dik bir tepeye kurulmuştur.",
+      "highlight": "Yamaçtaki surları ve şehir kapısını birlikte gözlemleyin. Tepenin şekli savunma düzenini açıklar.",
+      "route": "Yanköy yönünden gelin ve zemine uygun ayakkabı giyin. Yamaçta kalıntıların üzerine çıkmadan ovaya doğru bakın."
+    },
+    "en": {
+      "name": "Sillyon Ancient City",
+      "intro": "Sillyon occupies a steep hill that was a natural defensive position above the Pamphylian plain.",
+      "highlight": "Study the walls and gate together. The shape of the hill explains how the defenses worked.",
+      "route": "Approach from Yanköy and wear shoes with grip. Look out over the plain without climbing the ruins."
+    },
+    "de": {
+      "name": "Antike Stadt Sillyon",
+      "intro": "Sillyon liegt auf einem steilen Hügel, der sich als natürlicher Verteidigungsstandort über der pamphylischen Ebene erhebt.",
+      "highlight": "Betrachten Sie Mauern und Stadttor zusammen. Die Geländeform erklärt die Anlage der Befestigung.",
+      "route": "Fahren Sie über Yanköy an und tragen Sie griffige Schuhe. Blicken Sie über die Ebene, ohne auf die Ruinen zu steigen."
+    },
+    "photo": {
+      "url": "https://commons.wikimedia.org/wiki/File:SillyonStadttor.jpg",
+      "width": 960,
+      "height": 782
+    }
+  },
+  {
+    "slug": "zeytintasi-magarasi",
+    "district": "Serik",
+    "area": "Akbaş",
+    "kind": "cave",
+    "source": "https://okuldisiogrenme.eba.gov.tr/mekan-detay/zeytintasi-magarasi-tabiat-aniti-5251",
+    "manager": "Doğa Koruma ve Milli Parklar 6. Bölge Müdürlüğü",
+    "tr": {
+      "name": "Zeytintaşı Mağarası",
+      "intro": "Akbaş yakınındaki mağarada ince sarkıtlar ve damlataş oluşumları bulunur.",
+      "highlight": "Tavandaki ince sarkıtlarla tabandan yükselen oluşumların arasındaki farkı izleyin.",
+      "route": "Akbaş’taki mağara yolunu ancak yeniden açılış duyurusundan sonra planlayın. Açıldığında girişteki görevliyle izinli ziyaret güzergâhını belirleyin."
+    },
+    "en": {
+      "name": "Zeytintaşı Cave",
+      "intro": "The cave near Akbaş contains slender stalactites and other dripstone formations.",
+      "highlight": "Look for the difference between thin stalactites on the ceiling and the formations rising from the floor.",
+      "route": "Plan the approach via Akbaş once a reopening notice is issued. After reopening, ask at the entrance which parts of the cave are on the visitor route."
+    },
+    "de": {
+      "name": "Zeytintaşı-Höhle",
+      "intro": "Die Höhle bei Akbaş enthält feine Stalaktiten und weitere Tropfsteinbildungen.",
+      "highlight": "Achten Sie auf den Unterschied zwischen feinen Stalaktiten an der Decke und den vom Boden aufragenden Formen.",
+      "route": "Planen Sie die Anfahrt über Akbaş nach Bekanntgabe der Wiedereröffnung. Fragen Sie dann am Eingang nach dem freigegebenen Besucherweg."
+    },
+    "photo": {
+      "url": "https://commons.wikimedia.org/wiki/File:ZeytintasiMagaraGirisi.jpg",
+      "width": 960,
+      "height": 640
+    }
+  },
+  {
+    "slug": "land-of-legends",
+    "district": "Serik",
+    "area": "Kadriye",
+    "kind": "venue",
+    "source": "https://www.thelandoflegends.com/tema-park",
+    "manager": "The Land of Legends",
+    "tr": {
+      "name": "The Land of Legends Tema Parkı",
+      "intro": "Kadriye’deki tema parkı su kaydırakları ve eğlence üniteleriyle aile gezisi sunar.",
+      "highlight": "Su parkı ve kuru eğlence üniteleri için bilet kapsamı ile boy sınırlarını ayrı inceleyin.",
+      "route": "Kadriye’de tema parkı girişini seçin. Günün ilk bölümünü herkesin katılabileceği üniteler çevresinde planlayın."
+    },
+    "en": {
+      "name": "The Land of Legends Theme Park",
+      "intro": "This theme park in Kadriye combines water slides and amusement rides for a family outing.",
+      "highlight": "Check what your ticket covers and compare the height rules for water and dry rides.",
+      "route": "Select the theme park entrance in Kadriye. Start with attractions that everyone in your party can use."
+    },
+    "de": {
+      "name": "The Land of Legends Themenpark",
+      "intro": "Der Themenpark in Kadriye verbindet Wasserrutschen und Fahrgeschäfte für einen Familienausflug.",
+      "highlight": "Prüfen Sie den Ticketumfang und vergleichen Sie die Größenbeschränkungen für Wasser- und Trockenattraktionen.",
+      "route": "Wählen Sie den Themenparkeingang in Kadriye. Beginnen Sie mit Attraktionen, die für alle in Ihrer Gruppe geeignet sind."
+    },
+    "photo": {
+      "url": "https://commons.wikimedia.org/wiki/File:Hyper_Coaster_Land_of_Legends_1.jpg",
+      "width": 960,
+      "height": 540
+    }
+  },
+  {
+    "slug": "side-antik-kenti",
+    "district": "Manavgat",
+    "area": "Side",
+    "kind": "ruin",
+    "source": "https://antalya.ktb.gov.tr/TR-310923/side.html",
+    "manager": "T.C. Kültür ve Turizm Bakanlığı · Side Müzesi Müdürlüğü",
+    "tr": {
+      "name": "Side Antik Kenti",
+      "intro": "Side’nin antik liman kenti bugünkü yerleşimle aynı yarımadayı paylaşır.",
+      "highlight": "Sütunlu caddenin kent kapısıyla çarşı arasındaki bağlantısını izleyin.",
+      "route": "Kara tarafından yarımadaya girin, ana caddeyi izleyin ve liman yönünde yürüyüşü tamamlayın."
+    },
+    "en": {
+      "name": "Side Ancient City",
+      "intro": "Side’s ancient port city shares a peninsula with the modern settlement.",
+      "highlight": "Trace how the colonnaded street linked the city gate and the marketplace.",
+      "route": "Enter the peninsula from the landward side, follow the main street and finish your walk toward the harbor."
+    },
+    "de": {
+      "name": "Antike Stadt Side",
+      "intro": "Die antike Hafenstadt Side liegt auf derselben Halbinsel wie der heutige Ort.",
+      "highlight": "Verfolgen Sie, wie die Säulenstraße das Stadttor mit dem Marktplatz verband.",
+      "route": "Betreten Sie die Halbinsel von der Landseite, folgen Sie der Hauptstraße und gehen Sie zum Abschluss in Richtung Hafen."
+    },
+    "photo": {
+      "url": "https://commons.wikimedia.org/wiki/File:Side_-_Vespasian_Gate.jpg",
+      "width": 960,
+      "height": 586
+    }
+  },
+  {
+    "slug": "side-muzesi",
+    "district": "Manavgat",
+    "area": "Side",
+    "kind": "museum",
+    "source": "https://www.muze.gov.tr/muze-detay?DistId=SDO&SectionId=SDM01",
+    "manager": "T.C. Kültür ve Turizm Bakanlığı · Side Müzesi Müdürlüğü",
+    "tr": {
+      "name": "Side Müzesi",
+      "intro": "Side’deki Roma hamamı bugün antik kentten çıkarılan eserlerin sergilendiği müzedir.",
+      "highlight": "Hamam odalarının mimarisini ve sergilenen lahitlerin kabartmalarını ayrı ayrı inceleyin.",
+      "route": "Yarımadadaki müze girişini haritada seçin. Salonlardan sonra avludaki taş eserleri görün."
+    },
+    "en": {
+      "name": "Side Museum",
+      "intro": "Side’s Roman bathhouse now displays objects excavated in the ancient city.",
+      "highlight": "Look at the structure of the bath chambers and then at the carved reliefs on the sarcophagi.",
+      "route": "Choose the museum entrance on the peninsula. After the galleries, see the stone objects in the courtyard."
+    },
+    "de": {
+      "name": "Museum von Side",
+      "intro": "In Sides römischem Bad werden heute Funde aus der antiken Stadt ausgestellt.",
+      "highlight": "Betrachten Sie zuerst die Architektur der Baderäume und dann die Reliefs auf den Sarkophagen.",
+      "route": "Wählen Sie den Museumseingang auf der Halbinsel. Sehen Sie sich nach den Ausstellungsräumen die Steinobjekte im Hof an."
+    },
+    "photo": {
+      "url": "https://commons.wikimedia.org/wiki/File:Hygieia_Statue_Side_Museum.jpg",
+      "width": 645,
+      "height": 900
+    }
+  },
+  {
+    "slug": "apollon-tapinagi",
+    "district": "Manavgat",
+    "area": "Side",
+    "kind": "monument",
+    "source": "https://baka.gov.tr/antalya-yi-kesfet/turizm",
+    "manager": null,
+    "tr": {
+      "name": "Side Apollon Tapınağı",
+      "intro": "Apollon Tapınağı Side yarımadasının denize açılan ucundaki Roma dönemi kutsal yapılarındandır.",
+      "highlight": "Ayakta duran Korint sütunlarını ve üstlerindeki bezemeli taş sırasını inceleyin.",
+      "route": "Limandan yarımadanın ucuna ilerleyin. Sütunları hem kıyı boyunca hem de avlu tarafındaki açık alandan görün."
+    },
+    "en": {
+      "name": "Temple of Apollo at Side",
+      "intro": "The Temple of Apollo is a Roman-era sanctuary at the seaward tip of Side’s peninsula.",
+      "highlight": "Look up at the standing Corinthian columns and the decorated stonework above them.",
+      "route": "Walk from the harbor toward the tip of the peninsula. Look at the columns from the shoreline and the open area on the inland side."
+    },
+    "de": {
+      "name": "Apollontempel in Side",
+      "intro": "Der Apollontempel ist ein Heiligtum aus römischer Zeit an der seeseitigen Spitze der Halbinsel von Side.",
+      "highlight": "Schauen Sie zu den aufgerichteten korinthischen Säulen und dem verzierten Gebälk hinauf.",
+      "route": "Gehen Sie vom Hafen zur Spitze der Halbinsel. Betrachten Sie die Säulen vom Ufer und vom freien Platz auf der Landseite."
+    },
+    "photo": {
+      "url": "https://commons.wikimedia.org/wiki/File:2023-01-16_Temple_of_Apollo,_Side,_Turkey_2.jpg",
+      "width": 960,
+      "height": 720
+    }
+  },
+  {
+    "slug": "lyrbe",
+    "district": "Manavgat",
+    "area": "Bucakşeyhler",
+    "kind": "ruin",
+    "source": "https://antalya.ktb.gov.tr/TR-175446/muzeler-ve-oren-yerleri.html",
+    "manager": null,
+    "tr": {
+      "name": "Lyrbe Antik Kenti",
+      "intro": "Manavgat’ın iç kesimindeki ormanlık yamaçta yer alan kent, Seleukeia adıyla da anılır.",
+      "highlight": "Agoranın çevresindeki duvar açıklıkları, meydanı sınırlayan yapıların düzenini gösterir.",
+      "route": "Bucakşeyhler üzerinden yaklaşın. Açık ziyaret yolundan agorayı görün ve aynı güzergâhtan dönün."
+    },
+    "en": {
+      "name": "Lyrbe Ancient City",
+      "intro": "The ancient city in the wooded hills inland from Manavgat is also known as Seleukeia.",
+      "highlight": "Openings in the masonry around the agora show how buildings bordered the square.",
+      "route": "Approach via Bucakşeyhler. View the agora from the open visitor path and return the same way."
+    },
+    "de": {
+      "name": "Antike Stadt Lyrbe",
+      "intro": "Die antike Stadt in den bewaldeten Hügeln im Hinterland von Manavgat ist auch als Seleukeia bekannt.",
+      "highlight": "Öffnungen im Mauerwerk rund um die Agora zeigen, wie die Gebäude den Platz einfassten.",
+      "route": "Kommen Sie über Bucakşeyhler. Betrachten Sie die Agora vom freigegebenen Weg und kehren Sie auf derselben Strecke zurück."
+    },
+    "photo": {
+      "url": "https://commons.wikimedia.org/wiki/File:Seleukia(Turkey)2012.jpg",
+      "width": 960,
+      "height": 604
+    }
+  },
+  {
+    "slug": "selge",
+    "district": "Manavgat",
+    "area": "Altınkaya",
+    "kind": "ruin",
+    "source": "https://antalya.ktb.gov.tr/TR-317582/selge.html",
+    "manager": null,
+    "tr": {
+      "name": "Selge Antik Kenti",
+      "intro": "Pisidya’nın dağlık kentlerinden Selge, bugünkü Altınkaya köyünün yanında yer alır.",
+      "highlight": "Tiyatronun taş oturma sıralarına ve yapının yamaçla bütünleşmesine dikkat edin.",
+      "route": "Altınkaya’ya çıkan dağ yolunu kullanın ve köydeki geçişleri açık bırakın. Tiyatroyu açık ziyaret noktalarından görün."
+    },
+    "en": {
+      "name": "Selge Ancient City",
+      "intro": "Selge was a mountain city of Pisidia and stands beside the present-day village of Altınkaya.",
+      "highlight": "Notice the stone seating of the theater and how it fits into the slope.",
+      "route": "Take the mountain road to Altınkaya and keep the village passages clear. See the theater from places open to visitors."
+    },
+    "de": {
+      "name": "Antike Stadt Selge",
+      "intro": "Selge war eine Bergstadt Pisidiens und liegt neben dem heutigen Dorf Altınkaya.",
+      "highlight": "Achten Sie auf die steinernen Sitzreihen des Theaters und darauf, wie der Bau in den Hang eingebettet ist.",
+      "route": "Fahren Sie über die Bergstraße nach Altınkaya und halten Sie die Dorfdurchgänge frei. Sehen Sie sich das Theater von den freigegebenen Stellen an."
+    },
+    "photo": {
+      "url": "https://commons.wikimedia.org/wiki/File:Selge_08_04_2015_Theater_von_Selge.jpg",
+      "width": 960,
+      "height": 715
+    }
+  },
+  {
+    "slug": "oluk-kopru",
+    "district": "Manavgat",
+    "area": "Beşkonak",
+    "kind": "bridge",
+    "source": "https://en.wikipedia.org/wiki/Eurymedon_Bridge_(Selge)",
+    "manager": null,
+    "tr": {
+      "name": "Oluk Köprü",
+      "intro": "Oluk Köprü, Köprüçay’ın dar boğazında yer alan taş kemerli tarihi geçittir.",
+      "highlight": "Kemerin kayalık iki yakaya nasıl oturduğunu köprü yaklaşımından görün.",
+      "route": "Beşkonak yönündeki Oluk Köprü işaretini kullanın. Dar geçitte araçlara yol verin ve fotoğraf için yaklaşımda durun."
+    },
+    "en": {
+      "name": "Oluk Bridge",
+      "intro": "Oluk Bridge is a historic stone arch crossing where the Köprüçay narrows.",
+      "highlight": "From the approach, see how the arch is set against the rock on both sides.",
+      "route": "Use the Oluk Bridge pin in the Beşkonak area. Give vehicles room on the narrow crossing and shoot from the approach."
+    },
+    "de": {
+      "name": "Oluk-Brücke",
+      "intro": "Die Oluk-Brücke ist ein historischer Steinbogenübergang an einer Engstelle des Köprüçay.",
+      "highlight": "Sehen Sie vom Brückenzugang, wie der Bogen beidseitig auf dem Fels aufsitzt.",
+      "route": "Nutzen Sie die Markierung für die Oluk-Brücke bei Beşkonak. Lassen Sie Fahrzeugen auf der schmalen Brücke Platz und fotografieren Sie vom Zugang."
+    },
+    "photo": {
+      "url": "https://commons.wikimedia.org/wiki/File:Eurymedon_Bridge,_Selge,_Turkey._Pic_02.jpg",
+      "width": 675,
+      "height": 900
+    }
+  },
+  {
+    "slug": "tazi-kanyonu",
+    "district": "Manavgat",
+    "area": "Gaziler",
+    "kind": "nature",
+    "source": "https://antalya.com/parks/tazi-kanyonu",
+    "manager": null,
+    "tr": {
+      "name": "Tazı Kanyonu",
+      "intro": "Köprüçay’ın derin vadisi, Tazı Kanyonu’nda kaya duvarları arasından görülür.",
+      "highlight": "Dik yamaçların ölçeğini görmek için kadraja karşı sırttaki ormanı da alın.",
+      "route": "Gaziler yönündeki seyir noktasını ayrı hedef seçin. Falez kenarına yaklaşmadan açık seyir alanında kalın."
+    },
+    "en": {
+      "name": "Tazı Canyon",
+      "intro": "At Tazı Canyon, the deep Köprüçay valley comes into view between walls of rock.",
+      "highlight": "Include the forest on the opposite ridge to convey the size of the cliffs.",
+      "route": "Set the viewpoint near Gaziler as a separate destination. Stay in the visitor area well back from the cliff edge."
+    },
+    "de": {
+      "name": "Tazı-Schlucht",
+      "intro": "An der Tazı-Schlucht öffnet sich der Blick ins tiefe Köprüçay-Tal zwischen Felswänden.",
+      "highlight": "Nehmen Sie den Wald auf dem gegenüberliegenden Rücken ins Bild, um die Höhe der Felswände zu zeigen.",
+      "route": "Wählen Sie den Aussichtspunkt bei Gaziler als eigenes Ziel. Bleiben Sie im Besucherbereich mit Abstand zur Felskante."
+    },
+    "photo": {
+      "url": "https://commons.wikimedia.org/wiki/File:Tazi_Canyon_viewpoint,_2024.jpg",
+      "width": 960,
+      "height": 723
+    }
+  },
+  {
+    "slug": "oymapinar-baraji",
+    "district": "Manavgat",
+    "area": "Oymapınar",
+    "kind": "nature",
+    "source": "https://en.wikipedia.org/wiki/Oymap%C4%B1nar_Dam",
+    "manager": null,
+    "tr": {
+      "name": "Oymapınar Baraj Gölü",
+      "intro": "Manavgat Çayı üzerindeki baraj gölü, dağların arasına uzanan koylarıyla tanınır.",
+      "highlight": "Dağ sırtlarıyla suyun kıvrımlarını karşılaştırın. Tekne gezisine çıkacaksanız iskeleyi önceden seçin.",
+      "route": "Oymapınar yönünden göle gidin. Manzara için ziyaretçilere ayrılan bir noktada durun ve baraj tesisine girmeyin."
+    },
+    "en": {
+      "name": "Oymapınar Reservoir",
+      "intro": "The reservoir on the Manavgat River extends into bays between the mountains.",
+      "highlight": "Look at how the curves of the water follow the ridges. If taking a boat trip, confirm the pier first.",
+      "route": "Approach the lake from Oymapınar. Stop at a public viewing area and stay outside operational dam facilities."
+    },
+    "de": {
+      "name": "Oymapınar-Stausee",
+      "intro": "Der Stausee am Manavgat-Fluss zieht sich mit Buchten zwischen die Berge.",
+      "highlight": "Achten Sie darauf, wie die Wasserlinien den Bergrücken folgen. Klären Sie vor einer Bootsfahrt die Anlegestelle.",
+      "route": "Fahren Sie über Oymapınar an. Halten Sie an einem öffentlichen Aussichtspunkt und bleiben Sie außerhalb der Betriebsanlagen."
+    },
+    "photo": {
+      "url": "https://commons.wikimedia.org/wiki/File:Arch_dam_Oymapinar_(Manavgat_River,_Turkey).JPG",
+      "width": 960,
+      "height": 720
+    }
+  },
+  {
+    "slug": "altinbesik-magarasi",
+    "district": "İbradı",
+    "area": "Ürünlü",
+    "kind": "cave",
+    "source": "https://ekotaban.tarimorman.gov.tr/alan/1685",
+    "manager": "Doğa Koruma ve Milli Parklar Genel Müdürlüğü",
+    "tr": {
+      "name": "Altınbeşik Mağarası Milli Parkı",
+      "intro": "Ürünlü yakınındaki karst mağarası, girişindeki yeraltı gölüyle tanınır.",
+      "highlight": "Girişte kaya kemeriyle su yüzeyinin yansımasını birlikte görün.",
+      "route": "Ürünlü’den milli park girişine gidin. Mağara gezisi için görevlinin su seviyesi ve tekne duyurularını izleyin."
+    },
+    "en": {
+      "name": "Altınbeşik Cave National Park",
+      "intro": "The karst cave near Ürünlü is known for the underground lake at its entrance.",
+      "highlight": "Look for the rock arch and its reflection on the water at the entrance.",
+      "route": "Approach the park from Ürünlü. Follow staff notices on water levels and boats for any trip inside."
+    },
+    "de": {
+      "name": "Nationalpark Altınbeşik-Höhle",
+      "intro": "Die Karsthöhle bei Ürünlü ist für den unterirdischen See am Eingang bekannt.",
+      "highlight": "Betrachten Sie den Felsbogen und seine Spiegelung auf dem Wasser am Eingang.",
+      "route": "Fahren Sie über Ürünlü zum Nationalpark. Beachten Sie für den Höhlenbesuch die Hinweise zu Wasserstand und Booten."
+    },
+    "photo": {
+      "url": "https://commons.wikimedia.org/wiki/File:Alt%C4%B1nbe%C5%9Fik_Cave_National_Park.jpg",
+      "width": 960,
+      "height": 615
+    }
+  },
+  {
+    "slug": "alara-kalesi",
+    "district": "Alanya",
+    "area": "Çakallar",
+    "kind": "ruin",
+    "source": "https://en.wikipedia.org/wiki/Alara_Castle",
+    "manager": null,
+    "tr": {
+      "name": "Alara Kalesi",
+      "intro": "Alara Çayı üzerindeki kayalık tepe, kalenin nehir vadisine hâkim konumunu açıklar.",
+      "highlight": "Aşağıdan bakınca savunma duvarlarının kayalık sırtı nasıl izlediği görülür.",
+      "route": "Çakallar yönünden Alara vadisine inin. Kale siluetini tabandan görün ve kapalı geçitlere girmeyin."
+    },
+    "en": {
+      "name": "Alara Castle",
+      "intro": "The rocky hill above the Alara River explains why the castle commands the valley.",
+      "highlight": "From below, look at how the defensive walls follow the rocky ridge.",
+      "route": "Approach the Alara valley via Çakallar. View the castle from below and leave closed passages alone."
+    },
+    "de": {
+      "name": "Burg Alara",
+      "intro": "Der Felshügel über dem Alara-Fluss erklärt die beherrschende Lage der Burg im Tal.",
+      "highlight": "Von unten lässt sich erkennen, wie die Wehrmauern dem felsigen Grat folgen.",
+      "route": "Fahren Sie über Çakallar ins Alara-Tal. Betrachten Sie die Burg von unten und betreten Sie keine gesperrten Durchgänge."
+    },
+    "photo": {
+      "url": "https://commons.wikimedia.org/wiki/File:Tuerk41.jpg",
+      "width": 675,
+      "height": 900
+    }
+  },
+  {
+    "slug": "yukari-duden",
+    "district": "Kepez",
+    "area": "Varsak",
+    "kind": "nature",
+    "source": "https://www.antalya.bel.tr/tr/haber-detay/duden-selalesi-900-bin-ziyaretci-agirladi",
+    "manager": "Antalya Büyükşehir Belediyesi",
+    "tr": {
+      "name": "Yukarı Düden Şelalesi",
+      "intro": "Kepez’deki Yukarı Düden, suyun iç kesimde kayalık bir havzaya döküldüğü şelaledir.",
+      "highlight": "Kayalık havzada su perdesinin iki yanındaki oyukları ve bitki örtüsünü karşılaştırın.",
+      "route": "Varsak’taki Yukarı Düden girişini seçin. Islak basamaklarda yavaşlayın ve şelaleyi açık seyir alanından izleyin."
+    },
+    "en": {
+      "name": "Upper Düden Waterfall",
+      "intro": "Upper Düden in Kepez drops into a rocky basin inland.",
+      "highlight": "Compare the recesses and vegetation on either side of the curtain of water.",
+      "route": "Choose the Upper Düden entrance in Varsak. Take wet steps slowly and view the falls from the open platforms."
+    },
+    "de": {
+      "name": "Oberer Düden-Wasserfall",
+      "intro": "Der Obere Düden in Kepez stürzt im Landesinneren in ein felsiges Becken.",
+      "highlight": "Vergleichen Sie Felsnischen und Bewuchs auf beiden Seiten des Wasservorhangs.",
+      "route": "Wählen Sie den Eingang zum Oberen Düden in Varsak. Gehen Sie auf nassen Stufen langsam und bleiben Sie auf den offenen Aussichtsflächen."
+    },
+    "photo": {
+      "url": "https://commons.wikimedia.org/wiki/File:Upper_Duden_Falls.jpg",
+      "width": 643,
+      "height": 900
+    }
+  },
+  {
+    "slug": "asagi-duden",
+    "district": "Muratpaşa",
+    "area": "Çağlayan",
+    "kind": "nature",
+    "source": "https://antalya.bel.tr/tr/kaleici",
+    "manager": null,
+    "tr": {
+      "name": "Aşağı Düden Şelalesi",
+      "intro": "Düden Çayı burada falezden doğrudan Akdeniz’e dökülür.",
+      "highlight": "Suyun denize ulaştığı çizgiyi ve falezin yüksekliğini parkın üst kotundan görün.",
+      "route": "Çağlayan’daki Düden Park’a gidin. Falez boyunca korkuluklu seyir noktalarını kullanın."
+    },
+    "en": {
+      "name": "Lower Düden Waterfall",
+      "intro": "Here the Düden stream drops straight over the sea cliff into the Mediterranean.",
+      "highlight": "From the upper park path, look at where the water hits the sea and how high the cliff rises above it.",
+      "route": "Head to Düden Park in Çağlayan. Use the railed viewpoints along the cliff."
+    },
+    "de": {
+      "name": "Unterer Düden-Wasserfall",
+      "intro": "Hier stürzt der Düden-Bach über die Steilküste direkt ins Mittelmeer.",
+      "highlight": "Vom oberen Parkweg sehen Sie, wo das Wasser auf das Meer trifft und wie hoch die Klippe darüber aufragt.",
+      "route": "Gehen Sie zum Düden-Park in Çağlayan. Nutzen Sie die Aussichtspunkte mit Geländer entlang der Klippe."
+    },
+    "photo": {
+      "url": "https://commons.wikimedia.org/wiki/File:Lower_Duden_Falls.jpg",
+      "width": 720,
+      "height": 900
+    }
+  },
+  {
+    "slug": "sandland",
+    "district": "Muratpaşa",
+    "area": "Lara Plajı",
+    "kind": "venue",
+    "source": "https://www.sandlandantalya.com/en/visiting-hours/",
+    "manager": "Sandland Antalya",
+    "tr": {
+      "name": "Sandland Kum Heykel Müzesi",
+      "intro": "Lara kıyısındaki açık hava sergisinde kumdan yapılmış büyük heykeller sergilenir.",
+      "highlight": "Önce heykelleri uzaktan bütün olarak görün, sonra yakın planda figürlerin oyulmuş ayrıntılarına bakın.",
+      "route": "Lara sahilinde müzenin kendi girişini arayın. Sergi güzergâhında kum heykellerin çevresindeki sınırları izleyin."
+    },
+    "en": {
+      "name": "Sandland Sand Sculpture Museum",
+      "intro": "This outdoor exhibition on the Lara coast displays large sculptures made from sand.",
+      "highlight": "Start with a wide view of each sculpture and then look closely at the carved details of its figures.",
+      "route": "Find the museum’s own entrance along Lara beach. Follow the exhibition trail and respect the barriers around the sculptures."
+    },
+    "de": {
+      "name": "Sandland-Sandskulpturenmuseum",
+      "intro": "In dieser Freiluftausstellung an der Lara-Küste stehen große Skulpturen aus Sand.",
+      "highlight": "Betrachten Sie die Skulpturen zunächst aus der Distanz und schauen Sie sich dann die herausgearbeiteten Details der Figuren an.",
+      "route": "Suchen Sie am Lara-Strand den eigenen Museumseingang. Folgen Sie dem Ausstellungsweg und beachten Sie die Absperrungen um die Skulpturen."
+    },
+    "photo": {
+      "url": "https://commons.wikimedia.org/wiki/File:Sandland,_Internationales_Sandskulpturenfestival_in_Lara,_Antalya.JPG",
+      "width": 960,
+      "height": 720
+    }
+  },
+  {
+    "slug": "hadrian-kapisi",
+    "district": "Muratpaşa",
+    "area": "Barbaros",
+    "kind": "monument",
+    "source": "https://www.kulturportali.gov.tr/turkiye/antalya/turizmaktiviteleri/tarih-ve-kultur-gezileri",
+    "manager": null,
+    "tr": {
+      "name": "Hadrian Kapısı",
+      "intro": "Üç kemerli Roma kapısı Hadrianus onuruna inşa edilmiştir ve Kaleiçi’nin girişlerinden biridir.",
+      "highlight": "Yan kuleler ile kemerlerin arasındaki mermer sütunları ayrı ayrı inceleyin.",
+      "route": "Atatürk Caddesi tarafından yaklaşın. Kapıyı caddeden görün ve açık geçitten Kaleiçi’ne devam edin."
+    },
+    "en": {
+      "name": "Hadrian’s Gate",
+      "intro": "Built in honor of Hadrian, this Roman triple arch is one of the entrances to Kaleiçi.",
+      "highlight": "Compare the flanking towers with the marble columns between the arches.",
+      "route": "Approach from Atatürk Caddesi. View the gate from the street and continue through the open passage into Kaleiçi."
+    },
+    "de": {
+      "name": "Hadrianstor",
+      "intro": "Der römische Dreibogen zu Ehren Hadrians ist einer der Zugänge zur Altstadt Kaleiçi.",
+      "highlight": "Vergleichen Sie die seitlichen Türme mit den Marmorsäulen zwischen den Bögen.",
+      "route": "Kommen Sie von der Atatürk Caddesi. Betrachten Sie das Tor von der Straße und gehen Sie durch den offenen Durchgang nach Kaleiçi."
+    },
+    "photo": {
+      "url": "https://commons.wikimedia.org/wiki/File:P9271452_Hadrians_Gate.jpg",
+      "width": 960,
+      "height": 720
+    }
+  },
+  {
+    "slug": "hidirlik-kulesi",
+    "district": "Muratpaşa",
+    "area": "Kılınçarslan",
+    "kind": "monument",
+    "source": "https://antalya.bel.tr/tr/kaleici",
+    "manager": null,
+    "tr": {
+      "name": "Hıdırlık Kulesi",
+      "intro": "Kaleiçi’nin güney ucundaki taş kulede silindirik gövde kare bir kaide üzerinde yükselir.",
+      "highlight": "Kıyı çizgisini arkanıza alıp kare ve yuvarlak bölümlerin birleşimine bakın.",
+      "route": "Karaalioğlu Parkı tarafından kuleye yürüyün. Dış cepheyi açık yoldan gördükten sonra Kaleiçi sokaklarına dönün."
+    },
+    "en": {
+      "name": "Hıdırlık Tower",
+      "intro": "At the southern end of Kaleiçi, the tower’s cylindrical stone body rises from a square base.",
+      "highlight": "With the sea behind you, look at where the square and round parts of the tower meet.",
+      "route": "Walk over from Karaalioğlu Park. View the tower from the public path and continue into the streets of Kaleiçi."
+    },
+    "de": {
+      "name": "Hıdırlık-Turm",
+      "intro": "Am Südende von Kaleiçi erhebt sich der zylindrische Steinturm auf einem quadratischen Sockel.",
+      "highlight": "Schauen Sie mit dem Meer im Rücken auf den Übergang vom quadratischen zum runden Teil.",
+      "route": "Kommen Sie zu Fuß vom Karaalioğlu-Park. Sehen Sie den Turm vom öffentlichen Weg aus und gehen Sie weiter durch die Altstadtgassen."
+    },
+    "photo": {
+      "url": "https://commons.wikimedia.org/wiki/File:H%C4%B1d%C4%B1rl%C4%B1k_Tower_01.jpg",
+      "width": 960,
+      "height": 662
+    }
+  },
+  {
+    "slug": "yivli-minare",
+    "district": "Muratpaşa",
+    "area": "Selçuk",
+    "kind": "mosque",
+    "source": "https://antalya.bel.tr/tr/kaleici",
+    "manager": null,
+    "tr": {
+      "name": "Yivli Minare Camii",
+      "intro": "Selçuklu mirasının belirgin yapılarından olan minare, düşey yivleriyle Antalya siluetinde seçilir.",
+      "highlight": "Tuğla gövdedeki düşey yivlerin ışık ve gölgeyle nasıl öne çıktığına bakın.",
+      "route": "Kale Kapısı çevresinden külliyeye yürüyün. Giriş ve namaz düzenine uyarak dış avludan başlayın."
+    },
+    "en": {
+      "name": "Yivli Minare Mosque",
+      "intro": "The fluted minaret is a distinctive Seljuk landmark on Antalya’s skyline.",
+      "highlight": "Watch how light and shadow pick out the vertical flutes in the brick shaft.",
+      "route": "Walk to the complex from the Kale Kapısı area. Start in the outer courtyard and respect prayer and access rules."
+    },
+    "de": {
+      "name": "Yivli-Minare-Moschee",
+      "intro": "Das gerippte Minarett ist ein markantes seldschukisches Wahrzeichen in der Silhouette Antalyas.",
+      "highlight": "Achten Sie darauf, wie Licht und Schatten die senkrechten Rillen im Ziegelschaft betonen.",
+      "route": "Gehen Sie von Kale Kapısı zur Anlage. Beginnen Sie im äußeren Hof und beachten Sie Gebetszeiten und Zutrittsregeln."
+    },
+    "photo": {
+      "url": "https://commons.wikimedia.org/wiki/File:Yivli_Minaret_Mosque_Antalya.jpg",
+      "width": 960,
+      "height": 722
+    }
+  },
+  {
+    "slug": "korkut-camii",
+    "district": "Muratpaşa",
+    "area": "Kılınçarslan",
+    "kind": "mosque",
+    "source": "https://www.kulturportali.gov.tr/turkiye/antalya/turizmaktiviteleri/tarih-ve-kultur-gezileri",
+    "manager": null,
+    "tr": {
+      "name": "Şehzade Korkut Camii",
+      "intro": "Kesik Minare adıyla da bilinen yapı, Kaleiçi’nde antik, Bizans ve Osmanlı dönemlerinin izlerini taşır.",
+      "highlight": "Dış duvarlardaki farklı taş örgülerini ve minarenin gövdesini inceleyin.",
+      "route": "Hesapçı Sokak yönünden yaklaşın. Önce yapı çevresini sokaktan görün, sonra girişteki ziyaret düzenini izleyin."
+    },
+    "en": {
+      "name": "Şehzade Korkut Mosque",
+      "intro": "Also known as Kesik Minare, this Kaleiçi landmark preserves traces of antiquity and the Byzantine and Ottoman eras.",
+      "highlight": "Compare the different masonry along the outside walls and look up at the minaret shaft.",
+      "route": "Approach from Hesapçı Sokak. View the building from the street first, then follow the visitor arrangements at the entrance."
+    },
+    "de": {
+      "name": "Şehzade-Korkut-Moschee",
+      "intro": "Der auch als Kesik Minare bekannte Bau in Kaleiçi bewahrt Spuren der Antike, der byzantinischen und der osmanischen Zeit.",
+      "highlight": "Vergleichen Sie das unterschiedliche Mauerwerk an den Außenwänden und betrachten Sie den Schaft des Minaretts.",
+      "route": "Kommen Sie über die Hesapçı Sokak. Sehen Sie sich das Bauwerk zuerst von der Straße an und beachten Sie am Eingang die Besuchsregeln."
+    },
+    "photo": {
+      "url": "https://commons.wikimedia.org/wiki/File:Antalya_-_Kesik_Minare_1.jpg",
+      "width": 600,
+      "height": 900
+    }
+  },
+  {
+    "slug": "karaalioglu-parki",
+    "district": "Muratpaşa",
+    "area": "Kılınçarslan",
+    "kind": "park",
+    "source": "https://antalya.bel.tr/tr/kaleici",
+    "manager": null,
+    "tr": {
+      "name": "Karaalioğlu Parkı",
+      "intro": "Kaleiçi’nin güneyindeki park, Antalya Körfezi’ne yukarıdan bakan bir yürüyüş alanıdır.",
+      "highlight": "Ağaçlı yürüyüş yollarından açık teraslara çıktığınızda körfez manzarası genişler.",
+      "route": "Işıklar tarafından parka girin. Terasları dolaştıktan sonra yürüyüşü Hıdırlık Kulesi yönünde uzatın."
+    },
+    "en": {
+      "name": "Karaalioğlu Park",
+      "intro": "The park south of Kaleiçi offers a walk above the Gulf of Antalya.",
+      "highlight": "The view of the gulf opens up as you move from the tree-lined paths onto the terraces.",
+      "route": "Enter from the Işıklar side. Visit the terraces, then extend the walk toward Hıdırlık Tower."
+    },
+    "de": {
+      "name": "Karaalioğlu-Park",
+      "intro": "Der Park südlich von Kaleiçi bietet einen Spaziergang oberhalb des Golfs von Antalya.",
+      "highlight": "Der Blick auf den Golf weitet sich, wenn Sie von den baumbestandenen Wegen auf die Terrassen treten.",
+      "route": "Betreten Sie den Park von Işıklar aus. Besuchen Sie die Terrassen und gehen Sie anschließend weiter in Richtung Hıdırlık-Turm."
+    },
+    "photo": {
+      "url": "https://commons.wikimedia.org/wiki/File:Worker_and_Son_monument_on_Antalya.JPG",
+      "width": 960,
+      "height": 720
+    }
+  },
+  {
+    "slug": "karain-magarasi",
+    "district": "Döşemealtı",
+    "area": "Yağca",
+    "kind": "cave",
+    "source": "https://muze.gov.tr/muze-detay?distId=MRK&sectionId=KRM01",
+    "manager": "T.C. Kültür ve Turizm Bakanlığı · Antalya Müzesi Müdürlüğü",
+    "tr": {
+      "name": "Karain Mağarası",
+      "intro": "Yağca yakınındaki Karain, Paleolitik dönem buluntularıyla tanınan bir mağaradır.",
+      "highlight": "Girişe çıkan yamaçtan ovaya bakın, ardından mağaranın doğal odalarının ölçüsünü gözlemleyin.",
+      "route": "Yağca üzerinden ziyaret girişine ulaşın. Basamaklı tırmanışı günün serin kısmına bırakın ve içeride açık rotayı kullanın."
+    },
+    "en": {
+      "name": "Karain Cave",
+      "intro": "Near Yağca, Karain Cave is known for its Paleolithic finds.",
+      "highlight": "Look across the plain from the slope, then take in the scale of the cave’s natural chambers.",
+      "route": "Reach the visitor entrance through Yağca. Save the stepped ascent for a cooler part of the day and stay on the open route inside."
+    },
+    "de": {
+      "name": "Karain-Höhle",
+      "intro": "Die Karain-Höhle bei Yağca ist für ihre altsteinzeitlichen Funde bekannt.",
+      "highlight": "Blicken Sie vom Hang über die Ebene und achten Sie dann auf die Größe der natürlichen Höhlenräume.",
+      "route": "Fahren Sie über Yağca zum Besuchereingang. Legen Sie den Treppenaufstieg auf eine kühlere Tageszeit und bleiben Sie drinnen auf dem freigegebenen Weg."
+    },
+    "photo": {
+      "url": "https://commons.wikimedia.org/wiki/File:Karain.JPG",
+      "width": 960,
+      "height": 622
+    }
+  },
+  {
+    "slug": "termessos",
+    "district": "Döşemealtı",
+    "area": "Güllük Dağı",
+    "kind": "ruin",
+    "source": "https://muze.gov.tr/muze-detay?DistId=TRM&SectionId=TRM02",
+    "manager": "T.C. Kültür ve Turizm Bakanlığı · Antalya Müzesi Müdürlüğü",
+    "tr": {
+      "name": "Termessos Antik Kenti",
+      "intro": "Pisidya kenti Termessos, Güllük Dağı’nın kayalık arazisine yerleşmiştir.",
+      "highlight": "Tiyatro çevresinde kentin dağ sırtına nasıl uyduğunu ve açık taş yapılarla ormanın sınırını inceleyin.",
+      "route": "Milli park girişinden örenyeri yolunu izleyin. Ziyaret yolunda su ve dönüş için zaman ayırın."
+    },
+    "en": {
+      "name": "Termessos Ancient City",
+      "intro": "The Pisidian city of Termessos occupies the rocky terrain of Güllük Dağı.",
+      "highlight": "Near the theater, see how the city follows the ridge and where its exposed masonry meets the woodland.",
+      "route": "From the national park entrance, follow the archaeological site road. Carry water and allow time for the return walk."
+    },
+    "de": {
+      "name": "Antike Stadt Termessos",
+      "intro": "Die pisidische Stadt Termessos liegt im felsigen Gelände des Güllük Dağı.",
+      "highlight": "Sehen Sie am Theater, wie sich die Stadt dem Bergrücken anpasst und wo das Mauerwerk auf den Wald trifft.",
+      "route": "Folgen Sie vom Nationalparkeingang der Straße zur Ausgrabungsstätte. Nehmen Sie Wasser mit und planen Sie Zeit für den Rückweg ein."
+    },
+    "photo": {
+      "url": "https://commons.wikimedia.org/wiki/File:Termessos_-_Theater.jpg",
+      "width": 960,
+      "height": 551
+    }
+  },
+  {
+    "slug": "evdir-han",
+    "district": "Döşemealtı",
+    "area": "Yeşilbayır",
+    "kind": "monument",
+    "source": "https://antalya.tarimorman.gov.tr/Sayfalar/Detay.aspx?SayfaId=1",
+    "manager": null,
+    "tr": {
+      "name": "Evdir Han",
+      "intro": "Evdir Han, Antalya’dan iç bölgelere uzanan yol üzerindeki Selçuklu kervansaraylarından biridir.",
+      "highlight": "Sivri kemerli giriş portalını ve açık avluyu çevreleyen taş sıralarını inceleyin.",
+      "route": "Yeşilbayır çevresindeki han girişine gidin. Yol kenarına taşmadan ana portalın karşısından bakın."
+    },
+    "en": {
+      "name": "Evdir Han Caravanserai",
+      "intro": "Evdir Han is a Seljuk caravanserai on the old route from Antalya to the interior.",
+      "highlight": "Look for the pointed entrance portal and the lines of masonry surrounding the open courtyard.",
+      "route": "Head to the caravanserai entrance near Yeşilbayır. View the main portal from opposite without stepping into traffic."
+    },
+    "de": {
+      "name": "Karawanserei Evdir Han",
+      "intro": "Evdir Han ist eine seldschukische Karawanserei an der alten Straße von Antalya ins Landesinnere.",
+      "highlight": "Betrachten Sie das spitzbogige Portal und die Steinreihen um den offenen Hof.",
+      "route": "Gehen Sie zum Eingang bei Yeşilbayır. Betrachten Sie das Hauptportal von gegenüber, ohne auf die Fahrbahn zu treten."
+    },
+    "photo": {
+      "url": "https://commons.wikimedia.org/wiki/File:Evdir2.jpg",
+      "width": 960,
+      "height": 635
+    }
+  },
+  {
+    "slug": "kirkgoz-han",
+    "district": "Döşemealtı",
+    "area": "Bıyıklı",
+    "kind": "monument",
+    "source": "https://beta.kulturportali.gov.tr/turkiye/antalya/gezilecekyer/kirk-goz-koprusu-1",
+    "manager": null,
+    "tr": {
+      "name": "Kırkgöz Han",
+      "intro": "Kırkgöz Han, Antalya’dan kuzeye çıkan tarihî güzergâhtaki Selçuklu kervansaraylarındandır.",
+      "highlight": "Yüksek çevre duvarlarının giriş açıklığına ve avluya nasıl yön verdiğini gözlemleyin.",
+      "route": "Haritada Kırkgöz Han’ı hedefleyin. Yoldan ayrılan araç girişini kullanın ve dış cepheden başlayın."
+    },
+    "en": {
+      "name": "Kırkgöz Han Caravanserai",
+      "intro": "Kırkgöz Han is a Seljuk caravanserai on the historic road north from Antalya.",
+      "highlight": "Look at how the high outer walls direct movement toward the gateway and courtyard.",
+      "route": "Set Kırkgöz Han as your map destination. Use the turnoff and start with the outside wall."
+    },
+    "de": {
+      "name": "Karawanserei Kırkgöz Han",
+      "intro": "Kırkgöz Han ist eine seldschukische Karawanserei an der historischen Nordroute von Antalya.",
+      "highlight": "Achten Sie darauf, wie die hohen Außenmauern den Weg zum Tor und in den Hof lenken.",
+      "route": "Geben Sie Kırkgöz Han als Kartenziel ein. Nutzen Sie die Abzweigung und beginnen Sie an der Außenmauer."
+    },
+    "photo": {
+      "url": "https://commons.wikimedia.org/wiki/File:K%C4%B1rkg%C3%B6zhan03.jpg",
+      "width": 960,
+      "height": 497
+    }
+  },
+  {
+    "slug": "antalya-saat-kulesi",
+    "district": "Muratpaşa",
+    "area": "Kale Kapısı",
+    "kind": "monument",
+    "source": "https://antalya.bel.tr/tr/kaleici",
+    "manager": null,
+    "tr": {
+      "name": "Antalya Saat Kulesi",
+      "intro": "Saat Kulesi, Kalekapısı’nda sur hattının kent meydanına açıldığı noktayı işaretler.",
+      "highlight": "Saatin bulunduğu kare üst bölümle altındaki daha geniş taş kaideyi karşılaştırın.",
+      "route": "Kalekapısı meydanına yürüyün. Kuleyi meydandan görün ve ardından sur kenarından Kaleiçi’ne geçin."
+    },
+    "en": {
+      "name": "Antalya Clock Tower",
+      "intro": "The clock tower marks the point at Kale Kapısı where the old walls meet the city square.",
+      "highlight": "Compare the square upper section that holds the clock with the broader stone base below.",
+      "route": "Walk to Kale Kapısı square. See the tower from the square, then enter Kaleiçi along the wall."
+    },
+    "de": {
+      "name": "Uhrturm von Antalya",
+      "intro": "Der Uhrturm markiert bei Kale Kapısı die Stelle, an der die Altstadtmauer auf den Platz trifft.",
+      "highlight": "Vergleichen Sie den quadratischen oberen Abschnitt mit der Uhr und den breiteren steinernen Sockel.",
+      "route": "Gehen Sie zum Platz bei Kale Kapısı. Betrachten Sie den Turm vom Platz und gehen Sie dann an der Mauer entlang nach Kaleiçi."
+    },
+    "photo": {
+      "url": "https://commons.wikimedia.org/wiki/File:Antalya_Saat_Kulesi_clock_tower,_Antalya,_Turkey.jpg",
+      "width": 675,
+      "height": 900
+    }
+  },
+  {
+    "slug": "tekeli-mehmet-pasa-camii",
+    "district": "Muratpaşa",
+    "area": "Kale Kapısı",
+    "kind": "mosque",
+    "source": "https://antalya.bel.tr/tr/kaleici",
+    "manager": null,
+    "tr": {
+      "name": "Tekeli Mehmet Paşa Camii",
+      "intro": "Kalekapısı yakınındaki Osmanlı camisinin kubbeleri ve minaresi tarihî meydanın siluetine katılır.",
+      "highlight": "Ana kubbeyle yan örtülerin değişen yüksekliklerini avlu yaklaşımından inceleyin.",
+      "route": "Saat Kulesi yanından camiye yürüyün. Namaz sırasında cemaatin giriş yolunu açık bırakın."
+    },
+    "en": {
+      "name": "Tekeli Mehmet Paşa Mosque",
+      "intro": "The domes and minaret of this Ottoman mosque near Kale Kapısı shape the skyline of the historic square.",
+      "highlight": "From the courtyard approach, compare the height of the main dome with the lower roofs around it.",
+      "route": "Walk to the mosque from the clock tower. Keep the entrance route clear during prayers."
+    },
+    "de": {
+      "name": "Tekeli-Mehmet-Paşa-Moschee",
+      "intro": "Die Kuppeln und das Minarett dieser osmanischen Moschee bei Kale Kapısı prägen die Silhouette des historischen Platzes.",
+      "highlight": "Vergleichen Sie vom Hofzugang die Höhe der Hauptkuppel mit den niedrigeren Dächern ringsum.",
+      "route": "Gehen Sie vom Uhrturm zur Moschee. Halten Sie während des Gebets den Zugang für die Gemeinde frei."
+    },
+    "photo": {
+      "url": "https://commons.wikimedia.org/wiki/File:Tekeli_Mehmet_Pa%C5%9Fa_Mosque_01.jpg",
+      "width": 960,
+      "height": 673
+    }
+  },
+  {
+    "slug": "kaleici-yat-limani",
+    "district": "Muratpaşa",
+    "area": "Selçuk",
+    "kind": "park",
+    "source": "https://antalya.bel.tr/tr/kaleici",
+    "manager": null,
+    "tr": {
+      "name": "Kaleiçi Yat Limanı",
+      "intro": "Kaleiçi’nin tarihî limanında tekneler, eski kenti taşıyan yamaç ve surların altında toplanır.",
+      "highlight": "Rıhtımdan yukarı bakarak limanın arkasındaki teraslı kent dokusunu görün.",
+      "route": "Kaleiçi’nden limana inin ve rıhtım boyunca yürüyün. Dönüşte yokuş ve merdivenleri hesaba katın."
+    },
+    "en": {
+      "name": "Kaleiçi Old Harbor",
+      "intro": "At Kaleiçi’s historic harbor, boats gather below the slope and walls that carry the old town uphill.",
+      "highlight": "Look up from the quay to see the terraces of the town behind the harbor.",
+      "route": "Walk downhill from Kaleiçi to the quay. Allow for a climb and steps on the return."
+    },
+    "de": {
+      "name": "Alter Hafen von Kaleiçi",
+      "intro": "Im historischen Hafen von Kaleiçi liegen Boote unter dem Hang und den Mauern der erhöhten Altstadt.",
+      "highlight": "Schauen Sie vom Kai nach oben auf die gestaffelte Altstadt hinter dem Hafen.",
+      "route": "Gehen Sie von Kaleiçi bergab zum Kai. Rechnen Sie auf dem Rückweg mit Steigung und Treppen."
+    },
+    "photo": {
+      "url": "https://commons.wikimedia.org/wiki/File:Yat_Liman%C4%B1,_Kalei%C3%A7i.jpg",
+      "width": 960,
+      "height": 540
+    }
+  },
+  {
+    "slug": "konyaalti-plaji",
+    "district": "Konyaaltı",
+    "area": "Akdeniz Bulvarı",
+    "kind": "beach",
+    "source": "https://cop31.antalya.bel.tr/ziyaretci-rehberi",
+    "manager": null,
+    "tr": {
+      "name": "Konyaaltı Plajı",
+      "intro": "Kent kıyısındaki çakıllı plaj, Beydağları’na bakan uzun bir sahil şerididir.",
+      "highlight": "Kıyı çizgisi batıya doğru uzanırken dağlar körfezin arkasında yükselir.",
+      "route": "Akdeniz Bulvarı üzerinde yürüyüşe başlamak istediğiniz plaj girişini seçin. Çakıllı kısma inmeden önce sahil yolunda ilerleyin."
+    },
+    "en": {
+      "name": "Konyaaltı Beach",
+      "intro": "This long urban pebble beach looks toward the Beydağları mountains.",
+      "highlight": "Follow the shoreline west with the mountains rising behind the bay.",
+      "route": "Choose the beach access point on Akdeniz Bulvarı that suits your walk. Follow the promenade before stepping onto the pebbles."
+    },
+    "de": {
+      "name": "Konyaaltı-Strand",
+      "intro": "Dieser lange städtische Kiesstrand bietet einen Blick auf das Beydağları-Gebirge.",
+      "highlight": "Folgen Sie der Küste nach Westen, während hinter der Bucht die Berge aufragen.",
+      "route": "Wählen Sie am Akdeniz Bulvarı den passenden Strandzugang. Folgen Sie zuerst der Promenade und gehen Sie dann auf den Kiesstrand."
+    },
+    "photo": {
+      "url": "https://commons.wikimedia.org/wiki/File:Falezlerden_Antalya_Konyaalt%C4%B1_Plaj%C4%B1na_do%C4%9Fru_bir_g%C3%B6r%C3%BCn%C3%BCm.jpg",
+      "width": 960,
+      "height": 540
+    }
+  },
+  {
+    "slug": "lara-plaji",
+    "district": "Muratpaşa",
+    "area": "Lara",
+    "kind": "beach",
+    "source": "https://www.mavibayrak.org.tr/turkiye/plaj.aspx?plaj_refno=1192",
+    "manager": "T.C. Kültür ve Turizm Bakanlığı · TURAŞ",
+    "tr": {
+      "name": "Lara Halk Plajı 1",
+      "intro": "Lara’nın kumluk kıyısı Antalya’nın doğu tarafında deniz ve sahil yürüyüşü için bir duraktır.",
+      "highlight": "Kum şeridiyle arkasındaki ağaçlık alanı aynı açıdan görmek için kıyıya paralel bakın.",
+      "route": "Lara Halk Plajı girişini seçin. Yürüyüşe açık kısımdan başlayıp dönüş için aynı erişim noktasını kullanın."
+    },
+    "en": {
+      "name": "Lara Public Beach No. 1",
+      "intro": "Lara’s sandy coast is a beach and shoreline stop on the eastern side of Antalya.",
+      "highlight": "Look along the coast to see the strip of sand and the trees behind it together.",
+      "route": "Set Lara Public Beach as your destination. Start from the public stretch and return via the same access point."
+    },
+    "de": {
+      "name": "Öffentlicher Lara-Strand Nr. 1",
+      "intro": "Die Sandküste von Lara liegt im Osten Antalyas und lädt zum Strandbesuch und Uferspaziergang ein.",
+      "highlight": "Blicken Sie parallel zur Küste, um den Sandstreifen und die Bäume dahinter zusammen zu sehen.",
+      "route": "Wählen Sie den öffentlichen Lara-Strand. Beginnen Sie am frei zugänglichen Abschnitt und kehren Sie über denselben Zugang zurück."
+    },
+    "photo": {
+      "url": "https://www.mavibayrak.org.tr/turkiye/plaj.aspx?plaj_refno=1192",
+      "width": 470,
+      "height": 315
+    }
+  }
+]

@@ -1,4 +1,5 @@
 ---
+import ExistingPlaceFacts from "./ExistingPlaceFacts.astro";
 import BaseLayout from '../layouts/BaseLayout.astro';
 import drafts from '../data/kursunlu.json';
 import { localeHref, type Locale } from '../i18n';
@@ -23,6 +24,9 @@ const schema = [{ '@context':'https://schema.org','@type':'Article',headline:c.t
       <a class="mt-6 inline-block rounded-full border border-white/60 px-5 py-3" href="https://www.google.com/maps?cid=2263249630360251084" target="_blank" rel="noopener noreferrer">{labels.map} ↗</a>
     </div>
   </section>
+  <div class="shell pt-10">
+    <ExistingPlaceFacts {locale} slug="kursunlu-selalesi" />
+  </div>
   <div class="shell grid gap-10 py-14 md:grid-cols-[1fr_1fr] md:items-start">
     <figure class="stone-card overflow-hidden rounded-2xl p-4">
       <img src={image} width="499" height="333" alt={alt} class="nearby-photo" />

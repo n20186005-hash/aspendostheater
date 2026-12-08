@@ -1,4 +1,5 @@
 ---
+import { nearbyHref, nearbyTitles } from "../data/nearby";
 import { localeHref } from '../i18n';
 import { ATTRACTION, PHOTOS, PHOTO_DETAILS } from '../data/site';
 import { getContent } from '../content';
@@ -186,6 +187,7 @@ const crumbCount = c.crumbs.length;
       <strong class="display text-2xl">{{tr:'Manavgat Şelalesi',en:'Manavgat Waterfall',de:'Manavgat-Wasserfall'}[locale]}</strong>
       <span class="mt-2 block text-sm">{{tr:'Şelale manzarası ve ayrı ulaşım planı →',en:'Waterfall views and a separate journey plan →',de:'Wasserfallansicht und eigene Anreise planen →'}[locale]}</span>
     </a>
+    <div class="mt-8"><a class="stone-card inline-block rounded-xl p-6 display text-2xl underline" href={nearbyHref(locale)}>{nearbyTitles[locale]} →</a></div>
     <figure class="mt-12 overflow-hidden rounded-[2rem]">
       <img src={PHOTOS.aqueduct} width={PHOTO_DETAILS[PHOTOS.aqueduct].width} height={PHOTO_DETAILS[PHOTOS.aqueduct].height} alt={c.surroundings.aqueductAlt} class="aspect-[16/7] object-cover" loading="lazy" />
       <figcaption class="photo-caption px-3">{c.surroundings.aqueductCaption}</figcaption><PhotoCredit src={PHOTOS.aqueduct} locale={locale}/>

@@ -1,0 +1,13 @@
+---
+import Guide from '../../../components/AttractionGuide.astro';
+import { locales } from '../../../i18n';
+import { places } from '../../../data/nearby';
+export function getStaticPaths() {
+  return locales.flatMap(locale => places.map(place => ({
+    params: { language: locale === 'tr' ? undefined : locale, slug: place.slug },
+    props: { locale, place },
+  })));
+}
+const { locale, place } = Astro.props;
+---
+<Guide {locale} {place} />

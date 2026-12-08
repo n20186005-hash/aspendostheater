@@ -1,0 +1,69 @@
+---
+import ReviewSnapshot from "./ReviewSnapshot.astro";
+import { mapSearch, nearbyHref, nearbyTitles, existingPlaces } from '../data/nearby';
+import type { Locale } from '../i18n';
+
+const { locale, slug } = Astro.props as { locale: Locale; slug: keyof typeof existingPlaces };
+const place = existingPlaces[slug];
+const facts = {
+  perge: {
+    address: 'Barbaros Mahallesi · Perge Caddesi · Aksu · Antalya',
+    manager: 'T.C. Kültür ve Turizm Bakanlığı · Antalya Müzesi Müdürlüğü',
+    source: 'https://muze.gov.tr/muze-detay?distId=PRG&sectionId=PRG01',
+    trip: {
+      tr: 'Aksu’da Perge Caddesi’ndeki örenyeri girişini seçin. Ana rota için stadyumdan sütunlu caddeye devam edin.',
+      en: 'Use the archaeological site entrance on Perge Caddesi in Aksu. Continue from the stadium toward the colonnaded street.',
+      de: 'Nutzen Sie den Eingang an der Perge Caddesi in Aksu. Gehen Sie vom Stadion weiter in Richtung Säulenstraße.',
+    },
+  },
+  'kursunlu-selalesi': {
+    address: 'Kurşunlu Şelalesi · 07119 Aksu · Antalya',
+    manager: 'Doğa Koruma ve Milli Parklar 6. Bölge Müdürlüğü',
+    source: 'https://bolge6.tarimorman.gov.tr/Menu/31/Tabiat-Parklari',
+    trip: {
+      tr: 'Kurşunlu Tabiat Parkı girişini hedefleyin. Orman içindeki ilk inişten önce açık yürüyüş yollarını ve dönüşü planlayın.',
+      en: 'Set the entrance to Kurşunlu Nature Park as your destination. Plan the return before descending the woodland path.',
+      de: 'Wählen Sie den Eingang des Naturparks Kurşunlu. Planen Sie vor dem Abstieg auf dem Waldweg den Rückweg.',
+    },
+  },
+  'koprulu-kanyon': {
+    address: 'Bozyaka Mahallesi · Manavgat · Antalya',
+    manager: 'Doğa Koruma ve Milli Parklar 6. Bölge Müdürlüğü',
+    source: 'https://bolge6.tarimorman.gov.tr/Sayfalar/Detay.aspx?TermId=dcbda54d-586f-4170-8f13-9bd6f4df4eed&TermSetId=2dc961d9-93d6-4f45-b5f5-91797dbbf703&TermStoreId=368e785b-af33-487d-a98d-c11d5495130b&UrlSuffix=17',
+    trip: {
+      tr: 'Sahil yolundan Taşağıl ve Beşkonak yönünü izleyin. Rafting rezervasyonunuz varsa buluşma noktasını ayrıca kaydedin.',
+      en: 'Turn off the coastal road toward Taşağıl and Beşkonak. If you have booked rafting, save the meeting point separately.',
+      de: 'Biegen Sie von der Küstenstraße in Richtung Taşağıl und Beşkonak ab. Speichern Sie bei einer Raftingbuchung den Treffpunkt separat.',
+    },
+  },
+  'manavgat-selalesi': {
+    address: 'Sarılar · Manavgat · Antalya',
+    manager: 'Manavgat Belediyesi',
+    source: 'https://www.manavgat.bel.tr/haber-arsivi/manavgat-selalesinde-cevre-duzenleme',
+    trip: {
+      tr: 'Sarılar’daki Manavgat Şelalesi girişini kullanın. İlk seyir noktasından nehrin genişliği ve alçak düşüşü birlikte görünür.',
+      en: 'Use the Manavgat Waterfall entrance in Sarılar. At the first viewing point you can see the width of the river and its low drop together.',
+      de: 'Nutzen Sie den Eingang zum Manavgat-Wasserfall in Sarılar. Am ersten Aussichtspunkt sehen Sie zugleich die Breite des Flusses und die niedrige Fallstufe.',
+    },
+  },
+}[slug];
+const labels = {
+  tr: ['Temel bilgiler', 'Konum', 'Yönetim', 'Ulaşım', 'Ziyaretçi yorumlarını Google Haritalar’da aç'],
+  en: ['Visitor information', 'Location', 'Management', 'Getting there', 'Read visitor reviews in Google Maps'],
+  de: ['Besucherinformationen', 'Lage', 'Verwaltung', 'Anreise', 'Besucherbewertungen in Google Maps lesen'],
+}[locale];
+const map = slug === 'kursunlu-selalesi'
+  ? 'https://www.google.com/maps?cid=2263249630360251084'
+  : mapSearch(place.tr, facts.address);
+---
+<section class="stone-card mb-8 rounded-2xl p-6">
+  <h2 class="display text-3xl">{labels[0]}</h2>
+  <dl class="mt-5 space-y-4 text-sm leading-6">
+    <div><dt class="font-semibold">{labels[1]}</dt><dd>{facts.address}</dd></div>
+    <div><dt class="font-semibold">{labels[2]}</dt><dd><a class="underline" href={facts.source}>{facts.manager}</a></dd></div>
+    <div><dt class="font-semibold">{labels[3]}</dt><dd>{facts.trip[locale]}</dd></div>
+  </dl>
+  <ReviewSnapshot {locale} {slug} />
+  <a class="mt-5 block underline" href={map}>{labels[4]} ↗</a>
+  <a class="mt-2 block underline" href={nearbyHref(locale)}>{nearbyTitles[locale]} →</a>
+</section>

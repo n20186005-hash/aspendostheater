@@ -1,0 +1,141 @@
+---
+import ReviewSnapshot from "./ReviewSnapshot.astro";
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { type Locale } from '../i18n';
+import { visitingNotes } from '../data/nearby-visit';
+import { mapSearch, nearbyHref, nearbyTitles, places, type NearbyPlace } from '../data/nearby';
+
+const { locale, place } = Astro.props as { locale: Locale; place: NearbyPlace };
+const copy = place[locale];
+const address = `${place.area} · ${place.district} · Antalya`;
+const map = mapSearch(place.tr.name, address);
+const path = nearbyHref(locale, place.slug);
+const photo = place.photo;
+const image = photo ? `/images/nearby/${place.slug}.webp` : undefined;
+const related = places.filter(item => item.slug !== place.slug && item.district === place.district).slice(0, 4);
+const labels = {
+  tr: {
+    about:'Hakkında', highlights:'Görülecek ayrıntılar', details:'Temel bilgiler', address:'Konum', region:'İlçe',
+    visit:'Ziyaret planı', hours:'Ziyaret saatleri', admission:'Giriş ve bilet', arrival:'Ulaşım ve gezi rotası',
+    photo:'Fotoğraf noktası', stay:'Konaklama', faq:'Sık sorulan sorular', map:'Google Haritalar’da aç',
+    reviews:'Ziyaretçi değerlendirmeleri', source:'Ziyaret bilgileri ve kaynak', credit:'Fotoğraf kaynağı',
+    current:'Güncel saatler için ziyaret duyurularına bakın.',
+    tickets:'Ücretli alanlar ve hizmetler için ziyaret bağlantısından güncel tarifeyi inceleyin.',
+    rules:'Gitmeden önce',
+    transit:'Haritada bu durağın adını seçin ve son yürüyüş bölümünü gitmeden planlayın.',
+    reviewLink:'Google Haritalar’da bu yerin yorumlarını ve fotoğraflarını açın',
+    questions:['Nerede?', 'Neye bakmalı?', 'Hangi güzergâhı izlemeli?', 'Güncel ziyaret saatleri nerede?', 'Giriş ücretini nereden öğrenebilirim?'],
+  },
+  en: {
+    about:'About', highlights:'What to look for', details:'Visitor information', address:'Location', region:'District',
+    visit:'Plan the visit', hours:'Opening hours', admission:'Admission and tickets', arrival:'Getting there and walking route',
+    photo:'Photo spot', stay:'Where to stay', faq:'Frequently asked questions', map:'Open in Google Maps',
+    reviews:'Visitor reviews', source:'Visitor information and source', credit:'Photo source',
+    current:'Check the visitor notices for hours on your travel date.',
+    tickets:'Use the visitor information link to check current charges for ticketed areas and services.',
+    rules:'Before you go',
+    transit:'Select this specific stop in your map and plan the final walking leg before setting out.',
+    reviewLink:'Open this place’s visitor reviews and photos in Google Maps',
+    questions:['Where is it?', 'What should I look for?', 'Which route should I follow?', 'Where can I find current hours?', 'Where can I check admission?'],
+  },
+  de: {
+    about:'Über das Ausflugsziel', highlights:'Sehenswerte Details', details:'Besucherinformationen', address:'Lage', region:'Bezirk',
+    visit:'Besuch planen', hours:'Öffnungszeiten', admission:'Eintritt und Tickets', arrival:'Anreise und Rundgang',
+    photo:'Fotostandpunkt', stay:'Übernachten', faq:'Häufig gestellte Fragen', map:'In Google Maps öffnen',
+    reviews:'Besucherbewertungen', source:'Besucherinformationen und Quelle', credit:'Fotoquelle',
+    current:'Beachten Sie die Besucherhinweise zu den Öffnungszeiten an Ihrem Reisetag.',
+    tickets:'Informieren Sie sich über die aktuellen Preise für kostenpflichtige Bereiche und Angebote.',
+    rules:'Vor dem Besuch',
+    transit:'Wählen Sie dieses Ziel auf der Karte und planen Sie das letzte Stück zu Fuß vor der Abfahrt.',
+    reviewLink:'Bewertungen und Besucherfotos zu diesem Ort in Google Maps öffnen',
+    questions:['Wo liegt das Ziel?', 'Worauf sollte ich achten?', 'Welchen Weg sollte ich nehmen?', 'Wo stehen die aktuellen Öffnungszeiten?', 'Wo finde ich die Eintrittspreise?'],
+  },
+}[locale];
+const notes = visitingNotes(place.slug, place.district, place.kind, locale);
+const hours = notes.hours ?? labels.current;
+const tickets = notes.admission ?? labels.tickets;
+const answers = [address, copy.highlight, copy.route, hours, tickets];
+const title = `${copy.name} | ${place.district}, Antalya`;
+const schema = [{
+  '@context': 'https://schema.org', '@type': 'TouristAttraction',
+  name: copy.name, description: copy.intro, url: new URL(path, Astro.site).href,
+  hasMap: map, address: {
+    '@type': 'PostalAddress', addressLocality: place.district, addressRegion: 'Antalya', addressCountry: 'TR',
+  },
+  ...(image ? { image: new URL(image, Astro.site).href } : {}),
+}];
+---
+<BaseLayout {locale} {path} {title} description={copy.intro} ogTitle={title} ogDescription={copy.intro}
+  {schema} pageImage={image ?? '/social-card.svg'} pageImageAlt={image ? copy.name : nearbyTitles[locale]}>
+  <section class="bg-[#28382d] py-16 text-white">
+    <div class="shell">
+      <a href={nearbyHref(locale)} class="text-sm underline">← {nearbyTitles[locale]}</a>
+      <p class="mt-8 text-xs font-bold tracking-widest">{address}</p>
+      <h1 class="display mt-4 max-w-4xl text-4xl md:text-6xl">{copy.name}</h1>
+      <p class="mt-6 max-w-3xl leading-8">{copy.intro}</p>
+      <ReviewSnapshot {locale} slug={place.slug} />
+      <p class="mt-4 text-sm">{hours}</p>
+      <a class="mt-6 inline-block rounded-full border border-white/60 px-5 py-3" href={map}>{labels.map} ↗</a>
+    </div>
+  </section>
+  <div class="shell grid gap-10 py-14 md:grid-cols-2 md:items-start">
+    <section>
+      <h2 class="display text-3xl">{labels.about}</h2>
+      <p class="prose-copy mt-5">{copy.intro}</p>
+      {place.manager && <p class="prose-copy mt-3"><a class="underline" href={place.source}>{place.manager}</a></p>}
+      <h2 class="display mt-8 text-3xl">{labels.highlights}</h2>
+      <p class="prose-copy mt-5">{copy.highlight}</p>
+    </section>
+    {image && photo && <figure class="stone-card overflow-hidden rounded-2xl p-4">
+      <img src={image} alt={copy.name} width={photo.width} height={photo.height} class="w-full rounded-xl" />
+      <figcaption class="photo-caption mt-3">{copy.name} · <a class="underline" href={photo.url}>{labels.credit}</a></figcaption>
+    </figure>}
+  </div>
+  <div class="shell grid gap-8 pb-14 md:grid-cols-2">
+    <section class="stone-card rounded-2xl p-7">
+      <h2 class="display text-3xl">{labels.details}</h2>
+      <table class="mt-5 w-full text-left text-sm">
+        <tbody>
+          <tr class="border-b border-[var(--line)]"><th scope="row" class="py-3 pr-4">{labels.address}</th><td>{address}</td></tr>
+          <tr><th scope="row" class="py-3 pr-4">{labels.region}</th><td>{place.district}</td></tr>
+        </tbody>
+      </table>
+      <h3 class="display mt-6 text-2xl">{labels.hours}</h3><p class="prose-copy mt-2">{hours}</p>
+      <h3 class="display mt-6 text-2xl">{labels.admission}</h3><p class="prose-copy mt-2">{tickets}</p>
+      <a class="mt-5 inline-block underline" href={place.source}>{labels.source} ↗</a>
+    </section>
+    <section class="stone-card rounded-2xl p-7">
+      <h2 class="display text-3xl">{labels.visit}</h2>
+      <h3 class="display mt-5 text-2xl">{labels.arrival}</h3>
+      <p class="prose-copy mt-2">{labels.transit}</p>
+      <ol class="prose-copy mt-4 list-decimal space-y-2 pl-5">
+        {copy.route.split(/(?<=\.) /).map(step => <li>{step}</li>)}
+      </ol>
+      <h3 class="display mt-6 text-2xl">{labels.rules}</h3><p class="prose-copy mt-2">{notes.prep}</p>
+      <h3 class="display mt-6 text-2xl">{labels.photo}</h3><p class="prose-copy mt-2">{copy.highlight}</p>
+      <h3 class="display mt-6 text-2xl">{labels.stay}</h3><p class="prose-copy mt-2">{notes.stay}</p>
+    </section>
+  </div>
+  <section class="shell pb-12">
+    <h2 class="display text-3xl">{labels.faq}</h2>
+    <div class="mt-5 space-y-3">
+      {labels.questions.map((question, index) => (
+        <details class="stone-card rounded-xl p-4">
+          <summary class="cursor-pointer font-semibold">{question}</summary>
+          <p class="prose-copy mt-2">{answers[index]}</p>
+        </details>
+      ))}
+    </div>
+  </section>
+  <section class="shell pb-12">
+    <h2 class="display text-3xl">{labels.reviews}</h2>
+    <a class="mt-4 inline-block underline" href={map}>{labels.reviewLink} ↗</a>
+    <p class="prose-copy mt-5">{address} · <a class="underline" href={map}>{labels.map} ↗</a></p>
+  </section>
+  <nav class="shell pb-16" aria-label={nearbyTitles[locale]}>
+    <a class="display text-2xl underline" href={nearbyHref(locale)}>{nearbyTitles[locale]}</a>
+    <ul class="mt-4 flex flex-wrap gap-x-6 gap-y-2">
+      {related.map(item => <li><a class="underline" href={nearbyHref(locale, item.slug)}>{item[locale].name}</a></li>)}
+    </ul>
+  </nav>
+</BaseLayout>
