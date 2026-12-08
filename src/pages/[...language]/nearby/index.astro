@@ -1,4 +1,5 @@
 ---
+import { coastalHref, coastalRoute } from "../../../data/coastal-route";
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import { locales, localeHref } from '../../../i18n';
 import { existingPlaces, nearbyHref, nearbyTitles, places } from '../../../data/nearby';
@@ -39,6 +40,7 @@ const path = nearbyHref(locale);
     </div>
   </section>
   <div class="shell space-y-12 py-14">
+    <a class="stone-card display block rounded-xl p-6 text-2xl underline" href={coastalHref(locale)}>{coastalRoute[locale].title} →</a>
     {districts.map(district => (
       <section>
         <h2 class="display text-3xl">{district}</h2>

@@ -1,4 +1,5 @@
 ---
+import { coastalHref, coastalRoute } from "../data/coastal-route";
 import ReviewSnapshot from "./ReviewSnapshot.astro";
 import { mapSearch, nearbyHref, nearbyTitles, existingPlaces } from '../data/nearby';
 import type { Locale } from '../i18n';
@@ -65,5 +66,6 @@ const map = slug === 'kursunlu-selalesi'
   </dl>
   <ReviewSnapshot {locale} {slug} />
   <a class="mt-5 block underline" href={map}>{labels[4]} ↗</a>
+  {slug === "koprulu-kanyon" && <a class="mt-2 block underline" href={coastalHref(locale)}>{coastalRoute[locale].title} →</a>}
   <a class="mt-2 block underline" href={nearbyHref(locale)}>{nearbyTitles[locale]} →</a>
 </section>

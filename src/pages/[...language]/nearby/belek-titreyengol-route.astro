@@ -1,0 +1,65 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { locales, localeHref } from '../../../i18n';
+import { places, nearbyHref, nearbyTitles, mapSearch, existingPlaces } from '../../../data/nearby';
+import { coastalRoute, coastalStops, coastalConnections, coastalHref } from '../../../data/coastal-route';
+
+export function getStaticPaths() {
+  return locales.map(locale => ({
+    params: { language: locale === 'tr' ? undefined : locale },
+    props: { locale },
+  }));
+}
+const { locale } = Astro.props;
+const {title, description, transport, sequence, inland, inlandNote} = coastalRoute[locale];
+const path = coastalHref(locale);
+const stops = coastalStops.map(slug => {
+  const place = places.find(item => item.slug === slug);
+  if (!place) throw new Error(`Missing coastal stop: ${slug}`);
+  return place;
+});
+const related = places.filter(place => coastalConnections.includes(place.slug));
+const mapLabel = { tr: 'Harita', en: 'Map', de: 'Karte' }[locale];
+const asp = { tr: 'Aspendos Antik Tiyatrosu', en: 'Aspendos Theatre', de: 'Theater von Aspendos' }[locale];
+const schema = [{
+  '@context': 'https://schema.org', '@type': 'ItemList', name: title,
+  itemListElement: stops.map((place, index) => ({
+    '@type': 'ListItem', position: index + 1, name: place[locale].name,
+    url: new URL(nearbyHref(locale, place.slug), Astro.site).href,
+  })),
+}];
+---
+<BaseLayout {locale} {path} {title} {description} ogTitle={title} ogDescription={description} {schema}
+  pageImage="/images/nearby/belek-halk-plaji.webp" pageImageAlt={stops[0]?.[locale].name}>
+  <section class="bg-[#28382d] py-16 text-white">
+    <div class="shell">
+      <a class="text-sm underline" href={nearbyHref(locale)}>← {nearbyTitles[locale]}</a>
+      <h1 class="display mt-6 text-4xl md:text-6xl">{title}</h1>
+      <p class="mt-6 max-w-3xl leading-8">{description}</p>
+    </div>
+  </section>
+  <div class="shell space-y-12 py-14">
+    <section>
+      <h2 class="display text-3xl">{sequence}</h2>
+      <p class="prose-copy mt-4 max-w-3xl">{transport}</p>
+      <ol class="mt-6 grid list-decimal gap-4 pl-6 sm:grid-cols-2">
+        {stops.map(place => (
+          <li class="stone-card rounded-xl p-6">
+            <h3 class="display text-2xl"><a class="underline" href={nearbyHref(locale, place.slug)}>{place[locale].name}</a></h3>
+            <p class="prose-copy mt-3">{place[locale].intro}</p>
+            <a class="mt-3 inline-block underline" href={mapSearch(place.tr.name, `${place.area}, ${place.district}, Antalya`)}>{mapLabel} ↗</a>
+          </li>
+        ))}
+      </ol>
+    </section>
+    <section class="stone-card rounded-xl p-6">
+      <h2 class="display text-3xl">{inland}</h2>
+      <p class="prose-copy mt-4">{inlandNote}</p>
+      <ul class="mt-4 flex flex-wrap gap-x-6 gap-y-2">
+        <li><a class="underline" href={localeHref(locale, '/')}>{asp}</a></li>
+        {related.map(place => <li><a class="underline" href={nearbyHref(locale, place.slug)}>{place[locale].name}</a></li>)}
+        <li><a class="underline" href={localeHref(locale, '/koprulu-kanyon/')}>{existingPlaces['koprulu-kanyon'][locale]}</a></li>
+      </ul>
+    </section>
+  </div>
+</BaseLayout>

@@ -2,6 +2,24 @@ import { type Locale } from '../i18n';
 
 type Access = { hours?: string; admission?: string; stay: string; prep: string };
 
+const coastalHours: Record<string, Record<Locale, string>> = {
+  'belek-halk-plaji': {
+    tr: 'Bakanlık tesisinin yayımladığı saatler 08.00–22.00.',
+    en: 'The ministry facility lists 08:00–22:00.',
+    de: 'Die Anlage des Ministeriums nennt 08:00–22:00 Uhr.',
+  },
+  'sorgun-halk-plaji': {
+    tr: 'Bakanlık tesisinin yayımladığı saatler 08.00–18.00.',
+    en: 'The ministry facility lists 08:00–18:00.',
+    de: 'Die Anlage des Ministeriums nennt 08:00–18:00 Uhr.',
+  },
+  'bogazkent-halk-plaji': {
+    tr: 'TÜRÇEV’in Mavi Bayrak sezonu 15 Mayıs–30 Eylül. Tesis saatlerini belediye duyurularından öğrenin.',
+    en: 'TÜRÇEV lists the Blue Flag season as 15 May–30 September. Check municipal notices for facility hours.',
+    de: 'TÜRÇEV nennt als Saison der Blauen Flagge den 15. Mai bis 30. September. Die Öffnungszeiten stehen in den Mitteilungen der Gemeinde.',
+  },
+};
+
 const city = {
   tr: 'Kaleiçi’nde kalırsanız tarihi merkezdeki durakları yürüyerek birleştirebilirsiniz. Lara ve Konyaaltı konaklamalarında bu durak için ayrı bir kent içi ulaşım planlayın.',
   en: 'Stay in Kaleiçi to link the historic center’s stops on foot. From Lara or Konyaaltı, plan a separate journey into the center.',
@@ -79,13 +97,13 @@ const freeOutside = {
 export function visitingNotes(slug: string, district: string, kind: string, locale: Locale): Access {
   const stay = slug.startsWith('side-') || slug === 'apollon-tapinagi' ? side
     : district === 'Serik' ? serik
-    : ['asagi-duden', 'sandland', 'lara-plaji', 'konyaalti-plaji'].includes(slug) ? coast
+    : ['asagi-duden', 'sandland', 'lara-plaji', 'konyaalti-plaji', 'gundogdu-halk-plaji', 'sorgun-halk-plaji', 'titreyengol'].includes(slug) ? coast
     : district === 'Muratpaşa' || district === 'Kepez' ? city : inland;
   const streetView = ['hadrian-kapisi', 'antalya-saat-kulesi', 'hidirlik-kulesi'].includes(slug);
   return {
     stay: stay[locale],
     prep: (terrain[kind] ?? urbanPrep)[locale],
-    hours: slug === 'zeytintasi-magarasi' ? closed[locale] : streetView ? openOutside[locale] : undefined,
+    hours: coastalHours[slug]?.[locale] ?? (slug === 'zeytintasi-magarasi' ? closed[locale] : streetView ? openOutside[locale] : undefined),
     admission: streetView ? freeOutside[locale] : undefined,
   };
 }

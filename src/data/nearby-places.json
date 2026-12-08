@@ -959,5 +959,191 @@
       "width": 470,
       "height": 315
     }
+  },
+  {
+    "slug": "belek-halk-plaji",
+    "district": "Serik",
+    "area": "Belek, Günübirlik Caddesi No. 8",
+    "kind": "beach",
+    "source": "https://ktbhalkplajlari.com/belek-antalya/",
+    "manager": "T.C. Kültür ve Turizm Bakanlığı · TURAŞ",
+    "photo": {
+      "url": "https://ktbhalkplajlari.com/belek-antalya/",
+      "width": 1050,
+      "height": 700
+    },
+    "tr": {
+      "name": "Belek Halk Plajı",
+      "intro": "Günübirlik Caddesi’ndeki halk plajından Belek’in kumlu kıyısına ulaşın. Bakanlığın tesisinde duş, soyunma kabini ve otopark bulunur.",
+      "highlight": "Sahil boyunca yürürken kum şeridiyle tesisin düzenlenmiş bölümünü birlikte görebileceğiniz bir açı seçin.",
+      "route": "Günübirlik Caddesi üzerindeki Bakanlık plajını hedefleyin. Girişte hizmet tarifesine bakın, ardından açık yürüyüş hattından suya doğru ilerleyin. Boğazkent’e geçmek için ana yola dönün."
+    },
+    "en": {
+      "name": "Belek Public Beach",
+      "intro": "Reach Belek’s sandy coast through the public beach on Günübirlik Caddesi. The ministry’s beach facility lists showers, changing rooms and parking.",
+      "highlight": "Walk along the public shore for a view that includes both the sandy strip and the approach from the facility.",
+      "route": "Set the ministry beach on Günübirlik Caddesi as your destination. Check the posted service charges at the entrance, then follow the public approach to the water. Return to the main road for Boğazkent."
+    },
+    "de": {
+      "name": "Öffentlicher Strand Belek",
+      "intro": "Über den öffentlichen Strand an der Günübirlik Caddesi gelangen Sie an Beleks Sandküste. Die Anlage des Ministeriums verfügt über Duschen, Umkleiden und Parkplätze.",
+      "highlight": "Gehen Sie am öffentlichen Ufer entlang und suchen Sie einen Blickwinkel, der den Sandstreifen und den Zugang von der Anlage zeigt.",
+      "route": "Wählen Sie den Strand des Ministeriums an der Günübirlik Caddesi. Informieren Sie sich am Eingang über die Preise der angebotenen Leistungen und gehen Sie auf dem öffentlichen Zugang zum Meer. Fahren Sie für Boğazkent zurück auf die Hauptstraße."
+    }
+  },
+  {
+    "slug": "bogazkent-halk-plaji",
+    "district": "Serik",
+    "area": "Boğazkent Mahallesi",
+    "kind": "beach",
+    "source": "https://www.mavibayrak.org.tr/turkiye/plaj.aspx?plaj_refno=1490",
+    "manager": "Serik Belediyesi",
+    "photo": {
+      "url": "https://www.mavibayrak.org.tr/turkiye/plaj.aspx?plaj_refno=1490",
+      "width": 1044,
+      "height": 780
+    },
+    "tr": {
+      "name": "Boğazkent Halk Plajı",
+      "intro": "Serik’in belediye plajında kum ve çakıl aynı kıyı şeridinde buluşur. TÜRÇEV bu plajı deniz kaplumbağalarının yuvalama alanı olarak kaydeder.",
+      "highlight": "Kıyıya paralel bakınca kum ve çakılın geçişi görülür. Fotoğrafı açık kıyı şeridinden çekin ve işaretlenmiş yuvalardan uzak durun.",
+      "route": "Boğazkent’te belediye halk plajını seçin. TÜRÇEV’in listesinde rampa ve erişilebilir tuvalet bulunur. Sahil yürüyüşüne açık bölümden başlayıp aynı erişimden geri dönün."
+    },
+    "en": {
+      "name": "Boğazkent Public Beach",
+      "intro": "Sand and pebbles share the shoreline at Serik’s municipal beach. TÜRÇEV identifies this stretch as a sea turtle nesting area.",
+      "highlight": "Look along the shore to see where sand gives way to pebbles. Photograph from the open beach and keep away from marked nests.",
+      "route": "Select the municipal public beach in Boğazkent. TÜRÇEV lists a ramp and an accessible toilet. Start the shore walk from the open section and return through the same access point."
+    },
+    "de": {
+      "name": "Öffentlicher Strand Boğazkent",
+      "intro": "Am Gemeindestrand von Serik wechseln sich Sand und Kies ab. TÜRÇEV führt den Strand als Nistgebiet für Meeresschildkröten.",
+      "highlight": "Entlang des Ufers erkennen Sie den Übergang von Sand zu Kies. Fotografieren Sie vom freigegebenen Strandabschnitt aus und halten Sie Abstand zu gekennzeichneten Nestern.",
+      "route": "Wählen Sie in Boğazkent den öffentlichen Gemeindestrand. TÜRÇEV nennt eine Rampe und eine barrierefreie Toilette. Beginnen Sie den Spaziergang im offenen Strandabschnitt und kehren Sie über denselben Zugang zurück."
+    }
+  },
+  {
+    "slug": "bogazkent-kus-cenneti",
+    "district": "Serik",
+    "area": "Boğazkent, Sahil Caddesi çevresi",
+    "kind": "nature",
+    "source": "https://kuceder.org/faaliyetlerimiz/kus-halkalama/",
+    "manager": null,
+    "photo": {
+      "url": "https://www.magmadergisi.com/haber/bogazkent-tanrisi-eurymedon",
+      "width": 1000,
+      "height": 666
+    },
+    "tr": {
+      "name": "Boğazkent Kuş Cenneti",
+      "intro": "Köprüçay çevresindeki sazlık ve su yüzeyleri Avrupa ile Afrika arasındaki göç güzergâhında kuşlara dinlenme ve beslenme alanı sağlar.",
+      "highlight": "Açık bir noktadan saz sınırını ve su yüzeyini dürbünle tarayın. Kuşları yaklaştırmaya çalışmadan, varsa teleobjektifle çekin.",
+      "route": "Sahil Caddesi çevresinde açık kamusal yolu kullanın. Setlere, sazlıklara ve araştırma istasyonuna girmeden çevreyi gözlemleyin. Halkalama istasyonuna ziyaret için Kuçeder’in duyurularına bakın."
+    },
+    "en": {
+      "name": "Boğazkent Wetlands",
+      "intro": "Reeds and open water around the Köprüçay offer feeding and resting habitat along the migration route between Europe and Africa.",
+      "highlight": "Scan the reed edge and open water with binoculars from a clear viewpoint. Use a long lens if you have one and give the birds space.",
+      "route": "Use open public roads around Sahil Caddesi. Watch from outside the reedbeds, embankments and research station. Check Kuçeder’s notices for any organized station visit."
+    },
+    "de": {
+      "name": "Feuchtgebiet Boğazkent",
+      "intro": "Schilf und offene Wasserflächen am Köprüçay bieten Rast- und Nahrungsplätze auf der Zugroute zwischen Europa und Afrika.",
+      "highlight": "Suchen Sie Schilfrand und Wasserfläche von einem freien Standort mit dem Fernglas ab. Fotografieren Sie mit einem Teleobjektiv und halten Sie Abstand zu den Vögeln.",
+      "route": "Bleiben Sie im Bereich der Sahil Caddesi auf offenen öffentlichen Wegen. Beobachten Sie von außerhalb der Dämme, Schilfbestände und Forschungsstation. Hinweise zu organisierten Besuchen veröffentlicht Kuçeder."
+    }
+  },
+  {
+    "slug": "gundogdu-halk-plaji",
+    "district": "Manavgat",
+    "area": "Gündoğdu Mahallesi",
+    "kind": "beach",
+    "source": "https://www.manavgat.bel.tr/guncel-haberler/manavgat-belediyesi-gundogdu-halk-plaji-acildi",
+    "manager": "Manavgat Belediyesi",
+    "photo": {
+      "url": "https://www.manavgat.bel.tr/guncel-haberler/manavgat-belediyesi-gundogdu-halk-plaji-acildi",
+      "width": 1050,
+      "height": 698
+    },
+    "tr": {
+      "name": "Gündoğdu Halk Plajı",
+      "intro": "Manavgat’ın batısındaki Gündoğdu halk plajında belediye tesisinden deniz kıyısına inilir. Bu durak Boğazkent ile Side arasındaki kıyı gezisine uyar.",
+      "highlight": "Girişten suya doğru ilerlerken kıyı çizgisini görün. Fotoğraf çekerken şezlong sıraları ve su arasındaki açık yürüyüş bölümünü kullanın.",
+      "route": "D400’den Gündoğdu yönüne ayrılın. Haritada Manavgat Belediyesi’nin halk plajını seçin, girişteki tesis bilgilerine bakın ve açık yol üzerinden kıyıya inin."
+    },
+    "en": {
+      "name": "Gündoğdu Public Beach",
+      "intro": "In Gündoğdu, west of Manavgat, the municipal beach entrance leads down to the sea. This stop fits a coastal drive between Boğazkent and Side.",
+      "highlight": "Look along the shoreline as you approach the sea. For a photo, use an open section between the loungers and the water.",
+      "route": "Leave the D400 for Gündoğdu. Select the municipal public beach on the map, read the facility information at the entrance and use the open access path to the shore."
+    },
+    "de": {
+      "name": "Öffentlicher Strand Gündoğdu",
+      "intro": "In Gündoğdu westlich von Manavgat führt der Zugang der Gemeinde hinunter ans Meer. Der Strand eignet sich als Halt zwischen Boğazkent und Side.",
+      "highlight": "Schauen Sie auf dem Weg zum Meer entlang der Uferlinie. Für Fotos bietet sich ein freier Abschnitt zwischen den Liegen und dem Wasser an.",
+      "route": "Verlassen Sie die D400 Richtung Gündoğdu. Wählen Sie auf der Karte den Gemeindestrand, lesen Sie die Hinweise am Eingang und nehmen Sie den offenen Zugang zum Ufer."
+    }
+  },
+  {
+    "slug": "sorgun-halk-plaji",
+    "district": "Manavgat",
+    "area": "Sorgun, Acısu Caddesi No. 27",
+    "kind": "beach",
+    "source": "https://ktbhalkplajlari.com/sorgun-antalya/",
+    "manager": "T.C. Kültür ve Turizm Bakanlığı · TURAŞ",
+    "photo": {
+      "url": "https://ktbhalkplajlari.com/sorgun-antalya/",
+      "width": 585,
+      "height": 780
+    },
+    "tr": {
+      "name": "Sorgun Halk Plajı",
+      "intro": "Sorgun’daki Bakanlık halk plajı, Titreyengöl çevresinde Akdeniz’e açılan bir giriş sunar. Tesis sayfasında duş, soyunma kabini, tuvalet ve otopark yer alır.",
+      "highlight": "Açık kıyıdan denizle kara arasındaki geniş kum şeridini görün. Kalabalıkta temel geçiş yolunun dışında bir fotoğraf açısı seçin.",
+      "route": "Sorgun–Titreyengöl yolunu izleyin ve Bakanlığın halk plajı girişine gidin. Kıyı yürüyüşünden sonra göl gezisi için Titreyengöl’ün ayrı harita hedefini kullanın."
+    },
+    "en": {
+      "name": "Sorgun Public Beach",
+      "intro": "The ministry’s Sorgun Public Beach provides access to the Mediterranean near Titreyengöl. The facility lists showers, changing rooms, toilets and parking.",
+      "highlight": "Use the open shore for a view of the broad strip of sand between sea and land. When busy, step clear of the main access path to take photos.",
+      "route": "Follow the Sorgun–Titreyengöl road to the ministry’s beach entrance. After the shore walk, use the separate Titreyengöl Lake pin for the lakeside walk."
+    },
+    "de": {
+      "name": "Öffentlicher Strand Sorgun",
+      "intro": "Der öffentliche Strand des Ministeriums in Sorgun bietet bei Titreyengöl Zugang zum Mittelmeer. Die Anlage führt Duschen, Umkleiden, Toiletten und Parkplätze auf.",
+      "highlight": "Vom offenen Ufer sehen Sie den breiten Sandstreifen zwischen Meer und Land. Treten Sie bei viel Betrieb für Fotos aus dem Hauptzugangsweg heraus.",
+      "route": "Folgen Sie der Straße Sorgun–Titreyengöl bis zum Eingang des Ministeriumsstrands. Nutzen Sie nach dem Strandspaziergang den eigenen Kartenpunkt für den See Titreyengöl."
+    }
+  },
+  {
+    "slug": "titreyengol",
+    "district": "Manavgat",
+    "area": "Sorgun, Titreyengöl Caddesi",
+    "kind": "nature",
+    "source": "https://www.trthaber.com/foto-galeri/oteller-arasina-gizlenmis-huzur-kosesi-titreyengol/58538.html",
+    "manager": null,
+    "photo": {
+      "url": "https://www.trthaber.com/foto-galeri/oteller-arasina-gizlenmis-huzur-kosesi-titreyengol/58538.html",
+      "width": 1050,
+      "height": 591
+    },
+    "tr": {
+      "name": "Titreyengöl",
+      "intro": "Sorgun yakınındaki gölün yürüyüş yolu yer yer çamlar, yer yer sazlıklar arasından geçer. Kıyının bu bölümü deniz plajından farklı bir manzara sunar.",
+      "highlight": "Kıyıdaki açık bir noktadan sazlıkların ve su yüzeyinin yansımasını kadraja alın. Su kuşlarını uzaktan izleyin.",
+      "route": "Titreyengöl Caddesi’nden göl kenarındaki açık yaya yoluna ulaşın. Kıyı boyunca ilerleyin ve aynı yoldan dönün. Bir bölüm su altında ya da kapalıysa açık kesimde yürüyüşü tamamlayın."
+    },
+    "en": {
+      "name": "Titreyengöl Lakeside Walk",
+      "intro": "The lakeside path near Sorgun passes pines and reedbeds. It offers a change of scenery from the Mediterranean beach nearby.",
+      "highlight": "Frame the reeds and reflections from an open point along the shore. Watch waterbirds from a distance.",
+      "route": "Reach the open lakeside path from Titreyengöl Caddesi. Follow the bank and return along the same path. If a section is flooded or closed, finish the walk on the open stretch."
+    },
+    "de": {
+      "name": "Uferspaziergang am Titreyengöl",
+      "intro": "Der Uferweg am See bei Sorgun führt an Kiefern und Schilf vorbei. Die Landschaft unterscheidet sich vom nahe gelegenen Mittelmeerstrand.",
+      "highlight": "Fotografieren Sie vom freien Ufer aus Schilf und Spiegelungen. Beobachten Sie Wasservögel aus der Distanz.",
+      "route": "Erreichen Sie den offenen Uferweg von der Titreyengöl Caddesi. Gehen Sie am Ufer entlang und auf demselben Weg zurück. Bleiben Sie bei Überflutung oder Sperrung auf den offenen Abschnitten."
+    }
   }
 ]
