@@ -1,0 +1,46 @@
+---
+import {guide} from '../data/guide';
+import type { Locale } from '../i18n';
+interface Props {slug:string;locale:Locale; finish?:boolean}
+const {slug,locale,finish}=Astro.props;
+const g=guide(slug,locale);
+const {t,nav}=g;
+---
+{!finish ? <article class="shell plan" id="highlights">
+  <div class:list={["grid items-center gap-8",Astro.slots.has("default") && "md:grid-cols-2"]}><div>
+  <p class="eyebrow">{g.area} · {g.time}</p>
+  <h2>{t('Neden görülmeli?','Why visit?','Warum lohnt sich der Besuch?')}</h2>
+  <p>{g.look}</p></div><slot /></div>
+  <h2>{nav[0]}</h2>
+  <div class="grid gap-6 md:grid-cols-2">
+    <section><h3>01 · {t('Başlangıç','First stop','Auftakt')}</h3><p>{g.first}</p></section>
+    <section><h3>02 · {t('Yakından bakın','A closer look','Genauer hinsehen')}</h3><p>{g.rest||g.place?.[locale].highlight}</p></section>
+  </div>
+  <h2>{t('Yerinde deneyin','Local experiences','Erlebnisse vor Ort')}</h2><p>{g.experience}</p>
+  <section id="itinerary" class="stone-card my-9 rounded-2xl p-6">
+    <h2>{t('Önerilen gezi rotası','Suggested itinerary','Empfohlene Route')}</h2>
+    <p><b>{g.name} · {g.time}</b></p>
+    {!g.closed && <p>{g.place?.[locale].highlight ?? g.pace}</p>}
+    <h3>{g.link} → <a href={g.next.href}>{g.next.name}</a></h3>
+    <p>{g.nextLook}</p>
+  </section>
+  <div class="grid gap-8 md:grid-cols-2" id="visit">
+    <section><h2>{t('En iyi zaman','Best time to visit','Beste Besuchszeit')}</h2><p>{g.when}</p></section>
+    <section><h2>{t('Ulaşım','Getting there','Anreise')}</h2><p>{g.area} · Antalya</p><a href={g.map}>{g.name} ↗</a></section>
+  </div>
+</article> : <article class="shell plan">
+  <h2>{t('Pratik öneriler','Practical tips','Praktische Tipps')}</h2><p>{g.care}</p>
+  <h2>{t('Ne kadar zaman ayırmalı?','How much time do you need?','Wie viel Zeit einplanen?')}</h2><p><b>{g.time}</b> · {g.closed ? g.when : g.pace}</p>
+  <h2>{t('Gitmeye değer mi?','Is it worth visiting?','Lohnt sich der Besuch?')}</h2><p>{g.fit}</p>
+  <h2 id="questions">{nav[3]}</h2>
+  {g.faq.map(({question,answer})=><details class="stone-card my-3 rounded-xl p-5"><summary class="cursor-pointer font-semibold">{question}</summary><p>{answer}</p></details>)}
+  <a class="mt-6 inline-block" href={g.next.href}>{g.link} → {g.next.name}</a>
+</article>}
+<style>
+.plan{max-width:64rem;padding-block:2.25rem;overflow-wrap:anywhere}
+h2,h3{font-family:Georgia,serif;line-height:1.2;margin:2rem 0 1rem}
+h2{font-size:clamp(1.65rem,4vw,2.35rem)}h3{font-size:1.4rem}
+section>:first-child{margin-top:0}
+p:not(.eyebrow){line-height:1.85;max-width:76ch;margin-top:.7rem}
+a{text-decoration:underline;text-underline-offset:4px;color:#834128}
+</style>

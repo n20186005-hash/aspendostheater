@@ -18,6 +18,7 @@ interface Props {
   /** Kök göreli yol: tr için '/', en için '/en/' */
   path?: string;
   title: string;
+  destination?: import("../data/guide").Guide;
   description: string;
   ogTitle: string;
   ogDescription: string;
@@ -28,6 +29,7 @@ interface Props {
 
 const { locale, path = '/', title, description, ogTitle, ogDescription, schema, pageImage = PHOTOS.hero, pageImageAlt = getContent(Astro.props.locale).hero.imageAlt } = Astro.props;
 
+const dest=Astro.props.destination;
 const content = getContent(locale);
 const disclosure = {"en": {"title": "Privacy and external resources", "ga": "This site loads Google Analytics when the page opens for navigation statistics. It has no consent settings of its own and does not claim to be tracking-free. Google may receive technical information and use storage as part of its service.", "map": "The embedded map is a separate Google resource. Cloudflare hosting may add a performance beacon independently of Google Analytics; script presence alone does not prove a transmission in your visit.", "cache": "The service worker caches resources and visited pages in this browser for offline use; clear site data in your browser to remove them. We provide no accounts, contact forms, booking or ticket sales. Checked 26 October 2026."}, "tr": {"title": "Gizlilik ve dış kaynaklar", "ga": "Bu site sayfa açıldığında gezinme istatistikleri için Google Analytics yükler. Kendi onay ayarları yoktur; izlemesiz hizmet iddiasında bulunmaz. Google hizmetin işleyişi kapsamında teknik bilgi alabilir ve depolama kullanabilir.", "map": "Gömülü harita ayrı bir Google kaynağıdır. Cloudflare barındırması Google Analytics’ten bağımsız performans beacon’ı ekleyebilir; bir scriptin bulunması o ziyarette veri gönderildiğini tek başına kanıtlamaz.", "cache": "Service worker çevrimdışı kullanım için kaynakları ve ziyaret edilen sayfaları bu tarayıcıda önbelleğe alır; kaldırmak için tarayıcıdaki site verilerini temizleyin. Hesap, iletişim formu, rezervasyon veya bilet satışı sunmuyoruz. Kontrol: 26 Ekim 2026."}, "de": {"title": "Datenschutz und externe Ressourcen", "ga": "Diese Website lädt beim Seitenaufruf Google Analytics für Navigationsstatistiken. Sie hat keine eigene Einwilligungseinstellung und behauptet keine Trackingfreiheit. Google kann technische Informationen erhalten und im Rahmen des Dienstes Speicher verwenden.", "map": "Die eingebettete Karte ist eine getrennte Google-Ressource. Cloudflare-Hosting kann unabhängig von Google Analytics einen Performance-Beacon hinzufügen; ein vorhandenes Script allein beweist keine Übertragung beim Besuch.", "cache": "Der Service Worker speichert Ressourcen und besuchte Seiten im Browser für die Offlinenutzung; zum Entfernen die Website-Daten im Browser löschen. Keine Konten, Kontaktformulare, Buchungen oder Ticketverkäufe. Geprüft: 26. Oktober 2026."}}[locale];
 const site = Astro.site;
@@ -39,7 +41,7 @@ const homeHref = localeHref(locale, '/');
 const mobileMenuLabel = { tr: 'Bölümler', en: 'Sections', de: 'Abschnitte' }[locale];
 
 const isHome = path === homeHref;
-const navItems = [
+const navItems = dest ? ['highlights','itinerary','visit','questions'].map((id,i)=>({href:'#'+id,label:dest.nav[i]})) : [
   { href: `${isHome ? '' : homeHref}#${sectionIds.history}`, label: content.nav.history },
   { href: `${isHome ? '' : homeHref}#${sectionIds.visit}`, label: content.nav.visit },
   { href: `${isHome ? '' : homeHref}#${sectionIds.transport}`, label: content.nav.transport },
@@ -103,21 +105,21 @@ const navItems = [
   </head>
   <body>
     <header class:list={["site-header inset-x-0 top-0 z-30 border-b border-white/15 text-white", isHome ? "absolute" : "relative bg-[#28382d]"]}>
-      <div class="header-inner shell flex h-20 items-center justify-between gap-6">
-        <a href={homeHref} aria-label={SITE_NAMES[locale]} class="flex items-center gap-3 no-underline">
+      <div class:list={[dest && "guide-head","header-inner shell flex h-20 items-center justify-between gap-6"]}>
+        <a href={dest?.href ?? homeHref} aria-label={dest?.name ?? SITE_NAMES[locale]} class="flex items-center gap-3 no-underline">
           <svg width="48" height="48" viewBox="0 0 64 64" aria-hidden="true">
             <g fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
               <path d="M10 52V29C10 17 20 8 32 8s22 9 22 21v23"/><path d="M17 52V32c0-8 7-15 15-15s15 7 15 15v20" opacity=".72"/><path d="M17 52c5-8 25-8 30 0M21 43c5-6 17-6 22 0M10 52h44"/>
             </g>
           </svg>
-          <span><b class="display block text-lg leading-none">{ATTRACTION.name[locale]}</b><span class="mt-1 block text-[10px] font-bold tracking-[.23em]">SERİK · ANTALYA</span></span>
+          <span><b class="display block text-lg leading-none">{dest?.name ?? ATTRACTION.name[locale]}</b><span class="mt-1 block text-[10px] font-bold tracking-[.23em]">{dest ? dest.area+' · Antalya' : 'SERİK · ANTALYA'}</span></span>
         </a>
-        <nav aria-label={SITE_NAMES[locale]} class="hidden items-center gap-7 text-sm font-semibold lg:flex">
+        <nav aria-label={dest?.name ?? SITE_NAMES[locale]} class="hidden items-center gap-7 text-sm font-semibold lg:flex">
           {navItems.map((item) => (
             <a href={item.href} class="no-underline hover:opacity-70">{item.label}</a>
           ))}
         </nav>
-        <nav class="language-switcher flex items-center gap-2 text-xs font-bold" aria-label="Dil">
+        <nav class="language-switcher flex items-center gap-2 text-xs font-bold" aria-label={dest?.t("Dil","Language","Sprache") ?? "Dil"}>
           {locales.map((code) => (
             <a
               href={localeHref(code, path)}
@@ -148,6 +150,15 @@ const navItems = [
     </main>
 
     <footer class="bg-[#161410] py-12 text-white/60">
+      {dest ? <div class="shell mb-10">
+        <a href={dest.href} class="display text-3xl text-white">{dest.name}</a>
+        <p class="mt-3">{dest.area} · Antalya</p>
+        <div class="my-5 flex flex-wrap gap-5">
+          <a class="underline" href={dest.map}>{content.footer.links.map} ↗</a>
+          <a class="underline" href={localeHref(locale,'/nearby/')}>{dest.t('Çevrede gezilecek yerler','More places nearby','Weitere Ausflugsziele')}</a>
+          {locales.map(code=><a class="underline" href={localeHref(code,path)} hreflang={htmlLang[code]}>{localeShort[code]}</a>)}
+        </div>
+      </div> : <>
       <div class="shell grid gap-10 md:grid-cols-[1.2fr_.8fr] md:items-start">
         <div>
           <a href={homeHref} class="inline-block no-underline"><img src="/logo.svg" alt={`${ATTRACTION.name[locale]} – ${ATTRACTION.city}, ${ATTRACTION.province}`} class="mb-5 h-auto w-64 brightness-0 invert" /></a>
@@ -173,7 +184,10 @@ const navItems = [
       <div class="shell mt-8 border-t border-white/10 pt-6 text-[11px] leading-5 text-white/35">
         {content.footer.photoCredit} {origin && <a href={`${origin}/`} class="underline decoration-white/20 underline-offset-4">{SITE_NAMES[locale]}</a>}
       </div>
+      </>}
       <section class="shell privacy-note" aria-labelledby="privacy-title"><h2 id="privacy-title">{disclosure.title}</h2><p>{disclosure.ga} <a class="underline" href="https://policies.google.com/privacy">Google</a></p><p>{disclosure.map} <a class="underline" href="https://developers.cloudflare.com/web-analytics/data-metrics/data-origin-and-collection/">Cloudflare</a></p><p>{disclosure.cache}</p></section>
     </footer>
   </body>
 </html>
+
+<style>header:has(.guide-head) ~ :is(main,footer){overflow-wrap:anywhere} header .guide-head{height:auto;min-height:5rem;padding-block:1rem;flex-wrap:wrap;overflow-wrap:anywhere} .guide-head svg{flex-shrink:0}</style>

@@ -1,17 +1,21 @@
 ---
+import VisitPlan from './VisitPlan.astro';
+import {guide} from '../data/guide';
 import ExistingPlaceFacts from "./ExistingPlaceFacts.astro";
 import BaseLayout from '../layouts/BaseLayout.astro';
 import content from '../data/manavgat.json';
 import { localeHref, type Locale } from '../i18n';
 const { locale } = Astro.props as { locale: Locale };
+const destination=guide("manavgat-selalesi",locale);
 const c = content[locale];
 const path = localeHref(locale, '/manavgat-selalesi/');
 const map = 'https://www.openstreetmap.org/node/964660111';
 const image = '/images/manavgat-waterfall-pufacz.jpg';
 const schema = [{ '@context':'https://schema.org', '@type':'Article', headline:c.title, description:c.description, inLanguage:locale, url:new URL(path, Astro.site).href, author:{'@type':'Organization',name:c.by}, about:{'@type':'Waterfall',name:c.name}}];
 ---
-<BaseLayout locale={locale} path={path} title={c.title} description={c.description} ogTitle={c.title} ogDescription={c.description} schema={schema} pageImage={image} pageImageAlt={c.alt}>
-  <section class="bg-[#221e19] pt-52 pb-16 text-white"><div class="shell max-w-4xl"><p class="text-sm tracking-widest">MANAVGAT · ANTALYA</p><h1 class="display mt-6 text-4xl sm:text-5xl md:text-7xl">{c.name}</h1><p class="mt-8 max-w-3xl text-lg leading-8">{c.intro}</p><p class="mt-6 text-sm">{c.by} · {c.checked}</p></div></section>
+<BaseLayout {destination} locale={locale} path={path} title={destination.title} description={c.description} ogTitle={destination.title} ogDescription={c.description} schema={schema} pageImage={image} pageImageAlt={c.alt}>
+  <section class="bg-[#221e19] pt-16 pb-16 text-white"><div class="shell max-w-4xl"><p class="text-sm tracking-widest">MANAVGAT · ANTALYA</p><h1 class="display mt-6 text-4xl sm:text-5xl md:text-7xl">{destination.title}</h1><p class="mt-8 max-w-3xl text-lg leading-8">{c.intro}</p><p class="mt-6 text-sm">{c.by} · {c.checked}</p></div></section>
+  <VisitPlan {locale} slug="manavgat-selalesi" />
   <div class="shell max-w-4xl py-16">
     <ExistingPlaceFacts {locale} slug="manavgat-selalesi" />
     <figure class="mb-12"><img src={image} width="800" height="600" style="width:100%;max-width:800px;height:auto" alt={c.alt} /><figcaption class="photo-caption mt-3"><a href="https://commons.wikimedia.org/wiki/File:Manavgat_Waterfall.jpg">Pufacz · Manavgat Waterfall · 23.06.2003</a> · {c.pd} · {c.unmodified}</figcaption></figure>
@@ -20,4 +24,5 @@ const schema = [{ '@context':'https://schema.org', '@type':'Article', headline:c
     <section class="mt-10"><h2 class="display text-3xl">{c.mapLabel}</h2><p class="prose-copy mt-5">Sarılar · Manavgat · Antalya</p><p class="prose-copy mt-3">{c.mapNote}</p><a href={map} class="mt-5 inline-block rounded-full border px-6 py-3">{c.mapLabel} ↗</a></section>
     <a href={localeHref(locale,'/')} class="mt-10 inline-block text-lg underline">{c.backLabel}</a>
   </div>
+  <VisitPlan {locale} slug="manavgat-selalesi" finish />
 </BaseLayout>

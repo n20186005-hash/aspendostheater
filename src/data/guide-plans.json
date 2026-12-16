@@ -1,0 +1,1119 @@
+{
+  "plans": {
+    "eurymedon-koprusu": {
+      "time": "20–30",
+      "next": "sillyon",
+      "profile": "stone",
+      "look": [
+        "Köprü başında korkuluğun çizgisini izleyin. Yön değiştirdiği noktada karşı kıyı bir an gözden kaybolur.",
+        "Follow the parapet with your eye from one end. The bend breaks the straight sightline to the far bank.",
+        "Folgen Sie am Brückenkopf der Brüstung mit dem Blick. Der Knick unterbricht die Sichtachse zum anderen Ufer."
+      ],
+      "experience": [
+        "Kemerlerin sudaki yansımalarını aynı kareye alın. Akıntının hangi açıklıkta deseni bozduğuna bakın.",
+        "Frame the reflections of two arches together and see where the current breaks the pattern.",
+        "Nehmen Sie zwei Spiegelbilder der Bögen zusammen auf und achten Sie darauf, wo die Strömung das Muster bricht."
+      ],
+      "qa": [
+        "Köprü düz mü?",
+        "Ortada yön değiştirir. Karşı kıyıdan ikinci bir bakış bu kırılmayı daha iyi gösterir.",
+        "Is the crossing straight?",
+        "It changes direction midstream. A second view from the other end makes the shift clearer.",
+        "Verläuft die Brücke gerade?",
+        "Sie knickt über dem Fluss ab. Vom anderen Ende fällt der Richtungswechsel nochmals anders auf."
+      ]
+    },
+    "sillyon": {
+      "time": "60–90",
+      "next": "eurymedon-koprusu",
+      "profile": "ruin",
+      "look": [
+        "Yanköy’den yaklaşırken tepenin siluetine bakın. Dik kaya ile örülmüş duvarı ayırmak uzaktan daha kolay.",
+        "Study the skyline on the approach from Yanköy. At a distance it is easier to tell where the cliff ends and the built wall begins.",
+        "Von Yanköy aus lässt sich an der Silhouette gut erkennen, wo der Fels endet und die gemauerte Befestigung beginnt."
+      ],
+      "experience": [
+        "Kapıdan ovaya doğru bakarak eski bir yolcunun neden bu geçide yöneldiğini düşünün.",
+        "Look out towards the plain from the gate approach and trace the line a traveller might have taken uphill.",
+        "Blicken Sie vom Zugang zum Tor in die Ebene und verfolgen Sie den möglichen Aufstieg eines Reisenden."
+      ],
+      "qa": [
+        "Yukarı çıkmadan ne görülür?",
+        "Yanköy tarafından kaya yüzü ile surların birleştiği hat seçilir. Kısa ziyaret için bu görünümü seçin.",
+        "What can I see without climbing?",
+        "From the Yanköy side you can pick out where wall meets cliff. Make that your goal for a short visit.",
+        "Was sieht man ohne Aufstieg?",
+        "Von Yanköy aus ist der Übergang zwischen Fels und Mauer erkennbar. Das genügt für einen kurzen Halt."
+      ]
+    },
+    "zeytintasi-magarasi": {
+      "time": "—",
+      "next": "eurymedon-koprusu",
+      "profile": "cave",
+      "look": [
+        "Akbaş’taki mağaranın en narin oluşumları içi boş ince tüplerdir. Ziyareti yeniden açılış duyurusuna bırakın.",
+        "The delicate formations at Akbaş include slender hollow tubes. Save an underground visit for a confirmed reopening.",
+        "Zu den empfindlichsten Formen bei Akbaş gehören dünne Hohlröhrchen. Warten Sie auf die bestätigte Wiedereröffnung."
+      ],
+      "experience": [
+        "Şimdilik Köprüçay kıyısındaki taş köprüyü seçin. Mağara açıldığında içeride fotoğraf iznini sorun.",
+        "For now, spend the stop at the stone bridge over the Köprüçay. Once the cave reopens, ask about photography before entering.",
+        "Besuchen Sie vorerst die Steinbrücke am Köprüçay. Fragen Sie nach der Wiedereröffnung vor dem Eintritt nach den Fotoregeln."
+      ],
+      "qa": [
+        "Bugün mağaraya gidebilir miyim?",
+        "Ziyarete kapalı. Eski açılış saatleriyle yola çıkmayın. Yeni duyuruyu bekleyin.",
+        "Can I visit the cave today?",
+        "It is closed. Wait for a new opening notice before travelling, even if an older listing shows hours.",
+        "Kann ich die Höhle heute besuchen?",
+        "Sie ist geschlossen. Warten Sie trotz älterer Zeitangaben auf eine neue Öffnungsmitteilung."
+      ]
+    },
+    "land-of-legends": {
+      "time": "240–420",
+      "next": "kadriye-halk-plaji",
+      "profile": "park",
+      "look": [
+        "Kadriye’deki eğlence parkı ile alışveriş alanının programları farklıdır. Önce kullanacağınız ünitelerin listesini açın.",
+        "The theme park and the shopping area in Kadriye have different schedules. Start with the operating list for your chosen rides.",
+        "Freizeitpark und Einkaufsbereich in Kadriye haben unterschiedliche Zeiten. Prüfen Sie zuerst den Betrieb Ihrer Wunschattraktionen."
+      ],
+      "experience": [
+        "Islak ve kuru etkinlikleri iki gruba ayırın. Tek bir kıyafet değişimiyle daha çok zaman kalır.",
+        "Group the water rides together so you only need one change of clothes before the dry rides.",
+        "Bündeln Sie die Wasserattraktionen. So genügt vor den trockenen Fahrgeschäften ein Kleiderwechsel."
+      ],
+      "qa": [
+        "Çocuklar her üniteye binebilir mi?",
+        "Boy sınırı üniteye göre değişir. Bilet almadan önce en küçük çocuğa uygun seçenekleri sayın.",
+        "Can children use every ride?",
+        "Height limits vary by ride. Count the options open to your smallest child before choosing tickets.",
+        "Dürfen Kinder überall mitfahren?",
+        "Die Mindestgröße variiert. Prüfen Sie vor dem Kauf die Auswahl für das kleinste Kind."
+      ]
+    },
+    "side-antik-kenti": {
+      "time": "90–150",
+      "next": "side-muzesi",
+      "profile": "ruin",
+      "look": [
+        "Kara kapısından denize doğru ilerledikçe geniş cadde ile limana inen dar sokakların ölçeği değişir.",
+        "Walk from the land gate towards the sea and watch the broad avenue give way to narrow lanes leading to the harbour.",
+        "Vom Landtor zum Meer geht die breite Straße in schmale Hafengassen über."
+      ],
+      "experience": [
+        "Agorada durup yan sokaklara bakın. Bugünkü dükkânlarla antik ticaret alanını aynı yürüyüşte karşılaştırın.",
+        "Pause at the agora and look down the side streets. Compare the footprint of the ancient market with the shopfronts on the way to the port.",
+        "Vergleichen Sie an der Agora die Ausdehnung des antiken Markts mit den Ladenfronten auf dem Weg zum Hafen."
+      ],
+      "qa": [
+        "Limanı mı müzeyi mi önce görmeli?",
+        "Müzeye girecekseniz son giriş saatini esas alın. Liman yürüyüşünü çıkışa bırakın.",
+        "Harbour or museum first?",
+        "If you want the galleries, plan around last admission and leave the harbour walk until afterwards.",
+        "Zuerst Hafen oder Museum?",
+        "Richten Sie den Rundgang nach dem letzten Museumseinlass und gehen Sie danach zum Hafen."
+      ]
+    },
+    "side-muzesi": {
+      "time": "45–75",
+      "next": "apollon-tapinagi",
+      "profile": "museum",
+      "look": [
+        "Side’de ilk eser binanın kendisi. Hamam odalarının eşiklerinde durunca salonların birbirine nasıl bağlandığı görülür.",
+        "The first exhibit is the building itself. From the thresholds you can trace the way the former bath rooms connected.",
+        "Das erste Exponat ist das Gebäude selbst. An den Schwellen erkennen Sie die Abfolge der ehemaligen Baderäume."
+      ],
+      "experience": [
+        "Bir lahitte kumaş kıvrımlarını inceleyin. Avluda gün ışığının taş yüzeyde yarattığı gölgelerle karşılaştırın.",
+        "Pick out folds of fabric on a sarcophagus. In the courtyard compare how daylight brings out relief on stone.",
+        "Betrachten Sie die Gewandfalten an einem Sarkophag. Vergleichen Sie im Hof, wie Tageslicht die Reliefs im Stein hervorhebt."
+      ],
+      "qa": [
+        "Hamamı sergi dışında görmek mümkün mü?",
+        "Salonlar eski hamamın içindedir. Kapı eşikleri ve duvar kalınlıkları yapıyı anlamaya yardım eder.",
+        "Is the bath a separate exhibit?",
+        "The galleries occupy the bath itself. Doorways and wall thickness help reveal the original layout.",
+        "Ist das Bad ein eigenes Exponat?",
+        "Die Säle liegen im Bad selbst. Türöffnungen und Wandstärken zeigen den ursprünglichen Grundriss."
+      ]
+    },
+    "apollon-tapinagi": {
+      "time": "20–40",
+      "next": "side-antik-kenti",
+      "profile": "stone",
+      "look": [
+        "Liman yönünden bakınca sütunların arasına deniz girer. Karaya dönünce tapınağın yarımadanın ucundaki konumu anlaşılır.",
+        "From the harbour side the sea appears between the columns. Look inland to place the sanctuary in relation to the town at the tip of the peninsula.",
+        "Von der Hafenseite erscheint das Meer zwischen den Säulen. Der Blick landeinwärts zeigt die Lage des Heiligtums zur Stadt an der Landspitze."
+      ],
+      "experience": [
+        "Gün batımından önce başlıklardaki yaprakları inceleyin. Güneş alçalınca aynı sütunları siluet olarak çekin.",
+        "Study the carved leaves on the capitals before sunset, then photograph the same columns in silhouette as the sun drops.",
+        "Sehen Sie sich vor Sonnenuntergang die Blattmotive an den Kapitellen an. Fotografieren Sie dieselben Säulen später als Silhouette."
+      ],
+      "qa": [
+        "Sütun ayrıntıları gün batımında görünür mü?",
+        "Ters ışık ayrıntıları siler. Bezeme için güneş batmadan önce kara tarafından da bakın.",
+        "Is sunset best for carved details?",
+        "Backlighting can flatten them. Try the inland view earlier for ornament and save sunset for outlines.",
+        "Ist der Sonnenuntergang gut für Ornamente?",
+        "Gegenlicht verdeckt Details. Betrachten Sie den Schmuck früher von der Landseite und später die Silhouette."
+      ]
+    },
+    "lyrbe": {
+      "time": "45–75",
+      "next": "manavgat-selalesi",
+      "profile": "ruin",
+      "look": [
+        "Orman içindeki Lyrbe’de meydanın sınırlarını bulmak için duvarlardaki art arda gelen açıklıkları izleyin.",
+        "At wooded Lyrbe, follow the repeated openings in the masonry to reconstruct the edge of the public square.",
+        "Folgen Sie im bewaldeten Lyrbe den Maueröffnungen, um den Rand des Platzes nachzuvollziehen."
+      ],
+      "experience": [
+        "Bir açıklıktan görünen ağaçları çerçeveleyin. Meydanın genişliği için ikinci kareye duvarın tamamını alın.",
+        "Frame the trees through an opening, then step back on the path to show the length of the wall enclosing the square.",
+        "Rahmen Sie die Bäume mit einer Öffnung ein. Zeigen Sie anschließend vom Weg aus die ganze Platzwand."
+      ],
+      "qa": [
+        "Ormanda hangi noktaya kadar yürümeli?",
+        "Agorayı açık yoldan görebildiğiniz yerde durun. Duvar açıklıklarını geçiş yolu olarak kullanmayın.",
+        "How far into the woods should I go?",
+        "Stop where the open path gives a view of the agora. Wall openings are poor substitutes for a marked trail.",
+        "Wie weit in den Wald gehen?",
+        "Bleiben Sie am offenen Weg mit Blick auf die Agora. Maueröffnungen sind keine Wegmarkierungen."
+      ]
+    },
+    "selge": {
+      "time": "60–90",
+      "next": "oluk-kopru",
+      "profile": "ruin",
+      "look": [
+        "Altınkaya’daki tiyatroyu uzaktan görünce oturma sıralarının yamacın eğimine nasıl uyduğu belirginleşir.",
+        "The distant view from Altınkaya reveals how the tiers of the theatre borrow their slope from the mountain.",
+        "Aus der Entfernung wird bei Altınkaya deutlich, wie die Sitzreihen des Theaters die Hangneigung aufnehmen."
+      ],
+      "experience": [
+        "Köy yolundan dağları ve tiyatroyu birlikte görün. Evlerin avlularına girmeden taş sıraları yakınlaştırın.",
+        "Include the village landscape and theatre in one view from the public road. Zoom in on the tiers without entering private yards.",
+        "Zeigen Sie vom öffentlichen Weg Dorf und Theater zusammen. Holen Sie die Sitzreihen mit dem Zoom heran, ohne Höfe zu betreten."
+      ],
+      "qa": [
+        "Selge ile Aspendos aynı tiyatro mu?",
+        "Selge Altınkaya’da, Aspendos Serik yakınındadır. İki tiyatro arasında araçla yolculuk gerekir.",
+        "Is this the Aspendos theatre?",
+        "Selge is at Altınkaya and Aspendos is near Serik. Allow a road journey between the two theatres.",
+        "Ist das das Theater von Aspendos?",
+        "Selge liegt bei Altınkaya, Aspendos bei Serik. Planen Sie zwischen beiden Theatern eine Fahrt ein."
+      ]
+    },
+    "oluk-kopru": {
+      "time": "15–25",
+      "next": "koprulu-kanyon",
+      "profile": "stone",
+      "look": [
+        "Köprüçay’ın daraldığı yerde tek kemerin iki ucu kayaya oturur. Nehrin genişliğini köprü açıklığıyla karşılaştırın.",
+        "Where the Köprüçay narrows, a single arch rests on rock at either end. Compare the width of the channel to the span overhead.",
+        "An der Engstelle des Köprüçay ruht ein einzelner Bogen beidseits auf Fels. Vergleichen Sie Flussbreite und Spannweite."
+      ],
+      "experience": [
+        "Köprüye çıkmadan kemerin altındaki gölgeyi izleyin. Suyun rengi güneşli bölümde farklı görünür.",
+        "From the approach, trace the shadow under the arch to where the river comes back into sunlight and changes colour.",
+        "Verfolgen Sie vom Zugang den Schatten unter dem Bogen bis zum Farbwechsel im Sonnenlicht."
+      ],
+      "qa": [
+        "Rafting buluşması köprüde mi?",
+        "Köprü ve buluşma noktası haritada çakışabilir. Araç bekleyeceğiniz yeri işletmeye doğrulatın.",
+        "Do rafting groups meet on the bridge?",
+        "Pins can overlap. Confirm the actual pickup area with the operator and keep the crossing clear.",
+        "Treffen sich Raftinggruppen auf der Brücke?",
+        "Kartenmarkierungen können sich überschneiden. Klären Sie den Abholort und halten Sie die Brücke frei."
+      ]
+    },
+    "tazi-kanyonu": {
+      "time": "30–50",
+      "next": "oluk-kopru",
+      "profile": "park",
+      "look": [
+        "Gaziler tarafındaki seyir alanında önce karşı yamacın ağaç çizgisini bulun. Ağaçların boyu kaya duvarlarının ölçeğini verir.",
+        "From the Gaziler viewpoint, find the tree line across the gorge. Individual trees give the cliffs a scale that a close shot misses.",
+        "Suchen Sie vom Aussichtspunkt bei Gaziler die Baumlinie gegenüber. Einzelne Bäume machen die Höhe der Wände sichtbar."
+      ],
+      "experience": [
+        "Uçurumdan uzakta kalıp aynı noktadan iki kare çekin. Birinde sırtları, diğerinde kayadaki yatay katmanları gösterin.",
+        "Stay well back and take two frames from the same position. Show the receding ridges in one and the horizontal rock layers in the other.",
+        "Bleiben Sie weit von der Kante entfernt. Fotografieren Sie vom selben Platz einmal die Bergrücken und einmal die Felsschichten."
+      ],
+      "qa": [
+        "Kanyon tabanına inmek gerekir mi?",
+        "Gaziler seyir alanı yukarıdan bakış içindir. Bu rotada tabana iniş yoktur.",
+        "Does the route descend into the gorge?",
+        "This is a high viewpoint near Gaziler. The suggested outing stays above the canyon throughout.",
+        "Führt die Route zum Schluchtgrund?",
+        "Der Aussichtspunkt bei Gaziler liegt oben. Der gesamte Ausflug bleibt oberhalb der Schlucht."
+      ]
+    },
+    "oymapinar-baraji": {
+      "time": "30–60",
+      "next": "manavgat-selalesi",
+      "profile": "water",
+      "look": [
+        "Oymapınar’da suyun iki dağ sırtı arasında kaybolduğu yeri bulun. Gölün kıvrımları eski vadinin biçimini gösterir.",
+        "Find where the water disappears behind a spur at Oymapınar. The bends in the reservoir trace the old valley.",
+        "Suchen Sie die Stelle, an der das Wasser hinter einem Bergrücken verschwindet. Die Buchten zeichnen das frühere Tal nach."
+      ],
+      "experience": [
+        "Seyir noktasından burunları sayın. Tekne turu seçerseniz iskele konumunu işletmeden alın, baraj girişini kullanmayın.",
+        "Count the overlapping headlands from the public lookout. For a cruise get the pier pin directly from the operator, separate from the dam entrance.",
+        "Zählen Sie die gestaffelten Landzungen vom öffentlichen Aussichtspunkt. Lassen Sie sich für eine Bootsfahrt den Anleger statt der Staumauer markieren."
+      ],
+      "qa": [
+        "Baraj konumu tekneye götürür mü?",
+        "İskele tura göre değişir. Biletteki iskele adı ile sürücünün konumunu karşılaştırın.",
+        "Will the dam pin get me to my boat?",
+        "Departures depend on the tour. Match the pier on your ticket to the pin you give your driver.",
+        "Führt der Staudamm zum Boot?",
+        "Der Anleger hängt von der Tour ab. Vergleichen Sie den Namen auf dem Ticket mit dem Ziel des Fahrers."
+      ]
+    },
+    "altinbesik-magarasi": {
+      "time": "45–90",
+      "next": "manavgat-selalesi",
+      "profile": "cave",
+      "look": [
+        "Ürünlü’den gelen yolun sonunda mağara ağzı ile yeraltı gölü aynı manzarada buluşur. İçeri geçiş su düzeyine bağlıdır.",
+        "At the end of the approach from Ürünlü the cave mouth frames an underground lake. Water level determines access beyond it.",
+        "Am Ende der Anfahrt von Ürünlü rahmt der Höhleneingang den unterirdischen See ein. Der Wasserstand bestimmt den weiteren Zugang."
+      ],
+      "experience": [
+        "Gözünüz karanlığa alışınca kemerin yansımasını bulun. Tekne seferini yola çıkmadan park görevlisine sorun.",
+        "Give your eyes time to adjust before looking for the reflected arch. Ask park staff about boat operation before the drive.",
+        "Warten Sie, bis sich die Augen ans Dunkel gewöhnt haben, und suchen Sie das Spiegelbild des Bogens. Erfragen Sie den Bootsbetrieb vor der Anfahrt."
+      ],
+      "qa": [
+        "Parka girmek tekne turunu garanti eder mi?",
+        "Su seviyesi tekne geçişini etkiler. Parka girişi ve seferi ayrı sorun.",
+        "Does park entry guarantee a boat ride?",
+        "Water levels affect boat access. Ask about both park entry and departures before setting out.",
+        "Garantiert der Parkeintritt eine Bootsfahrt?",
+        "Der Wasserstand beeinflusst die Fahrten. Fragen Sie separat nach Parkzugang und Bootsbetrieb."
+      ]
+    },
+    "alara-kalesi": {
+      "time": "20–40",
+      "next": "kizilot-halk-plaji",
+      "profile": "stone",
+      "look": [
+        "Alara vadisinin tabanından bakınca sur çizgisi kayalık sırtla birleşir. Önce zirveyi, sonra aşağıdaki geçişi bulun.",
+        "From the floor of the Alara valley the walls merge with the ridge. Find the summit first, then look for the passage through the valley below.",
+        "Vom Talboden der Alara verschmelzen Mauern und Grat. Suchen Sie zuerst den Gipfel und dann den Durchgang im Tal."
+      ],
+      "experience": [
+        "Vadi yolunun güvenli bir noktasından nehri ve kaleyi aynı kareye alın. Planı aşağıdan gözlemle sınırlayın.",
+        "From a safe public spot in the valley include river and castle together. Plan the entire visit around the view from below.",
+        "Nehmen Sie von einem sicheren Platz im Tal Fluss und Burg zusammen auf. Planen Sie den Besuch vollständig von unten."
+      ],
+      "qa": [
+        "Zirveye çıkış bu programda mı?",
+        "Gezi Çakallar yönündeki vadiden kaleyi görmeye ayrılmıştır. Zirveye çıkış süresi dahil değildir.",
+        "Does the plan include the summit?",
+        "The time covers views from the valley on the Çakallar approach. It excludes any ascent.",
+        "Ist der Gipfel eingeplant?",
+        "Die Zeit gilt für den Blick aus dem Tal bei Çakallar. Ein Aufstieg ist nicht eingerechnet."
+      ]
+    },
+    "yukari-duden": {
+      "time": "45–75",
+      "next": "asagi-duden",
+      "profile": "water",
+      "look": [
+        "Varsak’ta şelaleyi çevreleyen kaya girintileri su perdesini parçalara ayırır. İlk bakışta tek görünen akışı yandan izleyin.",
+        "At Varsak, rock recesses split the curtain into separate streams. Look across the falls from the side to see the gaps.",
+        "In Varsak teilt der Fels den Wasservorhang in einzelne Ströme. Von der Seite erkennen Sie die Zwischenräume."
+      ],
+      "experience": [
+        "Islak basamaklar yerine kuru bir platform seçin. Eğreltileri ön plana alarak suyun düştüğü derinliği gösterin.",
+        "Use a dry platform and put foliage in the foreground to show the drop without standing on wet steps.",
+        "Wählen Sie eine trockene Plattform und nehmen Sie Blätter in den Vordergrund, um die Fallhöhe zu zeigen."
+      ],
+      "qa": [
+        "Denize dökülen şelale burada mı?",
+        "Varsak’taki üst şelale iç kesimdedir. Denize dökülen kol için Çağlayan’daki Düden Park’a gidin.",
+        "Is this the waterfall that meets the sea?",
+        "The upper falls at Varsak are inland. For the sea cliffs choose Düden Park in Çağlayan.",
+        "Mündet dieser Wasserfall ins Meer?",
+        "Der obere Fall bei Varsak liegt im Inland. Für die Steilküste wählen Sie den Düden-Park in Çağlayan."
+      ]
+    },
+    "asagi-duden": {
+      "time": "30–50",
+      "next": "lara-plaji",
+      "profile": "water",
+      "look": [
+        "Çağlayan’da nehir falezin kenarında gözden kaybolup deniz üzerinde beyaz bir sütun halinde belirir.",
+        "At Çağlayan the river slips out of sight at the cliff lip and reappears as a white plume over the sea.",
+        "In Çağlayan verschwindet der Fluss an der Felskante und erscheint als weiße Gischt über dem Meer."
+      ],
+      "experience": [
+        "Korkuluk gerisinden köpüğün denizde dağıldığı yönü izleyin. Rüzgâr size dönükse lensi koruyun.",
+        "Follow the drifting foam from behind the railing. Protect the lens when the breeze blows spray towards you.",
+        "Verfolgen Sie hinter dem Geländer die Schaumspur im Meer. Schützen Sie bei Gegenwind das Objektiv vor Gischt."
+      ],
+      "qa": [
+        "Denizden tekneyle gelmek şart mı?",
+        "Falez üzerindeki parkta korkuluklu seyir yerleri vardır. Kara yoluyla bu manzarayı görebilirsiniz.",
+        "Do I need a boat for this view?",
+        "You can see the drop from the railed park viewpoints reached by land above the cliffs.",
+        "Brauche ich ein Boot für die Aussicht?",
+        "Die gesicherten Aussichtspunkte im Park auf den Klippen erreichen Sie auf dem Landweg."
+      ]
+    },
+    "sandland": {
+      "time": "45–75",
+      "next": "lara-plaji",
+      "profile": "museum",
+      "look": [
+        "Lara’da kumun yüzeye verdiği dokuyu görmek için bir heykelin gölgeli ve aydınlık yüzlerini karşılaştırın.",
+        "Compare the sunny and shaded faces of a sculpture at Lara to see how the grain of the sand catches light.",
+        "Vergleichen Sie Licht- und Schattenseite einer Figur in Lara. So wird die Körnung des Sands sichtbar."
+      ],
+      "experience": [
+        "Çocuklarla bir figürü siluetinden tahmin edin. Ardından patikadan yüzündeki ince çizgileri bulun.",
+        "With children, guess a figure from its outline, then look for fine lines in the face from the trail.",
+        "Lassen Sie Kinder eine Figur am Umriss erraten und anschließend vom Weg aus feine Gesichtszüge suchen."
+      ],
+      "qa": [
+        "Plaj girişi sergiye açılır mı?",
+        "Heykel sergisinin ayrı girişi vardır. Lara’da doğrudan Sandland konumunu kullanın.",
+        "Does beach access take me into the exhibition?",
+        "The sculptures have their own entrance. Choose Sandland as your destination in Lara.",
+        "Führt der Strandzugang in die Ausstellung?",
+        "Die Skulpturen haben einen eigenen Eingang. Wählen Sie in Lara direkt Sandland."
+      ]
+    },
+    "hadrian-kapisi": {
+      "time": "15–25",
+      "next": "korkut-camii",
+      "profile": "stone",
+      "look": [
+        "Atatürk Caddesi tarafından üç kemere karşıdan bakın. Kulelerin ağır taş örgüsü ile ince sütunlar yan yana görünür.",
+        "Face the three arches from Atatürk Caddesi. The heavy masonry of the towers sets off the slender columns.",
+        "Von der Atatürk Caddesi sind alle drei Bögen zu sehen. Das schwere Mauerwerk hebt die schlanken Säulen hervor."
+      ],
+      "experience": [
+        "Geçiş boşken kemerin alt yüzündeki kasetleri arayın. Geçtikten sonra dönüp caddeyi taş bir çerçeve içinde görün.",
+        "When the passage clears, look up for the recessed panels under the arch. Turn back inside the old town to see the avenue framed in stone.",
+        "Achten Sie bei freiem Durchgang auf die Kassetten unter dem Bogen. Aus der Altstadt sehen Sie die Straße im Steinrahmen."
+      ],
+      "qa": [
+        "Kapıdan geçince nereye çıkılır?",
+        "Atatürk Caddesi’nden Kaleiçi’ne girersiniz. Eski kent yürüyüşü için iyi bir başlangıçtır.",
+        "Where does the passage lead?",
+        "From Atatürk Caddesi it leads into Kaleiçi, a convenient place to begin an old town walk.",
+        "Wohin führt der Durchgang?",
+        "Von der Atatürk Caddesi gelangen Sie nach Kaleiçi und können dort den Altstadtrundgang beginnen."
+      ]
+    },
+    "hidirlik-kulesi": {
+      "time": "15–25",
+      "next": "karaalioglu-parki",
+      "profile": "stone",
+      "look": [
+        "Park yönünden yaklaşırken silindirik gövdenin kare kaide üzerinde nasıl yükseldiğini köşeden görmek kolaydır.",
+        "Approach from the park and look diagonally across a corner to see how the cylinder sits on its square base.",
+        "Vom Park her sehen Sie über Eck, wie der runde Turm auf dem quadratischen Sockel sitzt."
+      ],
+      "experience": [
+        "Önce körfezi arkanıza alın, sonra patikadan kıyı çizgisini kadraja katın. İki açı kulenin konumunu anlatır.",
+        "Start with your back to the gulf, then include the coastline from the path. The second view explains the tower’s setting.",
+        "Drehen Sie dem Golf zuerst den Rücken zu. Nehmen Sie dann vom Weg die Küste dazu, um die Lage des Turms zu zeigen."
+      ],
+      "qa": [
+        "Kuleye çıkmak gerekir mi?",
+        "Kare kaide ve silindirik üst bölümün birleşimi park yolundan görülür. Ziyaret dışarıdan planlanır.",
+        "Does the visit involve climbing the tower?",
+        "The park path shows the junction of base and cylinder. This is an exterior visit.",
+        "Gehört ein Turmaufstieg dazu?",
+        "Vom Parkweg sieht man den Übergang vom Sockel zum Rundbau. Geplant ist eine Außenbesichtigung."
+      ]
+    },
+    "yivli-minare": {
+      "time": "20–35",
+      "next": "antalya-saat-kulesi",
+      "profile": "mosque",
+      "look": [
+        "Kale Kapısı’ndan bakınca tuğla gövdedeki yivler gökyüzüne karşı belirginleşir. Yaklaştıkça tuğla sıraları seçilir.",
+        "From Kale Kapısı the flutes stand out against the sky. Move closer to pick out the courses of brick.",
+        "Von Kale Kapısı zeichnen sich die Kanneluren am Himmel ab. Näher am Minarett erkennt man die Ziegellagen."
+      ],
+      "experience": [
+        "Sokak aralarından minareyi bulup yönünüzü belirleyin. Avluda gölgelerin düşey çizgileri nasıl koyulaştırdığına bakın.",
+        "Use the minaret to orient yourself among the lanes. In the courtyard notice how shadows deepen the vertical grooves.",
+        "Nutzen Sie das Minarett zur Orientierung in den Gassen. Im Hof betonen die Schatten die senkrechten Rillen."
+      ],
+      "qa": [
+        "Yivler en iyi nereden görülür?",
+        "Gövdenin tamamı için meydanda geriye çekilin. Tuğla ayrıntısı için avluya yaklaşın.",
+        "Where can I see the fluting best?",
+        "Stand back in the square for the full shaft and move towards the courtyard for the brickwork.",
+        "Wo erkennt man die Rillen am besten?",
+        "Vom Platz sehen Sie den ganzen Schaft, am Hof die einzelnen Ziegel."
+      ]
+    },
+    "korkut-camii": {
+      "time": "15–30",
+      "next": "hidirlik-kulesi",
+      "profile": "mosque",
+      "look": [
+        "Hesapçı Sokak boyunca duvar örgüsünün değiştiği yerleri izleyin. Farklı boydaki taşlar yapının geçirdiği evreleri düşündürür.",
+        "Follow the changes in masonry along Hesapçı Sokak. Shifts in block size offer clues to successive building phases.",
+        "Folgen Sie an der Hesapçı Sokak den Wechseln im Mauerwerk. Unterschiedliche Steinformate geben Hinweise auf Bauphasen."
+      ],
+      "experience": [
+        "Önce eski Kesik Minare adını hatırlayın, sonra bugünkü minare siluetini sokaktan inceleyin.",
+        "Keep the old name Kesik Minare, the broken minaret, in mind as you look up at today’s skyline.",
+        "Denken Sie beim Blick nach oben an den alten Namen Kesik Minare, das abgebrochene Minarett."
+      ],
+      "qa": [
+        "Kesik Minare adı neden kullanılıyor?",
+        "Bu eski ad minarenin önceki görünümünü anlatır. Bugünkü yapıyı Korkut Camii adıyla arayın.",
+        "Why do older guides say Kesik Minare?",
+        "The name describes the minaret’s earlier appearance. Look up Korkut Camii for the present building.",
+        "Warum steht in älteren Führern Kesik Minare?",
+        "Der Name beschreibt das frühere Aussehen. Suchen Sie das heutige Bauwerk unter Korkut Camii."
+      ]
+    },
+    "karaalioglu-parki": {
+      "time": "35–60",
+      "next": "hidirlik-kulesi",
+      "profile": "park",
+      "look": [
+        "Işıklar’dan sahile doğru yürürken ağaçların arasındaki dar manzara teraslarda geniş bir körfeze açılır.",
+        "From Işıklar the narrow glimpses through the trees widen into a sweep of the gulf at the terraces.",
+        "Von Işıklar weitet sich der Blick zwischen Bäumen an den Terrassen zum Panorama über den Golf."
+      ],
+      "experience": [
+        "İki terasta aynı dağ zirvesini bulun. Yakındaki falezlerin zirveye göre nasıl yer değiştirdiğini izleyin.",
+        "Pick the same mountain peak from two terraces and watch the nearer cliffs shift against it.",
+        "Suchen Sie von zwei Terrassen denselben Gipfel und beobachten Sie, wie sich die nahen Klippen davor verschieben."
+      ],
+      "qa": [
+        "Parktan sonra eski kente nasıl geçilir?",
+        "Teraslardan Hıdırlık Kulesi’ne yönelin. Kule yakınındaki sokaklardan Kaleiçi’ne devam edin.",
+        "How do I continue into the old town?",
+        "Head from the terraces to Hıdırlık Tower and pick up the Kaleiçi lanes near the tower.",
+        "Wie komme ich weiter in die Altstadt?",
+        "Gehen Sie von den Terrassen zum Hıdırlık-Turm und dort in die Gassen von Kaleiçi."
+      ]
+    },
+    "karain-magarasi": {
+      "time": "60–90",
+      "next": "kirkgoz-han",
+      "profile": "cave",
+      "look": [
+        "Yağca üzerindeki yamaçtan ovayı görünce mağaranın çevreye hâkim konumu anlaşılır.",
+        "From the slope above Yağca you can see how much of the plain lies in view of the cave mouth.",
+        "Am Hang oberhalb von Yağca wird deutlich, wie weit man vom Höhleneingang über die Ebene blickt."
+      ],
+      "experience": [
+        "Çıkışta bir mola verip gün ışığının ilk odaya kadar nasıl ulaştığına bakın. İniş için zaman bırakın.",
+        "Pause near the exit to see how far daylight reaches into the first chamber. Keep time for the descent.",
+        "Achten Sie am Ausgang darauf, wie weit Tageslicht in die erste Kammer reicht. Planen Sie Zeit für den Abstieg ein."
+      ],
+      "qa": [
+        "Basamaklar girişten önce mi?",
+        "Mağaraya ulaşmak için yamaçta basamak çıkılır. Dönüş için de aynı eforu hesaba katın.",
+        "Are there stairs before the cave?",
+        "The approach climbs steps on the slope. Leave energy for the descent as well as the chambers.",
+        "Gibt es vor der Höhle Treppen?",
+        "Der Zugang steigt über Stufen am Hang an. Sparen Sie Kraft für den Abstieg."
+      ]
+    },
+    "termessos": {
+      "time": "150–240",
+      "next": "evdir-han",
+      "profile": "ruin",
+      "look": [
+        "Termessos’ta tiyatronun arkasında dağ sırtları yükselir. Oturma kavisinin peyzajla ilişkisini açık patikadan görün.",
+        "At Termessos the backdrop to the theatre is a succession of ridges. Take in the curve of the seats against them from the open trail.",
+        "In Termessos bilden Bergkämme die Kulisse des Theaters. Betrachten Sie vom Weg den Bogen der Sitzreihen davor."
+      ],
+      "experience": [
+        "Orman sınırında durup taş blokların nerede bitip doğal kayanın nerede başladığını bulun. Dönüşü hava kararmadan tamamlayın.",
+        "Pause at the woodland edge to distinguish cut blocks from bedrock. Finish the return in daylight.",
+        "Unterscheiden Sie am Waldrand behauene Blöcke vom gewachsenen Fels. Kehren Sie bei Tageslicht zurück."
+      ],
+      "qa": [
+        "Park kapısında yürüyüş biter mi?",
+        "Park girişi ile örenyeri arasında yol vardır. Tiyatroya yürüyüş ve dönüş için ayrıca zaman bırakın.",
+        "Is the park gate the end of the approach?",
+        "The site road continues beyond the park entrance. Allow separate time to walk to the theatre and back.",
+        "Endet die Anfahrt am Parktor?",
+        "Die Zufahrt führt im Park weiter. Planen Sie zusätzlich den Fußweg zum Theater und zurück."
+      ]
+    },
+    "evdir-han": {
+      "time": "20–35",
+      "next": "kirkgoz-han",
+      "profile": "stone",
+      "look": [
+        "Evdir Han’ın sivri taçkapısı uzaktan tek bir çerçeve gibi durur. Yaklaşınca iç içe taş kuşaklar seçilir.",
+        "The pointed portal at Evdir Han looks like one frame from afar. At close range it resolves into nested bands of stone.",
+        "Das Spitzbogenportal von Evdir Han wirkt aus der Ferne wie ein Rahmen. Aus der Nähe werden gestaffelte Steinbänder sichtbar."
+      ],
+      "experience": [
+        "Eşik açıksa avlunun karşı kenarına bakın. Kapalıysa cephede kapı ile duvarın yüksekliklerini karşılaştırın.",
+        "If the threshold is open, sight across the courtyard. Otherwise compare the height of the portal and enclosing wall from outside.",
+        "Bei offenem Zugang blicken Sie quer über den Hof. Sonst vergleichen Sie von außen die Höhe von Portal und Mauer."
+      ],
+      "qa": [
+        "Avlu kapalıysa neye bakmalı?",
+        "Taçkapıdaki taş şeritleri dıştan içe izleyin. Sivri kemerin çevresinde kaç katman gördüğünüzü sayın.",
+        "What if the courtyard is shut?",
+        "Trace the bands from the outside in and count the layers around the pointed arch.",
+        "Was sehe ich bei geschlossenem Hof?",
+        "Folgen Sie den Steinbändern nach innen und zählen Sie die Schichten um den Spitzbogen."
+      ]
+    },
+    "kirkgoz-han": {
+      "time": "20–35",
+      "next": "evdir-han",
+      "profile": "stone",
+      "look": [
+        "Kırkgöz Han’da uzun dış duvar boyunca bakınca girişin yolcuları tek noktada nasıl topladığı görülür.",
+        "Look along the long outer wall of Kırkgöz Han to see how it channelled arrivals towards a single gate.",
+        "Entlang der langen Außenmauer von Kırkgöz Han sieht man, wie sie Reisende zu einem einzigen Tor führte."
+      ],
+      "experience": [
+        "Hanı önce çaprazdan görün. Ardından kapının karşısından avlunun eksenini arayın.",
+        "View the inn obliquely first. Then face the gate and trace the axis into the courtyard.",
+        "Betrachten Sie den Han zuerst schräg. Suchen Sie dann frontal die Achse durch das Tor in den Hof."
+      ],
+      "qa": [
+        "Aynı gün iki han görülür mü?",
+        "Evdir Han’ı ikinci durak olarak seçin. İki ayrı konumu kaydedip yol süresini ekleyin.",
+        "Can I compare two caravanserais in one outing?",
+        "Add Evdir Han as a second stop. Save both locations and add driving time between them.",
+        "Kann ich zwei Karawansereien vergleichen?",
+        "Ergänzen Sie Evdir Han als zweiten Halt. Speichern Sie beide Orte und rechnen Sie die Fahrzeit hinzu."
+      ]
+    },
+    "antalya-saat-kulesi": {
+      "time": "10–20",
+      "next": "tekeli-mehmet-pasa-camii",
+      "profile": "stone",
+      "look": [
+        "Kale Kapısı’nda saatin altındaki geniş taş gövdeyi izleyin. Üstteki kare bölüm meydandan bakınca daha hafif görünür.",
+        "At Kale Kapısı trace the broad masonry below the clock. Seen across the square, the square upper stage seems much lighter.",
+        "An Kale Kapısı wirkt der quadratische Uhraufsatz vom Platz aus viel leichter als der breite steinerne Unterbau."
+      ],
+      "experience": [
+        "Meydanın iki yanından kadranlara bakın. Buluşma için kulenin hangi yüzünde duracağınızı kararlaştırın.",
+        "Look at the clock faces from two sides of the square. Agree which face to meet under before splitting up.",
+        "Betrachten Sie die Zifferblätter von zwei Seiten. Vereinbaren Sie vor der Trennung eine bestimmte Seite als Treffpunkt."
+      ],
+      "qa": [
+        "Kaleiçi yürüyüşü nerede başlar?",
+        "Kuleyi buluşma noktası yapın. Ardından sur hattını izleyerek eski kente girin.",
+        "Where can we start our old town walk?",
+        "Meet at the clock tower and follow the wall into the streets of Kaleiçi.",
+        "Wo beginnt der Altstadtrundgang?",
+        "Treffen Sie sich am Uhrturm und folgen Sie der Mauer in die Altstadt."
+      ]
+    },
+    "tekeli-mehmet-pasa-camii": {
+      "time": "15–25",
+      "next": "yivli-minare",
+      "profile": "mosque",
+      "look": [
+        "Saat Kulesi’nden yaklaşırken küçük kubbelerden ana kubbeye yükselen çatı çizgisini izleyin.",
+        "On the approach from the clock tower, follow the rising roofline from the smaller domes to the main dome.",
+        "Vom Uhrturm aus lässt sich die ansteigende Dachlinie von den kleinen Kuppeln bis zur Hauptkuppel verfolgen."
+      ],
+      "experience": [
+        "Girişten çekilip pencerelerin üzerindeki süslemelere bakın. Cepheyi ibadet edenleri kadraja almadan inceleyin.",
+        "Stand clear of the entrance to see the decoration above the windows. Keep worshippers out of the frame.",
+        "Betrachten Sie abseits des Eingangs den Schmuck über den Fenstern. Lassen Sie Betende außerhalb des Bildes."
+      ],
+      "qa": [
+        "Saat Kulesi’nden cami bulunur mu?",
+        "Meydan yönünden kubbelere bakarak ilerleyin. Girişte beklemek yerine meydanda buluşun.",
+        "How do we find the mosque from the clock tower?",
+        "Look for the domes from the square. Meet in the square so the doorway stays clear.",
+        "Wie finden wir die Moschee vom Uhrturm aus?",
+        "Orientieren Sie sich vom Platz an den Kuppeln. Treffen Sie sich dort und halten Sie den Eingang frei."
+      ]
+    },
+    "kaleici-yat-limani": {
+      "time": "35–60",
+      "next": "yivli-minare",
+      "profile": "park",
+      "look": [
+        "Yokuştan inerken önce mendirekleri bulun. Rıhtımdan geriye bakınca Kaleiçi evlerinin limanı nasıl çevrelediği görülür.",
+        "Locate the breakwaters on the descent. From the quay look back at the houses of Kaleiçi rising around the basin.",
+        "Suchen Sie beim Abstieg die Molen. Vom Kai aus sehen Sie, wie sich die Häuser von Kaleiçi um das Hafenbecken staffeln."
+      ],
+      "experience": [
+        "Tekneye binmeden önce rıhtımdan direklerin sudaki yansımalarını izleyin. Kalkış saatini dönüş yürüyüşünden ayrı planlayın.",
+        "Watch the masts reflected in the basin from the quay. Budget any sailing time separately from the uphill walk back.",
+        "Beobachten Sie am Kai die Spiegelbilder der Masten. Planen Sie eine Bootsfahrt zusätzlich zum Rückweg bergauf."
+      ],
+      "qa": [
+        "Dönüş neden daha uzun sürebilir?",
+        "Rıhtımdan Kaleiçi’ne yokuş ve basamaklar çıkar. Tekne dönüşü ile sonraki randevu arasına mola koyun.",
+        "Why might the return take longer?",
+        "The way up to Kaleiçi involves slopes and steps. Leave a buffer between docking and your next appointment.",
+        "Warum dauert der Rückweg oft länger?",
+        "Nach Kaleiçi führen Steigungen und Stufen. Planen Sie nach der Ankunft am Kai eine Pause ein."
+      ]
+    },
+    "konyaalti-plaji": {
+      "time": "60–120",
+      "next": "karaalioglu-parki",
+      "profile": "beach",
+      "look": [
+        "Konyaaltı’nda çakıl kıyının yayı batıda dağlara doğru daralır. Aynı çizgiyi önce gezinti yolundan sonra su kenarından görün.",
+        "At Konyaaltı the arc of pebbles narrows towards the mountains in the west. Compare the curve from promenade and waterline.",
+        "In Konyaaltı verjüngt sich der Kiesbogen nach Westen zu den Bergen. Vergleichen Sie die Aussicht von Promenade und Ufer."
+      ],
+      "experience": [
+        "Dalga çekilirken çakılların sesini dinleyin. Tekerlekli sandalye veya bebek arabasıyla gezinti yolunda kalın.",
+        "Listen for pebbles rolling in the backwash. With wheels or a pushchair, keep to the promenade.",
+        "Hören Sie beim Zurücklaufen der Wellen auf die Kiesel. Mit Rollstuhl oder Kinderwagen bleiben Sie auf der Promenade."
+      ],
+      "qa": [
+        "Kuma basmadan yürünür mü?",
+        "Kıyı çakıllıdır. Daha düzgün zemin için Akdeniz Bulvarı tarafındaki gezinti yolunu seçin.",
+        "Can I avoid walking over pebbles?",
+        "Use the promenade on the Akdeniz Bulvarı side for firmer footing along the coast.",
+        "Kann ich den Kies umgehen?",
+        "Nutzen Sie für festeren Untergrund die Promenade am Akdeniz Bulvarı."
+      ]
+    },
+    "lara-plaji": {
+      "time": "60–120",
+      "next": "sandland",
+      "profile": "beach",
+      "look": [
+        "Lara’da ağaç çizgisiyle su arasındaki kum kuşağını yürüyerek izleyin. Geri dönüş için girişinizi işaretleyin.",
+        "Walk the strip of sand between the tree line and the water at Lara. Mark the access you will return to.",
+        "Folgen Sie in Lara dem Sandstreifen zwischen Baumlinie und Wasser. Merken Sie sich Ihren Rückweg zum Zugang."
+      ],
+      "experience": [
+        "Kumun rüzgârla oluşan desenlerini inceleyin. Sonra Sandland’de aynı malzemenin heykellere nasıl dönüştüğünü görün.",
+        "Look for wind ripples in the sand, then see the same material worked into figures at Sandland.",
+        "Suchen Sie Windrippel im Sand und sehen Sie danach in Sandland, wie aus demselben Material Figuren entstehen."
+      ],
+      "qa": [
+        "Lara mı Konyaaltı mı daha kumlu?",
+        "Kumda yürümek için Lara’yı seçin. Konyaaltı çakıl kıyısı ve dağ manzarasıyla öne çıkar.",
+        "Lara or Konyaaltı for a sandy walk?",
+        "Choose Lara for sand. Konyaaltı pairs a pebble shore with mountain views.",
+        "Lara oder Konyaaltı für einen Sandstrand?",
+        "Wählen Sie Lara für Sand. Konyaaltı bietet Kiesstrand und Bergblick."
+      ]
+    },
+    "belek-halk-plaji": {
+      "time": "60–120",
+      "next": "bogazkent-halk-plaji",
+      "profile": "beach",
+      "look": [
+        "Belek’te Günübirlik Caddesi’nden denize uzanan yol, oteller arasındaki halk plajını bulmanın anahtarıdır.",
+        "The approach from Günübirlik Caddesi identifies the public stretch among Belek’s resort beaches.",
+        "Der Weg von der Günübirlik Caddesi hilft, den öffentlichen Abschnitt zwischen den Hotelstränden zu finden."
+      ],
+      "experience": [
+        "Suya varmadan arkanıza bakıp dönüş yolunu tanıyın. Kısa bir yürüyüşten sonra duş ve kabinlere aynı yoldan dönün.",
+        "Look back before you reach the water to recognise the route to the showers and changing cabins after a walk.",
+        "Prägen Sie sich vor dem Wasser den Rückweg zu Duschen und Umkleiden ein."
+      ]
+    },
+    "bogazkent-halk-plaji": {
+      "time": "45–90",
+      "next": "bogazkent-kus-cenneti",
+      "profile": "beach",
+      "look": [
+        "Boğazkent’te kıyının dokusu kısa bir yürüyüşte kumdan çakıla değişir. Yuva işaretlerini baştan bulun.",
+        "A short walk at Boğazkent takes you from sand to shingle. Locate the nesting markers first.",
+        "In Boğazkent wechselt der Strand auf kurzer Strecke von Sand zu Kies. Achten Sie zuerst auf Nestmarkierungen."
+      ],
+      "experience": [
+        "Açık bölümde ıslak çakılların renklerine bakın. Yuva çevresinde ışık kullanmayın ve izleri takip etmeyin.",
+        "Notice the colours of wet pebbles in the open section. Avoid lights near nests and leave tracks undisturbed.",
+        "Betrachten Sie im offenen Bereich die Farben der nassen Kiesel. Vermeiden Sie Licht bei Nestern und folgen Sie keinen Spuren."
+      ]
+    },
+    "bogazkent-kus-cenneti": {
+      "time": "30–60",
+      "next": "bogazkent-halk-plaji",
+      "profile": "park",
+      "look": [
+        "Boğazkent’te sazlığın açık suyla birleştiği çizgi kuşları aramaya başlamak için iyi bir yerdir.",
+        "At Boğazkent start scanning where the reed fringe meets open water.",
+        "Beginnen Sie die Beobachtung in Boğazkent am Übergang vom Schilf zum offenen Wasser."
+      ],
+      "experience": [
+        "Dürbünü sabit bir noktaya yöneltip beş dakika bekleyin. Yüzen ve kıyıda beslenen kuşları ayrı ayrı sayın.",
+        "Hold your binoculars on one patch for five minutes. Count swimming birds separately from those feeding along the edge.",
+        "Beobachten Sie fünf Minuten lang dieselbe Stelle. Zählen Sie schwimmende und am Rand fressende Vögel getrennt."
+      ]
+    },
+    "gundogdu-halk-plaji": {
+      "time": "45–90",
+      "next": "colakli-halk-plaji",
+      "profile": "beach",
+      "look": [
+        "Gündoğdu’da şezlong sıralarıyla deniz arasında kalan açıklığı bulun. Dalga çizgisi yürüyüş alanını değiştirir.",
+        "At Gündoğdu look for the open strip between loungers and sea. The reach of the waves changes how much room you have.",
+        "Suchen Sie in Gündoğdu den Streifen zwischen Liegen und Meer. Der Wellenschlag bestimmt die verfügbare Breite."
+      ],
+      "experience": [
+        "Dönüşte tesisin tabelasını kıyıdan bulmayı deneyin. Kalabalıkta buluşmayı girişte yapın.",
+        "Try spotting the facility sign from the shore on your return. Regroup at the entrance when it is busy.",
+        "Suchen Sie auf dem Rückweg vom Ufer aus das Schild der Anlage. Treffen Sie sich bei Andrang am Eingang."
+      ]
+    },
+    "sorgun-halk-plaji": {
+      "time": "60–120",
+      "next": "titreyengol",
+      "profile": "beach",
+      "look": [
+        "Sorgun’da geniş kum şeridini denizden içeri doğru izleyin. Titreyengöl kıyısı aynı yol üzerinde farklı bir su manzarası sunar.",
+        "Look inland across Sorgun’s broad sand. The lake at Titreyengöl offers a second waterscape off the same approach road.",
+        "Blicken Sie über den breiten Sand von Sorgun landeinwärts. Am Titreyengöl bietet dieselbe Zufahrtsstraße eine zweite Wasserlandschaft."
+      ],
+      "experience": [
+        "Dalgaların kıyıda bıraktığı çizgileri fotoğraflayın. Gölde aynı açıyla sazlık yansımalarını çekin.",
+        "Photograph the lines left by breaking waves, then use the same angle for reed reflections at the lake.",
+        "Fotografieren Sie die Spuren der Wellen und später aus demselben Winkel das Spiegelbild des Schilfs am See."
+      ]
+    },
+    "titreyengol": {
+      "time": "30–60",
+      "next": "sorgun-halk-plaji",
+      "profile": "water",
+      "look": [
+        "Titreyengöl’de rüzgâr hafiflediğinde sazlar suyun üzerinde ikinci bir kıyı çizgisi oluşturur.",
+        "When the wind drops at Titreyengöl, mirrored reeds form a second shoreline.",
+        "Bei Windstille bildet das Spiegelbild des Schilfs am Titreyengöl eine zweite Uferlinie."
+      ],
+      "experience": [
+        "Bir süre aynı açıklıkta bekleyin. Kuşların bıraktığı dalgaların yansımayı nasıl böldüğüne bakın.",
+        "Wait at one opening and watch how the wake of a passing bird cuts through the reflection.",
+        "Warten Sie an einer Lücke und beobachten Sie, wie die Spur eines Wasservogels das Spiegelbild durchzieht."
+      ]
+    },
+    "kadriye-halk-plaji": {
+      "time": "90–150",
+      "next": "belek-halk-plaji",
+      "profile": "beach",
+      "look": [
+        "Kadriye’de piknik ve oyun alanı deniz molasını iki kısa bölüme ayırmayı kolaylaştırır.",
+        "At Kadriye the picnic and play areas make it easy to split a beach outing into two short sessions.",
+        "In Kadriye lässt sich der Strandtag dank Picknick- und Spielbereich in zwei kurze Abschnitte teilen."
+      ],
+      "experience": [
+        "Önce birlikte kıyıya yürüyün. Piknikten sonra çocuklarla oyun alanına geçmeden dönüşteki kabinleri bulun.",
+        "Walk to the sea together and locate the changing cabins on the way back before a picnic and time at the playground.",
+        "Gehen Sie gemeinsam zum Meer und suchen Sie auf dem Rückweg die Umkleiden. Danach folgen Picknick und Spielplatz."
+      ]
+    },
+    "colakli-halk-plaji": {
+      "time": "45–90",
+      "next": "gundogdu-halk-plaji",
+      "profile": "beach",
+      "look": [
+        "Çolaklı’da belediye girişinden suya yürürken arkanızdaki tabelayı hatırlayın. İkinci plajın ayrı bir girişi var.",
+        "Remember the sign behind you as you walk from the municipal entrance to the sea. Çolaklı 2 has a separate approach.",
+        "Merken Sie sich auf dem Weg zum Meer das Schild am Gemeindezugang. Çolaklı 2 hat eine eigene Zufahrt."
+      ],
+      "experience": [
+        "Kum boyunca on dakika yürüyüp dönün. İki yönde ışığın dalga izlerini nasıl değiştirdiğine bakın.",
+        "Walk ten minutes along the sand and turn back. Compare how the light picks out the wave marks in each direction.",
+        "Kehren Sie nach zehn Minuten am Sandstrand um. Vergleichen Sie die Wellenspuren im Licht beider Richtungen."
+      ]
+    },
+    "evrenseki-halk-plaji": {
+      "time": "45–90",
+      "next": "colakli-halk-plaji",
+      "profile": "beach",
+      "look": [
+        "Evrenseki’de belediye tabelasından başlayan kısa yol, otel girişlerine sapmadan kuma ulaşmanızı sağlar.",
+        "The municipal sign at Evrenseki marks the short route to the sand clear of hotel entrances.",
+        "Das Gemeindeschild in Evrenseki weist den kurzen Weg zum Sand abseits der Hotelzufahrten."
+      ],
+      "experience": [
+        "Suya paralel yürüyüp ilk açık noktadan tesise doğru bakın. Arkadaşlarınızla buluşmak için girişi seçin.",
+        "Walk parallel to the sea and look back towards the facility from the first clear stretch. Meet companions at the entrance.",
+        "Gehen Sie parallel zum Meer und schauen Sie vom ersten freien Abschnitt zur Anlage zurück. Treffen Sie sich am Eingang."
+      ]
+    },
+    "kizilot-halk-plaji": {
+      "time": "45–90",
+      "next": "alara-kalesi",
+      "profile": "beach",
+      "look": [
+        "Kızılot’ta su kenarındaki çakıl ile gerideki kum farklı yürüyüş zeminleri sunar.",
+        "At Kızılot the pebbles by the water and the sand further back feel quite different underfoot.",
+        "In Kızılot bieten Kiesel am Wasser und Sand weiter hinten unterschiedliche Gehflächen."
+      ],
+      "experience": [
+        "Açık bölümde dalganın çakılları nasıl sıraladığını izleyin. İşaretli yuvaların çevresini boş bırakın.",
+        "Watch the waves sort pebbles along the open shore. Give marked nests a wide berth.",
+        "Beobachten Sie im offenen Bereich, wie Wellen den Kies ordnen. Halten Sie weiten Abstand zu markierten Nestern."
+      ]
+    },
+    "ulualan-mesire-alani": {
+      "time": "90–180",
+      "next": "manavgat-kent-muzesi",
+      "profile": "park",
+      "look": [
+        "Ulualan’da günübirlik geziyi oyun alanı ve basketbol sahası çevresinde planlayın. Kamp bölümü ayrı işler.",
+        "Build a day visit to Ulualan around the playground and basketball court. Camping operates separately.",
+        "Planen Sie den Tagesbesuch in Ulualan rund um Spielplatz und Basketballfeld. Der Campingbereich ist separat."
+      ],
+      "experience": [
+        "Piknikten önce oyun alanından masanıza dönüş yolunu çocuklarla yürüyün. Top oynamak için sahaya geçin.",
+        "Walk the route from playground to picnic table with children before lunch. Take ball games to the court.",
+        "Gehen Sie vor dem Essen mit Kindern vom Spielplatz zum Picknicktisch. Nutzen Sie für Ballspiele das Spielfeld."
+      ]
+    },
+    "manavgat-kent-muzesi": {
+      "time": "45–75",
+      "next": "manavgat-selalesi",
+      "profile": "museum",
+      "look": [
+        "Manavgat’ta avludaki günlük yaşam sahneleri içerideki eşyaların hangi işlerde kullanıldığını anlatır.",
+        "The courtyard scenes in Manavgat give the objects indoors a context in everyday work.",
+        "Die Alltagsszenen im Hof in Manavgat zeigen, wozu die Gegenstände im Haus dienten."
+      ],
+      "experience": [
+        "Avludan bir alet seçip içeride benzerini arayın. Gösterim saatini girişte sorarak salon sırasını ayarlayın.",
+        "Choose a tool in the courtyard and look for its counterpart indoors. Ask about screening times before deciding the order of rooms.",
+        "Wählen Sie im Hof ein Werkzeug und suchen Sie drinnen sein Gegenstück. Erfragen Sie vorher die Vorführzeiten."
+      ]
+    },
+    "perge": {
+      "time": "90–150",
+      "next": "kursunlu-selalesi",
+      "profile": "ruin",
+      "look": [
+        "Perge’de stadyumun uzun eksenini sütunlu caddeyle karşılaştırın. İki alanın kalabalığı nasıl yönlendirdiğini düşünün.",
+        "Compare the long axis of the stadium at Perge with the colonnaded street. Imagine how each space directed crowds.",
+        "Vergleichen Sie in Perge die Längsachse des Stadions mit der Säulenstraße. Wie lenkten beide Räume Menschenmengen?"
+      ],
+      "experience": [
+        "Caddenin ortasındaki su kanalını izleyin. Sütun sıralarını kadraja alarak kanalın doğrultusunu gösterin.",
+        "Follow the central water channel with your eye. Frame it between the rows of columns to show its course.",
+        "Verfolgen Sie den mittleren Wasserkanal mit dem Blick. Zeigen Sie seinen Verlauf zwischen den Säulenreihen."
+      ]
+    },
+    "kursunlu-selalesi": {
+      "time": "45–90",
+      "next": "perge",
+      "profile": "water",
+      "look": [
+        "Kurşunlu’da ağaçların arasından görünen küçük akıntıları ana şelaleye kadar gözle izleyin.",
+        "At Kurşunlu follow the little streams visible between trees towards the main cascade with your eye.",
+        "Folgen Sie in Kurşunlu mit dem Blick den kleinen Wasserläufen zwischen den Bäumen zum Hauptfall."
+      ],
+      "experience": [
+        "Orman gölgesinden suya bakarken parlak köpüğe göre pozlayın. Dönüşte ilk inişi yeniden çıkmak için süre ayırın.",
+        "From the shade expose for the bright foam. Leave time to climb back up the first descent.",
+        "Belichten Sie aus dem Waldschatten auf die helle Gischt. Lassen Sie Zeit für den Wiederaufstieg."
+      ],
+      "qa": [
+        "Orman yolunda nerede dönmeliyim?",
+        "Açık seyir alanından sonra basamaklar zor geliyorsa aynı yoldan dönün. Tüm parkuru tamamlamak gerekmez.",
+        "Where should I turn back on the woodland trail?",
+        "If the steps are too demanding, return from the open viewpoint along the same path. A full circuit is optional.",
+        "Wo kann ich auf dem Waldweg umkehren?",
+        "Wenn die Stufen zu anstrengend sind, kehren Sie am offenen Aussichtspunkt um. Eine ganze Runde ist optional."
+      ]
+    },
+    "koprulu-kanyon": {
+      "time": "60–120",
+      "next": "oluk-kopru",
+      "profile": "water",
+      "look": [
+        "Köprüçay’ın kayalar arasındaki dar geçidini daha geniş kıyı kesimleriyle karşılaştırın.",
+        "Compare the narrow rock passage of the Köprüçay with the broader reaches of the river.",
+        "Vergleichen Sie die felsige Engstelle des Köprüçay mit den breiteren Flussabschnitten."
+      ],
+      "experience": [
+        "Oluk Köprü tarafında suyun sesini dinleyin. Rafting için işletmenin verdiği buluşma konumunu ayrıca kaydedin.",
+        "Listen to the river near Oluk Bridge. For rafting save the operator’s meeting point separately.",
+        "Hören Sie bei der Oluk-Brücke auf den Fluss. Speichern Sie für Rafting den Treffpunkt des Anbieters separat."
+      ],
+      "qa": [
+        "Rafting yapmadan gezilir mi?",
+        "Oluk Köprü ve açık seyir noktalarını seçin. Tekne programı için ayrı zaman gerekir.",
+        "Can I visit without rafting?",
+        "Choose Oluk Bridge and the open viewpoints. A rafting trip requires its own time slot.",
+        "Lohnt sich der Besuch ohne Rafting?",
+        "Wählen Sie die Oluk-Brücke und die offenen Aussichtspunkte. Rafting braucht ein eigenes Zeitfenster."
+      ]
+    },
+    "manavgat-selalesi": {
+      "time": "30–60",
+      "next": "manavgat-kent-muzesi",
+      "profile": "water",
+      "look": [
+        "Manavgat’ta alçak eşik nehrin neredeyse tüm genişliğini tek bir beyaz çizgiye dönüştürür.",
+        "At Manavgat a low ledge turns almost the entire width of the river into a single white line.",
+        "In Manavgat zieht sich über die niedrige Stufe ein weißes Band fast über die gesamte Flussbreite."
+      ],
+      "experience": [
+        "Önce geniş açıyla iki kıyıyı alın. Ardından köpüğün aşağıda yeniden sakin suya dönüştüğü noktayı bulun.",
+        "Start wide enough to include both banks. Then pick out the point downstream where the foam gives way to smooth water.",
+        "Nehmen Sie erst beide Ufer ins Bild. Suchen Sie dann flussabwärts den Übergang von Schaum zu ruhigem Wasser."
+      ],
+      "qa": [
+        "Şelaleyi nehir turunda görür müyüm?",
+        "Tur programında Sarılar’daki girişin açıkça yazılı olup olmadığını kontrol edin. Karadan ziyareti ayrıca planlayın.",
+        "Is a waterfall stop included on a river cruise?",
+        "Check whether the operator lists the entrance in Sarılar. Allow a separate land visit if it is missing.",
+        "Gehört der Wasserfall zur Flussfahrt?",
+        "Prüfen Sie, ob der Zugang in Sarılar im Programm steht. Planen Sie sonst einen eigenen Besuch an Land."
+      ]
+    }
+  },
+  "profiles": {
+    "stone": [
+      [
+        "Sabah veya ikindi ışığı taş yüzeydeki oyukları belirginleştirir. Öğle saatinde gölgeli cepheden başlayın.",
+        "Morning or late afternoon light brings out the cut stone. At midday start with the shaded face.",
+        "Morgens oder am späten Nachmittag zeichnet sich das Steinrelief ab. Mittags lohnt zuerst die Schattenseite."
+      ],
+      [
+        "Mimariye meraklıysanız kısa bir mola yeter. İçeri girmeye bağlı bir plan yerine dışarıdan görülen ayrıntıları seçin.",
+        "A good short stop for architecture lovers. The exterior can carry the visit even when interior access is limited.",
+        "Ein kurzer Halt für Architekturfreunde. Auch bei eingeschränktem Zugang lohnt die Außenansicht."
+      ],
+      [
+        "Geçiş noktasında durmayın. Grubu yolun aynı tarafında geniş bir yerde toplayın.",
+        "Move clear of through traffic and regroup in a wider space on the same side of the road.",
+        "Halten Sie den Durchgang frei und treffen Sie sich auf derselben Straßenseite an einer breiten Stelle."
+      ]
+    ],
+    "ruin": [
+      [
+        "Sıcak günlerde yürüyüşü ilk açık saatlere alın. Öğle sıcağında taşlar arasında gölge bulmak zorlaşır.",
+        "Use the first available hours on hot days. Shade can be scarce among the stones around noon.",
+        "Nutzen Sie an heißen Tagen die ersten Besuchsstunden. Mittags ist Schatten zwischen den Steinen knapp."
+      ],
+      [
+        "Antik bir yerleşimin araziye nasıl uyduğunu merak edenlere uygun. Düz zemin gerekiyorsa önce yaklaşım yolunu değerlendirin.",
+        "Best for reading an ancient settlement through its terrain. If you need level footing, assess the approach before committing to the circuit.",
+        "Ideal, um das Zusammenspiel von Siedlung und Gelände zu verstehen. Wer ebene Wege braucht, prüft zunächst den Zugang."
+      ],
+      [
+        "Islak taşta kestirme yapmayın. İşaretli yol kesilirse son açık noktadan geri dönün.",
+        "Avoid shortcuts over wet stone. If the signed route ends, retrace your steps from the last open point.",
+        "Vermeiden Sie Abkürzungen über nassen Stein. Endet der markierte Weg, kehren Sie auf derselben Strecke zurück."
+      ]
+    ],
+    "water": [
+      [
+        "Rüzgâr zayıfken su yüzeyindeki ayrıntılar daha kolay seçilir. Yağıştan sonra açık yolları kontrol edin.",
+        "Calm weather makes surface detail easier to see. Check which paths are open after rain.",
+        "Bei Windstille sind Details auf der Wasseroberfläche leichter zu erkennen. Prüfen Sie nach Regen die offenen Wege."
+      ],
+      [
+        "Manzarayı izleyip fotoğraf çekmek isteyenler için iyi bir durak. Suya yaklaşmadan da geniş bir açı seçilebilir.",
+        "Worthwhile for landscape photography. A broad view often works best from well back from the water.",
+        "Für Landschaftsfotos lohnt der Halt. Aus etwas Abstand zum Wasser gelingt oft der bessere Überblick."
+      ],
+      [
+        "Zemin kaygansa ilk kuru seyir noktasında kalın. Su seviyesini kontrol etmek için kıyıya inmeyin.",
+        "If footing is slippery, stay at the first dry viewpoint. Keep off the bank when judging water levels.",
+        "Bleiben Sie bei Glätte am ersten trockenen Aussichtspunkt. Beurteilen Sie den Wasserstand aus der Entfernung."
+      ]
+    ],
+    "beach": [
+      [
+        "Yürüyüşü sabaha, uzun molayı gölge bulduğunuz saate ayırın. Tesisin hizmet saatlerini ayrıca okuyun.",
+        "Walk in the morning and take a longer break when shade is available. Check service hours separately.",
+        "Gehen Sie morgens am Meer entlang und planen Sie die lange Pause im Schatten. Prüfen Sie die Servicezeiten separat."
+      ],
+      [
+        "Kıyıda yürümek için de değer. Yüzme öncelikliyse deniz koşullarına göre süreyi değiştirin.",
+        "A shore walk alone can justify the stop. If swimming is the priority, adjust your stay to sea conditions.",
+        "Schon ein Strandspaziergang lohnt sich. Wenn Sie baden möchten, richten Sie die Dauer nach dem Seegang."
+      ],
+      [
+        "Bayraklar yüzmeye izin vermiyorsa kıyıda kalın. Çocuklarla dönüş noktasını suya girmeden belirleyin.",
+        "Stay ashore if flags prohibit bathing. With children, agree on a meeting point before anyone enters the sea.",
+        "Bleiben Sie bei Badeverbot an Land. Vereinbaren Sie mit Kindern vor dem Baden einen Treffpunkt."
+      ]
+    ],
+    "mosque": [
+      [
+        "Namaz saatleri gün içinde değişir. İç mekânı görmek için iki vakit arasında ziyaretçi kabulünü sorun.",
+        "Prayer times shift throughout the year. Ask about visitor access between prayers if you hope to see inside.",
+        "Gebetszeiten ändern sich im Jahresverlauf. Fragen Sie zwischen den Gebeten nach Besuchszeiten für den Innenraum."
+      ],
+      [
+        "Dini mimariyi sokaktan incelemek için kısa bir durak yeter. İbadet sırasında dış cepheyle yetinin.",
+        "A short street stop suits an interest in religious architecture. During worship keep the visit outdoors.",
+        "Für Sakralarchitektur lohnt schon ein kurzer Halt an der Straße. Bleiben Sie während des Gebets draußen."
+      ],
+      [
+        "Girişte kıyafet ve ayakkabı düzenine uyun. İçeride fotoğraf için izin isteyin.",
+        "Follow the entrance instructions on clothing and shoes. Ask before taking photographs inside.",
+        "Beachten Sie am Eingang die Regeln zu Kleidung und Schuhen. Fragen Sie vor Innenaufnahmen um Erlaubnis."
+      ]
+    ],
+    "museum": [
+      [
+        "Son giriş ile kapanışı ayrı kontrol edin. Açılışa yakın başlamak sergileri sırayla gezmeye zaman bırakır.",
+        "Check last entry separately from closing. Starting near opening leaves time to follow the displays in sequence.",
+        "Prüfen Sie letzten Einlass und Schließzeit getrennt. Früh bleibt Zeit für die Reihenfolge der Ausstellung."
+      ],
+      [
+        "Tek tek eserlere zaman ayıranlar için ideal. Vakit kısıtlıysa tek bir tema seçin.",
+        "A good choice if you like lingering over individual works. On a tight schedule follow one theme across the collection.",
+        "Ideal für die Betrachtung einzelner Werke. Folgen Sie bei wenig Zeit einem Thema durch die Sammlung."
+      ],
+      [
+        "Fotoğraf simgelerini her bölümde kontrol edin. Yakın plan için koruma sınırını geçmeyin.",
+        "Check photography signs in each section. Use zoom for close views from behind barriers.",
+        "Prüfen Sie die Fotohinweise in jedem Bereich. Bleiben Sie für Nahaufnahmen mit Zoom hinter den Absperrungen."
+      ]
+    ],
+    "cave": [
+      [
+        "Yola çıkmadan erişim duyurusunu okuyun. Giriş kapalıysa mağara yolunu programdan çıkarın.",
+        "Read the access notice before travelling. Drop the cave approach entirely if entry is closed.",
+        "Lesen Sie vor der Anfahrt die Zugangshinweise. Bei Sperrung entfällt die Fahrt zur Höhle."
+      ],
+      [
+        "Jeolojiye ilgi duyanlar için ziyaret ancak açık bir güzergâh varsa anlamlı. Kapalı alanlarda zorlanıyorsanız açık havadaki alternatifi seçin.",
+        "A geology stop only when a visitor route is open. If confined spaces are uncomfortable, choose the outdoor alternative.",
+        "Ein geologisches Ziel bei geöffnetem Besucherweg. Wer enge Räume meidet, wählt die Alternative im Freien."
+      ],
+      [
+        "İçeride yalnızca izin verilen yolu kullanın. Oluşumlara dokunmayın ve aydınlatma kurallarını sorun.",
+        "Use only the authorised passage inside. Leave formations untouched and ask about lighting restrictions.",
+        "Nutzen Sie nur freigegebene Gänge. Berühren Sie keine Formationen und fragen Sie nach Regeln zur Beleuchtung."
+      ]
+    ],
+    "park": [
+      [
+        "Açık havada uzun yürüyüş için serin sabahı seçin. Dönüş yolunu gün ışığında görün.",
+        "Choose a cool morning for a longer outing and check the way back in daylight.",
+        "Wählen Sie für längere Wege einen kühlen Morgen und prüfen Sie den Rückweg bei Tageslicht."
+      ],
+      [
+        "Molalı bir gezi isteyenler için uygun. Küçük çocuklarla tek bir buluşma noktası belirleyin.",
+        "Suits a relaxed outing with breaks. With younger children choose one easily recognised meeting point.",
+        "Geeignet für einen Ausflug mit Pausen. Vereinbaren Sie mit kleinen Kindern einen gut erkennbaren Treffpunkt."
+      ],
+      [
+        "Etkinlik ücretlerini ayrı kontrol edin. Geri dönüş için son bağlantıyı önceden belirleyin.",
+        "Check activity charges individually and identify the last return connection in advance.",
+        "Prüfen Sie die Preise einzelner Aktivitäten und klären Sie vorab die letzte Rückfahrt."
+      ]
+    ]
+  }
+}
