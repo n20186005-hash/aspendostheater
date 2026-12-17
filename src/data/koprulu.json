@@ -34,7 +34,7 @@
         ]
       }
     ],
-    "mapLabel": "Kültür Portalı’nın park konumu",
+    "mapLabel": "Google Haritalar’da milli park",
     "mapNote": "Genel park konumu; belirli bir giriş kapısı veya rafting buluşma noktası değildir.",
     "backLabel": "Aspendos rehberine dön",
     "name": "Köprülü Kanyon Milli Parkı",
@@ -79,7 +79,7 @@
         ]
       }
     ],
-    "mapLabel": "Park location from the Culture Portal",
+    "mapLabel": "National park on Google Maps",
     "mapNote": "General park location, not a particular entrance or rafting meeting point.",
     "backLabel": "Return to the Aspendos guide",
     "name": "Köprülü Canyon National Park",
@@ -124,7 +124,7 @@
         ]
       }
     ],
-    "mapLabel": "Parklage im Kulturportal",
+    "mapLabel": "Nationalpark auf Google Maps",
     "mapNote": "Allgemeine Parklage, kein bestimmter Eingang oder Raftingtreffpunkt.",
     "backLabel": "Zurück zum Aspendos-Reiseführer",
     "name": "Nationalpark Köprülü Kanyon",

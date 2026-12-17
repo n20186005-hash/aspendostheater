@@ -1,4 +1,5 @@
 ---
+import {organisation} from '../data/place-labels';
 import { coastalHref, coastalRoute } from "../data/coastal-route";
 import { nearbyGooglePlace } from '../data/nearby-ratings';
 import ReviewSnapshot from "./ReviewSnapshot.astro";
@@ -62,7 +63,7 @@ const map = nearbyGooglePlace(slug) ?? (slug === 'kursunlu-selalesi'
   <h2 class="display text-3xl">{labels[0]}</h2>
   <dl class="mt-5 space-y-4 text-sm leading-6">
     <div><dt class="font-semibold">{labels[1]}</dt><dd>{facts.address}</dd></div>
-    <div><dt class="font-semibold">{labels[2]}</dt><dd><a class="underline" href={facts.source}>{facts.manager}</a></dd></div>
+    <div><dt class="font-semibold">{labels[2]}</dt><dd><a class="underline" href={facts.source}>{organisation(facts.manager,locale)}</a></dd></div>
     <div><dt class="font-semibold">{labels[3]}</dt><dd>{facts.trip[locale]}</dd></div>
   </dl>
   <ReviewSnapshot {locale} {slug} />

@@ -93,7 +93,7 @@ export function guide(slug: string, locale: Locale) {
   const look = plan.look[i],
     experience = plan.experience[i];
   const [first, ...rest] = direct.split(
-    /(?<!No\.|Nr\.|[0-9]\.)(?<=\.)\s+(?=\p{Lu})/u,
+    /(?<!No\.|Nr\.|85\.|4517\.)(?<=\.)\s+(?=\p{Lu})/u,
   );
   const minutes = Number(plan.time.split("–")[0]);
   const pace = closed

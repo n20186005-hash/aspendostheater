@@ -24,7 +24,7 @@ const schema = [{ '@context':'https://schema.org','@type':'Article',headline:c.t
       <p class="mt-8 text-xs font-bold tracking-widest">AKSU · ANTALYA</p>
       <h1 class="display mt-4 max-w-4xl text-4xl leading-tight md:text-6xl">{destination.title}</h1>
       <p class="mt-6 max-w-3xl leading-8">{c.intro}</p><p class="mt-4 max-w-3xl leading-8">{c.landscape}</p>
-      <a class="mt-6 inline-block rounded-full border border-white/60 px-5 py-3" href="https://www.google.com/maps?cid=2263249630360251084" target="_blank" rel="noopener noreferrer">{labels.map} ↗</a>
+      <a class="mt-6 inline-block rounded-full border border-white/60 px-5 py-3" href={destination.map} target="_blank" rel="noopener noreferrer">{labels.map} ↗</a>
     </div>
   </section>
   <VisitPlan {locale} slug="kursunlu-selalesi" />
@@ -45,12 +45,12 @@ const schema = [{ '@context':'https://schema.org','@type':'Article',headline:c.t
   <section class="shell pb-16">
     <h2 class="display text-3xl">{labels.sources}</h2>
     <p class="prose-copy mt-4">{labels.contact}</p>
-    <p class="prose-copy mt-4">Kursunlu Şelalesi, 07119 Aksu/Antalya, Türkiye</p>
+    <p class="prose-copy mt-4">Kurşunlu Şelalesi, 07119 Aksu/Antalya, Türkiye</p>
     <ul class="mt-5 list-disc space-y-3 pl-6 text-sm leading-7">
-      <li><a class="underline" href="https://www.kulturportali.gov.tr/turkiye/antalya/gezilecekyer/kursunlu-selalesi">Türkiye Kültür Portalı — Kurşunlu Şelalesi</a></li>
-      <li><a class="underline" href="https://bolge6.tarimorman.gov.tr/Menu/31/Tabiat-Parklari">Tarım ve Orman Bakanlığı · 6. Bölge Müdürlüğü — Kurşunlu Şelalesi Tabiat Parkı</a></li>
-      <li><a class="underline" href="https://www.google.com/maps?cid=2263249630360251084">Google Maps — Kurşunlu Waterfall</a></li>
-      <li><a class="underline" href="https://www.flickr.com/photos/jiuguangw/8003016766">Jiuguang Wang — Kursunlu Waterfall, Antalya (2012)</a></li>
+      <li><a class="underline" href="https://www.kulturportali.gov.tr/turkiye/antalya/gezilecekyer/kursunlu-selalesi">{destination.t('Türkiye Kültür Portalı','Türkiye Culture Portal','Kulturportal der Türkei')} — {destination.name}</a></li>
+      <li><a class="underline" href="https://bolge6.tarimorman.gov.tr/Menu/31/Tabiat-Parklari">{destination.t('Tarım ve Orman Bakanlığı · 6. Bölge Müdürlüğü','Ministry of Agriculture and Forestry · Regional Directorate 6','Ministerium für Land- und Forstwirtschaft · Regionaldirektion 6')} — {destination.name}</a></li>
+      <li><a class="underline" href={destination.map}>Google Maps — {destination.name}</a></li>
+      <li><a class="underline" href="https://www.flickr.com/photos/jiuguangw/8003016766">Jiuguang Wang — {destination.name}, Antalya (2012)</a></li>
     </ul>
   </section>
   <VisitPlan {locale} slug="kursunlu-selalesi" finish />

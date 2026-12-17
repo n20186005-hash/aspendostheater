@@ -3,7 +3,7 @@ import records from './nearby-ratings.json';
 interface GoogleSnapshot {
   cid: string;
   stars: number;
-  count: number;
+  count?: number;
   viewed: string;
 }
 

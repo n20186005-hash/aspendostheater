@@ -86,7 +86,7 @@
       "extraFaq": [
         {
           "question": "Buradan kuş gözlem alanına sahilden geçilir mi?",
-          "answer": "Kuş gözlemi için Sahil Caddesi çevresindeki ayrı harita hedefini kullanın. Açık kamusal yoldan yaklaşın ve yuvalama şeridini kestirme olarak kullanmayın."
+          "answer": "Kuş gözlemi için haritada Boğazkent İskelesi’ni seçin. Açık kamusal yoldan yaklaşın ve yuvalama şeridini kestirme olarak kullanmayın."
         },
         {
           "question": "Denize girmek için hangi ayakkabı uygun?",
@@ -108,7 +108,7 @@
       "extraFaq": [
         {
           "question": "Can I reach the birdwatching area along the beach?",
-          "answer": "Use the separate birdwatching map pin around Sahil Caddesi. Approach on open public roads and leave the nesting strip undisturbed."
+          "answer": "Use the Boğazkent Pier marker as a reference point for birdwatching. Approach on open public roads and leave the nesting strip undisturbed."
         },
         {
           "question": "Which footwear works for entering the sea?",
@@ -130,7 +130,7 @@
       "extraFaq": [
         {
           "question": "Erreiche ich das Vogelbeobachtungsgebiet über den Strand?",
-          "answer": "Nutzen Sie den eigenen Kartenpunkt für die Vogelbeobachtung an der Sahil Caddesi. Gehen Sie über öffentliche Wege und meiden Sie den Niststreifen als Abkürzung."
+          "answer": "Orientieren Sie sich für die Vogelbeobachtung am Anleger Boğazkent. Gehen Sie über öffentliche Wege und meiden Sie den Niststreifen als Abkürzung."
         },
         {
           "question": "Welche Schuhe eignen sich für den Einstieg ins Meer?",
@@ -147,7 +147,7 @@
     "tr": {
       "management": "Kuş halkalama istasyonundaki çalışmalar DKMP 6. Bölge Müdürlüğü, Alanya Alaaddin Keykubat Üniversitesi ve Serik Belediyesi arasındaki protokol kapsamında yürütülür. Bu görev araştırma istasyonuna ilişkindir.",
       "history": "Köprüçay’ın aşağı kesimlerinde saza, açık suya ve kıyı çalılıklarına yan yana rastlanır. Halkalama çalışmaları göçmen kuşların bölgeyi geçiş sırasında nasıl kullandığını izler.",
-      "transport": "Boğazkent merkezinden Sahil Caddesi çevresine ulaşın. Aracı uygun yerde bırakıp açık kamusal yoldan gözlem yapın, özel geçitleri ve istasyon girişini boş bırakın.",
+      "transport": "Boğazkent merkezinden İskele Caddesi çevresine ulaşın. Aracı uygun yerde bırakıp açık kamusal yoldan gözlem yapın, özel geçitleri ve istasyon girişini boş bırakın.",
       "viewpoint": "Uzaktan açık suyla sazın birleştiği çizgiyi tarayın. Habitat fotoğrafında suyu ön plana alın ve kuşlar için teleobjektif kullanın.",
       "question": "Halkalama etkinliğine katılabilir miyim?",
       "answer": "Düzenlenen ziyaretler için Kuçeder’in duyurularını izleyin. Kendi başınıza gözlem için açık kamusal yolda kalın.",
@@ -169,7 +169,7 @@
     "en": {
       "management": "Research at the bird-ringing station operates under a protocol between the regional DKMP office, Alanya Alaaddin Keykubat University and Serik Municipality. That remit covers the research station.",
       "history": "Reeds, open water and scrub meet along the lower Köprüçay. Bird ringing helps track how migrants use this landscape along their journey.",
-      "transport": "Approach Sahil Caddesi from central Boğazkent. Park where permitted and observe from an open public road, keeping private and station entrances clear.",
+      "transport": "Approach İskele Caddesi from central Boğazkent. Park where permitted and observe from an open public road, keeping private and station entrances clear.",
       "viewpoint": "Scan the line between reeds and open water from a distance. Include water in the foreground of habitat shots and use a long lens for birds.",
       "question": "Can I join a bird-ringing session?",
       "answer": "Check Kuçeder’s notices for organized visits. For independent birdwatching, stay on open public roads.",
@@ -191,7 +191,7 @@
     "de": {
       "management": "Die Forschung an der Vogelberingungsstation erfolgt auf Grundlage einer Vereinbarung zwischen der regionalen DKMP-Stelle, der Alanya-Alaaddin-Keykubat-Universität und der Gemeinde Serik. Die Zuständigkeit bezieht sich auf die Forschungsstation.",
       "history": "Am unteren Köprüçay treffen Schilf, offene Wasserflächen und Gebüsch aufeinander. Die Beringung hilft zu verstehen, wie Zugvögel diese Landschaft nutzen.",
-      "transport": "Fahren Sie vom Zentrum von Boğazkent in die Umgebung der Sahil Caddesi. Parken Sie erlaubt und beobachten Sie vom öffentlichen Weg aus. Halten Sie Zufahrten und den Stationseingang frei.",
+      "transport": "Fahren Sie vom Zentrum von Boğazkent in die Umgebung der İskele Caddesi. Parken Sie nur an erlaubten Stellen und beobachten Sie vom öffentlichen Weg aus. Halten Sie Zufahrten und den Stationseingang frei.",
       "viewpoint": "Suchen Sie aus der Distanz die Grenze zwischen Schilf und offenem Wasser ab. Nehmen Sie Wasser in den Vordergrund und verwenden Sie für Vögel ein Teleobjektiv.",
       "question": "Kann ich bei einer Beringung dabei sein?",
       "answer": "Achten Sie auf die Hinweise von Kuçeder zu organisierten Besuchen. Bleiben Sie bei eigener Beobachtung auf offenen öffentlichen Wegen.",
@@ -284,7 +284,7 @@
     "tr": {
       "management": "Acısu Caddesi No. 27’deki Bakanlık halk plajı tesisinin işletme ve ziyaretçi hizmetlerini TURAŞ yürütür.",
       "history": "Sorgun’daki günübirlik tesis, orman ve kıyı arasındaki turizm bölgesine ayrı bir halk plajı girişi ekler. Duş ve soyunma bölümleri, kıyıya inen açık yürüyüş hattını tamamlar.",
-      "transport": "Manavgat yönünden Sorgun–Titreyengöl bağlantısını izleyin. Acısu Caddesi No. 27’yi hedefleyin ve göle yürümek istiyorsanız plajdan çıktıktan sonra ayrı göl girişine yönelin.",
+      "transport": "Manavgat yönünden Sorgun–Titreyengöl bağlantısını izleyin. Bu sayfadaki plaj konumunu kullanın. Yalnızca kapı numarasını aramak sizi iç kesimlere yönlendirebilir. Göle yürümek istiyorsanız plajdan çıktıktan sonra ayrı göl girişine yönelin.",
       "viewpoint": "Kıyıdan tesis yönüne bakarak kum ile arka taraftaki ağaç çizgisini tek karede gösterin. Denizi çekmek için yürüyüş hattından kıyıya açılan geniş noktayı seçin.",
       "question": "Göl gezisi için hangi harita hedefini seçmeliyim?",
       "answer": "Göl için Titreyengöl’ü, denize giriş için Acısu Caddesi’ndeki Sorgun Halk Plajı’nı seçin. İki durak için ayrı giriş kullanılır.",
@@ -306,7 +306,7 @@
     "en": {
       "management": "TURAŞ runs the ministry’s public beach facility and visitor services at Acısu Caddesi No. 27.",
       "history": "This day-use facility adds a dedicated public beach entrance to the resort area between woodland and sea. Showers and changing areas accompany the open walkway to the shore.",
-      "transport": "Follow the Sorgun–Titreyengöl road from Manavgat. Set Acısu Caddesi No. 27 as your destination. For a lakeside walk, leave the beach facility and use the separate lake access.",
+      "transport": "Follow the Sorgun–Titreyengöl road from Manavgat. Use the beach marker on this page. Searching only for the street number can lead inland. For a lakeside walk, leave the beach facility and use the separate lake access.",
       "viewpoint": "Look back from the shore to frame the sand and the tree line behind the facility. For a sea view, choose a broad point where the walkway opens onto the beach.",
       "question": "Which map destination should I use for the lakeside walk?",
       "answer": "Choose Titreyengöl for the lake and Sorgun Public Beach on Acısu Caddesi for the sea. The two stops use separate entrances.",
@@ -328,7 +328,7 @@
     "de": {
       "management": "TURAŞ betreibt die öffentliche Strandanlage des Ministeriums an der Acısu Caddesi Nr. 27 und betreut die Besucherangebote.",
       "history": "Die Tagesanlage bietet im Feriengebiet zwischen Wald und Meer einen eigenen öffentlichen Strandzugang. Duschen und Umkleiden ergänzen den offenen Weg zum Ufer.",
-      "transport": "Folgen Sie von Manavgat aus der Verbindung Sorgun–Titreyengöl zur Acısu Caddesi Nr. 27. Für den Uferweg verlassen Sie die Strandanlage und nutzen den eigenen Seezugang.",
+      "transport": "Folgen Sie von Manavgat aus der Verbindung Sorgun–Titreyengöl. Nutzen Sie den Strandpunkt auf dieser Seite. Die Hausnummer allein kann ins Landesinnere führen. Für den Uferweg verlassen Sie die Strandanlage und nutzen den eigenen Seezugang.",
       "viewpoint": "Blicken Sie vom Ufer zurück und nehmen Sie Sand und Baumlinie hinter der Anlage gemeinsam auf. Für den Meerblick eignet sich die breite Öffnung des Weges zum Strand.",
       "question": "Welches Kartenziel nehme ich für den Seespaziergang?",
       "answer": "Wählen Sie für den See Titreyengöl und fürs Meer den Sorgun-Strand an der Acısu Caddesi. Beide Ziele haben eigene Zugänge.",

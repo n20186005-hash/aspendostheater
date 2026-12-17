@@ -1025,7 +1025,7 @@
   {
     "slug": "bogazkent-kus-cenneti",
     "district": "Serik",
-    "area": "Boğazkent, Sahil Caddesi çevresi",
+    "area": "Boğazkent, İskele Caddesi",
     "kind": "nature",
     "source": "https://kuceder.org/faaliyetlerimiz/kus-halkalama/",
     "manager": null,
@@ -1038,19 +1038,19 @@
       "name": "Boğazkent Kuş Cenneti",
       "intro": "Köprüçay çevresindeki sazlık ve su yüzeyleri Avrupa ile Afrika arasındaki göç güzergâhında kuşlara dinlenme ve beslenme alanı sağlar.",
       "highlight": "Açık bir noktadan saz sınırını ve su yüzeyini dürbünle tarayın. Kuşları yaklaştırmaya çalışmadan, varsa teleobjektifle çekin.",
-      "route": "Sahil Caddesi çevresinde açık kamusal yolu kullanın. Setlere, sazlıklara ve araştırma istasyonuna girmeden çevreyi gözlemleyin. Halkalama istasyonuna ziyaret için Kuçeder’in duyurularına bakın."
+      "route": "Harita Boğazkent İskelesi’ni gösterir. İskele Caddesi çevresindeki açık kamu yollarından gözlem yapın. Setlere, sazlıklara ve araştırma istasyonuna girmeden çevreyi gözlemleyin. Halkalama istasyonuna ziyaret için Kuçeder’in duyurularına bakın."
     },
     "en": {
       "name": "Boğazkent Wetlands",
       "intro": "Reeds and open water around the Köprüçay offer feeding and resting habitat along the migration route between Europe and Africa.",
       "highlight": "Scan the reed edge and open water with binoculars from a clear viewpoint. Use a long lens if you have one and give the birds space.",
-      "route": "Use open public roads around Sahil Caddesi. Watch from outside the reedbeds, embankments and research station. Check Kuçeder’s notices for any organized station visit."
+      "route": "The map marks Boğazkent Pier as a reference point. Use open public paths near İskele Caddesi. Stay clear of reed beds, embankments and the research station. Check Kuçeder’s notices for any organized station visit."
     },
     "de": {
       "name": "Feuchtgebiet Boğazkent",
       "intro": "Schilf und offene Wasserflächen am Köprüçay bieten Rast- und Nahrungsplätze auf der Zugroute zwischen Europa und Afrika.",
       "highlight": "Suchen Sie Schilfrand und Wasserfläche von einem freien Standort mit dem Fernglas ab. Fotografieren Sie mit einem Teleobjektiv und halten Sie Abstand zu den Vögeln.",
-      "route": "Bleiben Sie im Bereich der Sahil Caddesi auf offenen öffentlichen Wegen. Beobachten Sie von außerhalb der Dämme, Schilfbestände und Forschungsstation. Hinweise zu organisierten Besuchen veröffentlicht Kuçeder."
+      "route": "Die Karte markiert den Anleger Boğazkent als Orientierungspunkt. Bleiben Sie auf öffentlichen Wegen an der İskele Caddesi. Halten Sie Abstand zu den Dämmen, dem Schilf und der Forschungsstation. Hinweise zu organisierten Besuchen veröffentlicht Kuçeder."
     }
   },
   {
@@ -1058,7 +1058,7 @@
     "district": "Manavgat",
     "area": "Gündoğdu Mahallesi",
     "kind": "beach",
-    "source": "https://www.manavgat.bel.tr/guncel-haberler/manavgat-belediyesi-gundogdu-halk-plaji-acildi",
+    "source": "https://www.dha.com.tr/yerel-haberler/antalya/manavgat/manavgat-belediyesi-gundogdu-halk-plaji-acildi-2499746",
     "manager": "Manavgat Belediyesi",
     "photo": {
       "url": "https://www.manavgat.bel.tr/guncel-haberler/manavgat-belediyesi-gundogdu-halk-plaji-acildi",

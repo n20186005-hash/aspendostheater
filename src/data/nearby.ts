@@ -27,9 +27,13 @@ export function mapSearch(place: string, district: string) {
 }
 
 export function attractionMap(place: NearbyPlace) {
+  // TÜRÇEV beach record 2212. The postal address alone resolves inland.
+  if (place.slug === 'sorgun-halk-plaji') return 'https://www.google.com/maps/search/?api=1&query=36.752909%2C31.442462';
+  // Riverside landmark for the observation area, never the restricted ringing station.
+  if (place.slug === 'bogazkent-kus-cenneti') return 'https://www.google.com/maps/search/?api=1&query=Bo%C4%9Fazkent%20%C4%B0skelesi%2C%20Serik&query_place_id=ChIJp1ddDqtmwxQRCpfnEhTtfPI';
   if (place.slug === 'oluk-kopru') {
     // The bridge shares its coordinates with the separately named rafting start.
-    return 'https://www.google.com/maps/search/?api=1&query=37.19197%2C31.18103';
+    return 'https://www.google.com/maps/search/?api=1&query=37.191973%2C31.181033';
   }
   return nearbyGooglePlace(place.slug) ?? mapSearch(place.tr.name, `${place.area}, ${place.district}, Antalya`);
 }
