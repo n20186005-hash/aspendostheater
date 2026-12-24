@@ -354,7 +354,7 @@ export const tr: SiteContent = {
     ]
   },
   "footer": {
-    "disclaimer": "Bağımsız, resmî olmayan, kâr amacı gütmeyen turizm ve eğitici gezi rehberi. Bakanlık, örenyeri veya etkinlik işletmecisiyle bağlantılı değildir. Değişebilen giriş ve hizmet koşullarını sorumlu sağlayıcıdan öğrenin.",
+    "disclaimer": "Bağımsız, resmî olmayan, turizm ve eğitici gezi rehberi. Bakanlık, örenyeri veya etkinlik işletmecisiyle bağlantılı değildir. Değişebilen giriş ve hizmet koşullarını sorumlu sağlayıcıdan öğrenin.",
     "locationLabel": "Konum",
     "directions": "Yol tarifi al ↗",
     "links": {

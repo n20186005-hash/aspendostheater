@@ -354,7 +354,7 @@ export const de: SiteContent = {
     ]
   },
   "footer": {
-    "disclaimer": "Unabhängiger, inoffizieller, nicht gewinnorientierter touristischer Bildungsreiseführer; ohne Verbindung zum Ministerium, zur Ausgrabungsstätte oder einem Veranstalter. Eintritt und veränderliche Dienste bei den zuständigen Anbietern bestätigen.",
+    "disclaimer": "Unabhängiger, inoffizieller, touristischer Bildungsreiseführer; ohne Verbindung zum Ministerium, zur Ausgrabungsstätte oder einem Veranstalter. Eintritt und veränderliche Dienste bei den zuständigen Anbietern bestätigen.",
     "locationLabel": "Lage",
     "directions": "Route anzeigen ↗",
     "links": {
