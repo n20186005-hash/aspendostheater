@@ -354,7 +354,7 @@ export const en: SiteContent = {
     ]
   },
   "footer": {
-    "disclaimer": "Independent, unofficial, nonprofit tourism and educational guide; not affiliated with the Ministry, the archaeological site or an event operator. Conditions can change: verify admission and services with the responsible provider.",
+    "disclaimer": "Independent, unofficial tourism and educational guide; not affiliated with the Ministry, the archaeological site or an event operator. Conditions can change: verify admission and services with the responsible provider.",
     "locationLabel": "Location",
     "directions": "Get directions ↗",
     "links": {
