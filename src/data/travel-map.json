@@ -1,0 +1,257 @@
+{
+  "tr": {
+    "title": "Aspendos gezi haritası – Serik’ten 5 rota",
+    "heading": "Aspendos ve çevresi için beş rotalı gezi haritası",
+    "description": "Serik’ten çıkın, 15 durak arasından rotanızı seçin. Aspendos, şelaleler ve kıyı için sürüş sürelerini ve girişleri karşılaştırın.",
+    "intro": "Aspendos’a en yakın köprüyle Selge yolundaki köprü aynı akarsu üzerindedir. Bir sabahınız varsa tiyatroyu ve aşağıdaki köprüyü seçin. Bir gününüz varsa antik kentler, su kenarı, plajlar, çocuklarla Lara veya Toros köyleri arasından tek renk seçin.",
+    "caption": "Kuzey yukarıda. Numaralar gezi sırasını gösterir. Şema ölçekli değildir.",
+    "timing": "Serik merkezden araçla gidiş dönüş. İlk süre yol, ikincisi ziyaret içindir. Toplama mola ve park payı dahildir. Trafiği ve dönüşü yola çıkarken kontrol edin.",
+    "key": "Yol • ziyaret",
+    "min": "dk",
+    "hour": "sa.",
+    "tips": "Yola çıkmadan",
+    "faq": "Sık sorulanlar",
+    "routes": [
+      {
+        "name": "Antik kentler",
+        "note": "Taş işçiliğine meraklıysanız batıdan doğuya ilerleyin. İki ören yerinin gişesini ayrı kontrol edin. Öğle molasını Aksu’da verin. Köprüden Serik’e 15–25 dk ayırın.",
+        "stops": [
+          "Açılışta sütunlu caddeyi izleyin. Giriş ücretli. Restorasyon duyurusundaki tiyatroyu programa almayın.",
+          "Öğleden sonra gişe kapanmadan girin. Ören yeri biletiyle önce sahne cephesini inceleyin, sonra yalnız açık patikalardan yukarı çıkın.",
+          "Gün ışığında köprü başından kemerleri sayın. Rezervasyonsuz dış görünüm için suya inmeyin."
+        ]
+      },
+      {
+        "name": "Şelaleden göle",
+        "note": "Kuş gözlemi için dürbün alın. Tekne ayırtmadan üç farklı su yüzeyini izleyebilirsiniz. Göl yolu kapalıysa sahile geçin. Dönüş 50–75 dk.",
+        "stops": [
+          "Sabah giriş ücretini kontrol edin. Seyir alanında suyun geniş eşikten yayılışını izleyin.",
+          "Öğle öncesi açık kıyı yolundan sessizce gidip dönün. Rezervasyon gerekmez, sazlığa girmeyin.",
+          "Öğleden sonra halk plajında dalgaları izleyin. Sezonluk hizmet tarifesine bakın."
+        ]
+      },
+      {
+        "name": "Kıyı boyunca",
+        "note": "Kısa kıyı yürüyüşleri için her defasında ana yola dönün. Otel arazisinden kestirme yok. Şezlong kiralamadan önce tarifeyi sorun. Son plajdan dönüş 30–50 dk.",
+        "stops": [
+          "Sabah Günübirlik Caddesi’ndeki halk girişini kullanın. Ek hizmetler ücretli olabilir.",
+          "Öğle öncesi belediye plajındaki rampayı kontrol edin. Yürüyüş için rezervasyon gerekmez.",
+          "Sıcak geçince halka açık girişten kısa yürüyüş yapın. Otopark ücretini tabeladan kontrol edin."
+        ]
+      },
+      {
+        "name": "Çocuklarla Lara",
+        "note": "Kısa dikkat süreleri için kum heykellerini oyuna çevirin. Giriş saatini ve çocuk ücretini önceden sorun. Gölge yoksa plajı atlayın. Dönüş 45–70 dk.",
+        "stops": [
+          "Sabah parkta korkuluğun gerisinden denize düşen suyu izleyin. Seyir için rezervasyon yok.",
+          "Öğle sıcağından önce ücretli açık hava sergisini dolaşın. Heykellere dokunmayın.",
+          "Serin saatte halk plajına geçin. Hizmet ücretlerini kontrol edin ve çocukları su kenarında yalnız bırakmayın."
+        ]
+      },
+      {
+        "name": "Toros köy yolu",
+        "note": "Virajlı dağ yollarına alışkın sürücüler için. Beşkonak’ta dönüş yakıtını kontrol edin. Rafting rezervasyonu gerekmez. Hava bozulursa köprüden dönün. Selge’den dönüş 90–130 dk.",
+        "stops": [
+          "Sabah Beşkonak tarafında açık piknik alanı seçin. Park girişini ve kullanım bedelini kontrol edin.",
+          "Öğle öncesi kemeri yaklaşımdan görün. Rezervasyon yok. Dar geçitte durmayın.",
+          "Öğleden sonra 13 km’lik tırmanışın sonunda Altınkaya’da geçişi kapatmadan park edin. Giriş koşullarını yerinde sorun."
+        ]
+      }
+    ],
+    "advice": [
+      "Yazın öğle sıcağında gölgede dinlenin, su taşıyın. İlkbahar ve sonbaharda yağış sonrası taş basamaklara dikkat edin. Kırmızı bayrakta denize girmeyin.",
+      "Pasaport ve vize koşullarını kontrol edin. Sigorta, bilet ve haritayı çevrimdışı saklayın. Kartın yanında lira, uygun priz adaptörü ve mobil veri planlayın. Köylerde fotoğraf için izin alın. Acil çağrı 112."
+    ],
+    "questions": [
+      {
+        "q": "Serik’ten iki saat yeter mi?",
+        "a": "Yalnız tiyatro için her yöne 15–25 dk ayırın. Gişede sıra varsa üst kent ve köprüyü bırakın."
+      },
+      {
+        "q": "Ören yeri biletiyle operaya girebilir miyim?",
+        "a": "Gösteri için ayrıca programı ve bilet koşullarını kontrol edin. Tarihi seçerken dönüş aracını da ayarlayın."
+      },
+      {
+        "q": "Arabasız hangi rota kolay?",
+        "a": "Serik’ten tiyatroya gidiş dönüş taksi fiyatını önceden sorun. Selge’ye son anda araç bulmaya güvenmeyin."
+      },
+      {
+        "q": "Bebek arabasıyla hangi durağı seçelim?",
+        "a": "Boğazkent rampasının açık olduğunu gününde teyit edin. Kumda ilerlemek zor olabilir. Tiyatro basamakları için dönüşümlü gezin."
+      }
+    ],
+    "sources": "Giriş ve güvenlik",
+    "sea": "Deniz",
+    "heat": "Sıcak"
+  },
+  "en": {
+    "title": "Aspendos travel map – 5 routes from Serik",
+    "heading": "Aspendos and beyond in five mapped day trips",
+    "description": "Choose one of five trips from Serik. Compare driving times, entry checks and 15 stops from Aspendos Theatre to the beaches of Antalya.",
+    "intro": "Two bridges cross the same river. The one near the theatre fits a short morning, while Oluk Bridge belongs to a mountain day. Pick one colour for ruins, wildlife, beaches, a family outing in Lara or a drive into the Taurus villages.",
+    "caption": "North is up. Numbers give the visiting order. Sketch only, not to scale.",
+    "timing": "Drive from central Serik and back. Each stop shows estimated drive time, then time on site. Totals allow for parking and breaks. Check traffic and the return leg before setting out.",
+    "key": "Drive • visit",
+    "min": "min",
+    "hour": "h",
+    "tips": "Before you go",
+    "faq": "Common questions",
+    "routes": [
+      {
+        "name": "Ancient cities",
+        "note": "For a close look at masonry, go west first and work east. Check both box offices separately and break for lunch in Aksu. Allow 15–25 min back from the bridge.",
+        "stops": [
+          "At opening follow the colonnaded street. Budget for admission and skip the theatre covered by the restoration notice.",
+          "Arrive before the afternoon ticket cut-off. With site admission start at the stage façade, then take only open paths uphill.",
+          "In daylight count the arches from the approach. No booking for this exterior view. Stay above the bank."
+        ]
+      },
+      {
+        "name": "Falls to lake",
+        "note": "Bring binoculars for birds. Compare spray, still water and surf without booking a boat. If the lakeside path closes, go straight to the beach. Return in 50–75 min.",
+        "stops": [
+          "Check the morning entry fee and watch the river fan across the ledge from the viewing area.",
+          "Before lunch retrace the public shore path quietly. No booking. Keep out of the reeds.",
+          "After lunch watch the breakers from the public beach. Check seasonal service prices."
+        ]
+      },
+      {
+        "name": "Along the coast",
+        "note": "For short shore walks return to the main road each time. Avoid shortcuts through resorts. Ask for rates before renting loungers. Drive back in 30–50 min.",
+        "stops": [
+          "In the morning use the public entrance on Günübirlik Caddesi. Extras may cost more.",
+          "Before lunch check the municipal beach ramp on arrival. No booking for the walk.",
+          "When it cools, walk out and back from the public entrance. Check posted parking charges."
+        ]
+      },
+      {
+        "name": "Lara with children",
+        "note": "Give younger children a sculpture to spot. Check entry times and child prices before committing. Skip the beach if shade is scarce. Allow 45–70 min back.",
+        "stops": [
+          "Start in the morning behind the park railings where the falls meet the sea. No viewing reservation.",
+          "Tour the ticketed outdoor exhibition before midday heat. Leave the sand figures untouched.",
+          "Use the public beach in cooler hours. Check service fees and keep children within reach near water."
+        ]
+      },
+      {
+        "name": "Taurus village road",
+        "note": "For confident mountain drivers. Check fuel at Beşkonak. No rafting booking needed. Turn back at the bridge if weather deteriorates. Allow 90–130 min for the return from Selge before dark.",
+        "stops": [
+          "In the morning pick an open picnic area on the Beşkonak side. Check park access and day fees.",
+          "Before lunch view the arch from the approach without booking. Keep the narrow crossing clear.",
+          "After the 13 km climb park clear of village lanes in Altınkaya. Ask about afternoon access before walking to the ruins."
+        ]
+      }
+    ],
+    "advice": [
+      "In summer take water and a shaded midday break. In spring and autumn watch for slippery stone after rain. Stay out of the sea under a red flag.",
+      "Check passport and visa rules. Save insurance, tickets and maps offline. Bring a card and some lira, check your plug adapter and mobile data, and ask before photographing villagers. Emergency number 112."
+    ],
+    "questions": [
+      {
+        "q": "Can I go in two hours from Serik?",
+        "a": "Allow 15–25 minutes each way for the theatre alone. If there is a queue, leave the upper city and bridge for another day."
+      },
+      {
+        "q": "Does daytime entry cover the opera?",
+        "a": "Check the performance listing and separate ticket terms before choosing a date. Arrange a late pickup at the same time."
+      },
+      {
+        "q": "Which trip works without a car?",
+        "a": "Agree a return taxi fare from Serik to the theatre first. Avoid relying on a last-minute ride from Selge."
+      },
+      {
+        "q": "Which stop should we try with a buggy?",
+        "a": "Check that the Boğazkent ramp is open that day. Sand can still be difficult. Take turns exploring the theatre steps."
+      }
+    ],
+    "sources": "Admission and safety",
+    "sea": "Sea safety",
+    "heat": "Heat"
+  },
+  "de": {
+    "title": "Aspendos-Karte – 5 Ausflüge ab Serik",
+    "heading": "Aspendos und Umgebung auf fünf Tagesrouten",
+    "description": "Wählen Sie ab Serik eine von fünf Touren. Vergleichen Sie Fahrzeiten und Einlass für 15 Ziele vom Theater in Aspendos bis zur Küste.",
+    "intro": "Zwei Brücken überspannen denselben Fluss. Die Brücke am Theater passt in einen Vormittag, die Oluk-Brücke in einen Bergtag. Wählen Sie eine Farbe für Antike, Natur, Strände, einen Familienausflug nach Lara oder die Dörfer im Taurus.",
+    "caption": "Norden ist oben. Die Zahlen zeigen die Reihenfolge. Skizze ohne Maßstab.",
+    "timing": "Hin und zurück ab Serik Zentrum mit dem Auto. Die erste Zeit pro Halt gilt für die Fahrt, die zweite für den Besuch. Die Richtwerte enthalten im Tagesbudget Pausen und Parken. Prüfen Sie Verkehr und Rückweg vor Abfahrt.",
+    "key": "Fahrt • Besuch",
+    "min": "min",
+    "hour": "Std.",
+    "tips": "Vor der Abfahrt",
+    "faq": "Häufige Fragen",
+    "routes": [
+      {
+        "name": "Antike Städte",
+        "note": "Für Freunde antiker Baukunst lohnt der Start im Westen. Prüfen Sie beide Kassen getrennt und essen Sie in Aksu. Ab der Brücke bleiben 15–25 Minuten Rückfahrt.",
+        "stops": [
+          "Gehen Sie zur Öffnung durch die Säulenstraße. Eintritt einplanen. Lassen Sie das wegen Restaurierung gesperrte Theater aus.",
+          "Kommen Sie nachmittags vor Kassenschluss. Sehen Sie sich nach dem Einlass die Bühnenwand an und folgen Sie nur offenen Wegen bergauf.",
+          "Zählen Sie bei Tageslicht die Bögen vom Brückenkopf aus. Außenansicht ohne Buchung. Bleiben Sie oben."
+        ]
+      },
+      {
+        "name": "Vom Wasserfall zum See",
+        "note": "Nehmen Sie zur Vogelbeobachtung ein Fernglas mit. Gischt, Seespiegel und Brandung erleben Sie ohne Bootsbuchung. Bei gesperrtem Ufer direkt zum Strand. Rückfahrt 50–75 Min.",
+        "stops": [
+          "Prüfen Sie morgens den Eintritt und beobachten Sie von der Plattform, wie sich das Wasser über die breite Stufe verteilt.",
+          "Gehen Sie vormittags ohne Buchung am öffentlichen Ufer hin und zurück. Meiden Sie das Schilf.",
+          "Beobachten Sie nachmittags die Wellen am öffentlichen Strand. Prüfen Sie die Saisonpreise für Extras."
+        ]
+      },
+      {
+        "name": "An der Küste",
+        "note": "Kehren Sie nach jedem Strandspaziergang zur Hauptstraße zurück. Meiden Sie Abkürzungen durch Hotels. Fragen Sie vor der Liegenmiete nach Preisen. Rückfahrt 30–50 Min.",
+        "stops": [
+          "Nutzen Sie morgens den öffentlichen Zugang an der Günübirlik Caddesi. Extras können kostenpflichtig sein.",
+          "Prüfen Sie vormittags die Rampe am Gemeindestrand. Spaziergang ohne Buchung.",
+          "Gehen Sie bei nachlassender Hitze vom öffentlichen Zugang aus ein Stück am Meer entlang. Parktarif vor Ort prüfen."
+        ]
+      },
+      {
+        "name": "Lara mit Kindern",
+        "note": "Lassen Sie Kinder eine bestimmte Sandfigur suchen. Prüfen Sie Zeiten und Kinderpreise vorab. Fehlt Schatten, entfällt der Strand. Rückweg 45–70 Min.",
+        "stops": [
+          "Schauen Sie morgens hinter dem Parkgeländer zu, wie das Wasser ins Meer fällt. Keine Reservierung.",
+          "Besuchen Sie die Freiluftausstellung vor der Mittagshitze mit Eintrittskarte. Figuren bitte nicht berühren.",
+          "Nutzen Sie den öffentlichen Strand bei kühlerem Wetter. Zusatzkosten prüfen und am Wasser in Griffweite der Kinder bleiben."
+        ]
+      },
+      {
+        "name": "Dorfstraße im Taurus",
+        "note": "Für geübte Bergfahrer. Prüfen Sie in Beşkonak den Tank. Keine Raftingbuchung nötig. Bei Wetterumschwung an der Brücke umkehren. Ab Selge 90–130 Min. vor Dunkelheit einplanen.",
+        "stops": [
+          "Wählen Sie morgens einen offenen Picknickplatz bei Beşkonak. Parkzugang und Tagesgebühren prüfen.",
+          "Betrachten Sie vormittags den Bogen ohne Buchung von der Zufahrt aus. Die schmale Brücke frei halten.",
+          "Parken Sie nach 13 km Anstieg abseits der Dorfgassen von Altınkaya. Fragen Sie vor dem Nachmittagsrundgang nach den Zugangsregeln."
+        ]
+      }
+    ],
+    "advice": [
+      "Nehmen Sie im Sommer Wasser mit und pausieren Sie mittags im Schatten. Im Frühjahr und Herbst nach Regen auf glatte Stufen achten. Bei roter Flagge an Land bleiben.",
+      "Prüfen Sie Pass und Visum. Speichern Sie Versicherung, Tickets und Karten offline. Denken Sie an Karte, Lira, Steckdosenadapter und mobile Daten. Fragen Sie vor Porträts im Dorf um Erlaubnis. Notruf 112."
+    ],
+    "questions": [
+      {
+        "q": "Reichen zwei Stunden ab Serik?",
+        "a": "Planen Sie pro Strecke 15–25 Minuten allein fürs Theater ein. Bei Wartezeit Oberstadt und Brücke verschieben."
+      },
+      {
+        "q": "Gilt der Tageseintritt für die Oper?",
+        "a": "Prüfen Sie Spielplan und gesonderte Kartenbedingungen. Vereinbaren Sie bei der Terminwahl auch die späte Abholung."
+      },
+      {
+        "q": "Welche Tour geht ohne Auto?",
+        "a": "Vereinbaren Sie ab Serik einen Taxipreis für Hin- und Rückfahrt zum Theater. In Selge keine spontane Abholung voraussetzen."
+      },
+      {
+        "q": "Welcher Halt eignet sich mit Kinderwagen?",
+        "a": "Fragen Sie am Besuchstag nach der Rampe in Boğazkent. Sand bleibt schwierig. Wechseln Sie sich auf den Theaterstufen ab."
+      }
+    ],
+    "sources": "Eintritt und Sicherheit",
+    "sea": "Badesicherheit",
+    "heat": "Hitze"
+  }
+}

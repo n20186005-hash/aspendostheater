@@ -1,0 +1,140 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { locales, localeHref, type Locale } from '../../../i18n';
+import { existingPlaces, nearbyHref, nearbyTitles, places } from '../../../data/nearby';
+import { coastalHref, coastalRoute } from '../../../data/coastal-route';
+import { ATTRACTION } from '../../../data/site';
+import translations from '../../../data/travel-map.json';
+
+export function getStaticPaths() {
+  return locales.map(locale => ({
+    params: { language: locale === 'tr' ? undefined : locale },
+    props: { locale },
+  }));
+}
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const t = translations[locale];
+const path = nearbyHref(locale, 'aspendos-travel-map');
+function destination(slug: string) {
+  if (slug === 'aspendos') return { name: ATTRACTION.name[locale], href: localeHref(locale, '/') };
+  if (slug in existingPlaces) return {
+    name: existingPlaces[slug as keyof typeof existingPlaces][locale],
+    href: localeHref(locale, '/' + slug + '/'),
+  };
+  const place = places.find(p => p.slug === slug);
+  if (!place) throw new Error('Unknown destination ' + slug);
+  return { name: place[locale].name, href: nearbyHref(locale, slug) };
+}
+// Drive and visit budgets in minutes, followed by sketch coordinates.
+const plan: [string, string, [string, string, string, number, number][]][] = [
+  ["#913c25","6–8",[["perge","35–50","75–100",110,170],["aspendos","35–55","60–90",269,138],["eurymedon-koprusu","5–15","15–25",276,194]]],
+  ["#236039","5–7",[["manavgat-selalesi","45–65","35–50",398,212],["titreyengol","20–35","30–45",451,256],["sorgun-halk-plaji","10–20","30–50",390,280]]],
+  ["#075985","5–7",[["belek-halk-plaji","20–35","35–50",190,226],["bogazkent-halk-plaji","20–35","30–45",255,236],["gundogdu-halk-plaji","25–45","40–60",328,254]]],
+  ["#833468","5–7",[["asagi-duden","45–70","25–40",27,182],["sandland","15–25","45–70",80,207],["lara-plaji","5–15","30–45",135,226]]],
+  ["#754405","6–8",[["koprulu-kanyon","60–90","40–60",316,92],["oluk-kopru","10–25","15–25",278,53],["selge","30–45","45–70",218,32]]],
+];
+const routes = plan.map(([color, hours, points], i) => {
+  const copy = t.routes[i]!;
+  return { color, hours, name: copy.name, note: copy.note,
+    line: points.map(p => p[3] + ',' + p[4]).join(' '),
+    stops: points.map(([slug, drive, visit, x, y], j) => ({
+      ...destination(slug), drive, visit, x, y, number: 3*i+j+1, text: copy.stops[j],
+    })),
+  };
+});
+const sources = [
+  ['Aspendos','https://muze.gov.tr/muze-detay?distId=ASP&sectionId=ASP01'],
+  ['Perge','https://muze.gov.tr/muze-detay?DistId=PRG&SectionId=PRG01&photos='],
+  ['Aspendos · Opera','https://operabale.gov.tr/festivaller-yarismalar/festivaller/6'],
+  ['Selge','https://antalya.ktb.gov.tr/TR-317582/selge.html'],
+  ['Sandland','https://www.sandlandantalya.com/en/visiting-hours/'],
+  ['Belek','https://ktbhalkplajlari.com/belek-antalya/'],
+  [t.sea,'https://www.gov.uk/foreign-travel-advice/turkey/safety-and-security'],
+  [t.heat,'https://konyasehir.saglik.gov.tr/TR-1327383/hastanemizin-acil-tip-klinigi-hekimlerinden-doc-dr-demet-acar-asiri-sicaklarin-saglik-uzerine-etkileri-hakkinda-onemli-bilgilendirmelerde-bulundu.html'],
+  ['112','https://112.gov.tr/'],
+] as const;
+const schema = [{
+  '@context':'https://schema.org', '@type':'FAQPage',
+  mainEntity:t.questions.map(({q,a})=>({'@type':'Question',name:q,acceptedAnswer:{'@type':'Answer',text:a}})),
+}];
+---
+<BaseLayout {locale} {path} title={t.title} description={t.description} ogTitle={t.heading} ogDescription={t.description} {schema}>
+  <section class="bg-[#28382d] py-16 text-white">
+    <div class="shell">
+      <a class="underline" href={nearbyHref(locale)}>← {nearbyTitles[locale]}</a>
+      <h1 class="display mt-6 text-4xl md:text-6xl">{t.heading}</h1>
+      <p class="mt-6 max-w-3xl leading-8">{t.intro}</p>
+    </div>
+  </section>
+  <article class="shell space-y-12 py-12">
+    <div class="grid items-center gap-6 lg:grid-cols-2">
+      <figure class="route-sketch">
+        <svg viewBox="0 0 480 340" width="480" height="340" role="img" aria-labelledby="sketch" class="h-auto w-full rounded-xl">
+          <title id="sketch">{t.heading} — {routes.map(r=>r.stops.map(s=>s.number+' '+s.name).join(', ')).join(' / ')}</title>
+          <rect width="480" height="340" fill="#f4e9d1"/>
+          <path fill="#b2dadd" d="M0 188Q42 230 150 238T310 268Q360 266 395 296L480 309V340H0Z"/>
+          <path fill="#d5dbbb" d="M64 100L117 32L134 64L170 20L210 82L235 64L250 109ZM316 97L351 36L378 68L410 17L481 113Z"/>
+          <path fill="none" stroke="#75adbb" stroke-width="5" d="M312 0Q251 72 301 111Q276 143 278 183T269 254"/>
+          <path fill="#28382d" d="M28 56L39 15L50 56L39 47Z"/>
+          <g font-size="19" fill="#28382d" font-weight="bold">
+            <text x="68" y="141">Perge</text><text x="302" y="150">Aspendos</text>
+            <text x="159" y="183">• Serik</text><text x="111" y="40">Selge</text>
+            <text x="24" y="258">Lara</text><text x="168" y="278">Belek</text>
+            <text x="332" y="329">Sorgun</text>
+          </g>
+          {routes.map(r=><g fill={r.color}>
+            <polyline points={r.line} stroke={r.color} stroke-width="4" stroke-dasharray="6 4" fill="none"/>
+            {r.stops.map(s=><g>
+              <circle cx={s.x} cy={s.y} r="15" />
+              <text x={s.x} y={s.y+6} text-anchor="middle" fill="white" font-size="17" font-weight="bold">{s.number}</text>
+            </g>)}
+          </g>)}
+        </svg>
+        <figcaption class="mt-3">{t.caption}</figcaption>
+      </figure>
+      <div>
+        <p class="prose-copy">{t.timing}</p>
+        <nav class="mt-4 grid">
+          {routes.map((r,i)=><a href={'#route-'+i} class="flex items-center gap-3 underline">
+            <strong style={{color:r.color}}>{3*i+1}–{3*i+3}</strong> {r.name} · {r.hours} {t.hour}
+          </a>)}
+        </nav>
+      </div>
+    </div>
+    {routes.map((r,i)=><section id={'route-'+i} class="scroll-mt-28">
+      <h2 class="display text-3xl" style={{color:r.color}}>{r.name} · {r.hours} {t.hour}</h2>
+      <p class="prose-copy my-4">{r.note}</p>
+      <ol class="grid gap-4 lg:grid-cols-3">
+        {r.stops.map(s=><li class="stone-card rounded-xl p-5">
+          <h3 class="display text-2xl"><a href={s.href}>{s.number}. {s.name}</a></h3>
+          <p class="my-3 text-sm">{t.key}<br/>{s.drive} {t.min} • {s.visit} {t.min}</p>
+          <p class="prose-copy">{s.text}</p>
+        </li>)}
+      </ol>
+      {i===2 && <a href={coastalHref(locale)}>{coastalRoute[locale].title} →</a>}
+    </section>)}
+    <section class="space-y-4">
+      <h2 class="display text-3xl">{t.tips}</h2>
+      {t.advice.map(line=><p class="prose-copy">{line}</p>)}
+      <h3 class="display text-2xl">{t.sources}</h3>
+      <div class="flex flex-wrap gap-x-6">{sources.map(([name,url])=><a href={url}>{name} ↗</a>)}</div>
+    </section>
+    <section>
+      <h2 class="display text-3xl">{t.faq}</h2>
+      {t.questions.map(({q,a})=><div class="mt-6"><h3 class="text-xl font-semibold">{q}</h3><p class="prose-copy mt-2">{a}</p></div>)}
+    </section>
+  </article>
+</BaseLayout>
+<style>
+  .route-sketch { container-type:inline-size; min-width:0 }
+  @container (max-width: 410px) {
+    .route-sketch svg text { font: bold 24px Arial, sans-serif }
+    .route-sketch svg circle { r:21px }
+    .route-sketch svg text[text-anchor] { transform:translateY(2px) }
+  }
+  article, h1 { overflow-wrap:anywhere }
+  article a { display:flex; align-items:center; min-height:48px; text-decoration:underline }
+  a:focus-visible { outline:3px solid currentColor; outline-offset:3px }
+  @media(max-width: 40rem) { article a { width:100% } }
+</style>
