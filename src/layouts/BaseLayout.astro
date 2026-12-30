@@ -31,7 +31,41 @@ const { locale, path = '/', title, description, ogTitle, ogDescription, schema, 
 
 const dest=Astro.props.destination;
 const content = getContent(locale);
-const disclosure = {"en": {"title": "Privacy and external resources", "ga": "This site loads Google Analytics when the page opens for navigation statistics. It has no consent settings of its own and does not claim to be tracking-free. Google may receive technical information and use storage as part of its service.", "map": "The embedded map is a separate Google resource. Cloudflare hosting may add a performance beacon independently of Google Analytics; script presence alone does not prove a transmission in your visit.", "cache": "The service worker caches resources and visited pages in this browser for offline use; clear site data in your browser to remove them. We provide no accounts, contact forms, booking or ticket sales. Checked 26 October 2026."}, "tr": {"title": "Gizlilik ve dış kaynaklar", "ga": "Bu site sayfa açıldığında gezinme istatistikleri için Google Analytics yükler. Kendi onay ayarları yoktur; izlemesiz hizmet iddiasında bulunmaz. Google hizmetin işleyişi kapsamında teknik bilgi alabilir ve depolama kullanabilir.", "map": "Gömülü harita ayrı bir Google kaynağıdır. Cloudflare barındırması Google Analytics’ten bağımsız performans beacon’ı ekleyebilir; bir scriptin bulunması o ziyarette veri gönderildiğini tek başına kanıtlamaz.", "cache": "Service worker çevrimdışı kullanım için kaynakları ve ziyaret edilen sayfaları bu tarayıcıda önbelleğe alır; kaldırmak için tarayıcıdaki site verilerini temizleyin. Hesap, iletişim formu, rezervasyon veya bilet satışı sunmuyoruz. Kontrol: 26 Ekim 2026."}, "de": {"title": "Datenschutz und externe Ressourcen", "ga": "Diese Website lädt beim Seitenaufruf Google Analytics für Navigationsstatistiken. Sie hat keine eigene Einwilligungseinstellung und behauptet keine Trackingfreiheit. Google kann technische Informationen erhalten und im Rahmen des Dienstes Speicher verwenden.", "map": "Die eingebettete Karte ist eine getrennte Google-Ressource. Cloudflare-Hosting kann unabhängig von Google Analytics einen Performance-Beacon hinzufügen; ein vorhandenes Script allein beweist keine Übertragung beim Besuch.", "cache": "Der Service Worker speichert Ressourcen und besuchte Seiten im Browser für die Offlinenutzung; zum Entfernen die Website-Daten im Browser löschen. Keine Konten, Kontaktformulare, Buchungen oder Ticketverkäufe. Geprüft: 26. Oktober 2026."}}[locale];
+const disclosure = {
+  "en": {
+    "title": "Privacy and external resources",
+    "ga": "Google Analytics is off by default. If you allow it, Google may use cookies and receive page views and device information to measure site use. We save your choice in this browser. Change it here at any time. Withdrawing consent reloads pages running Analytics.",
+    "map": "The embedded map is a separate Google resource. Cloudflare hosting may add a performance beacon independently of Google Analytics; script presence alone does not prove a transmission in your visit.",
+    "cache": "The service worker caches resources and visited pages in this browser for offline use; clear site data in your browser to remove them. We provide no accounts, contact forms, booking or ticket sales.",
+    "allow": "Allow analytics",
+    "deny": "Decline or withdraw",
+    "on": "Analytics consent granted.",
+    "off": "Analytics off.",
+    "error": "Analytics off on this page. Your choice could not be saved. Clear site data to remove a previous choice."
+  },
+  "tr": {
+    "title": "Gizlilik ve dış kaynaklar",
+    "ga": "Google Analytics varsayılan olarak kapalıdır. İzin verirseniz Google, site kullanımını ölçmek için çerez kullanabilir, sayfa görüntülemeleri ve cihaz bilgilerini alabilir. Seçiminiz bu tarayıcıda saklanır. Buradan istediğiniz zaman değiştirebilirsiniz. İzninizi geri çektiğinizde Analytics kullanan sayfalar yeniden yüklenir.",
+    "map": "Gömülü harita ayrı bir Google kaynağıdır. Cloudflare barındırması Google Analytics’ten bağımsız performans beacon’ı ekleyebilir; bir scriptin bulunması o ziyarette veri gönderildiğini tek başına kanıtlamaz.",
+    "cache": "Service worker çevrimdışı kullanım için kaynakları ve ziyaret edilen sayfaları bu tarayıcıda önbelleğe alır; kaldırmak için tarayıcıdaki site verilerini temizleyin. Hesap, iletişim formu, rezervasyon veya bilet satışı sunmuyoruz.",
+    "allow": "Analize izin ver",
+    "deny": "Reddet veya izni geri çek",
+    "on": "Analiz izni verildi.",
+    "off": "Analiz kapalı.",
+    "error": "Bu sayfada analiz kapalı. Seçiminiz kaydedilemedi. Önceki seçimi kaldırmak için site verilerini temizleyin."
+  },
+  "de": {
+    "title": "Datenschutz und externe Ressourcen",
+    "ga": "Google Analytics ist standardmäßig ausgeschaltet. Mit Ihrer Einwilligung kann Google Cookies nutzen und Seitenaufrufe sowie Geräteinformationen zur Nutzungsanalyse erhalten. Ihre Wahl wird in diesem Browser gespeichert und lässt sich hier jederzeit ändern. Beim Widerruf werden Seiten mit laufender Analyse neu geladen.",
+    "map": "Die eingebettete Karte ist eine getrennte Google-Ressource. Cloudflare-Hosting kann unabhängig von Google Analytics einen Performance-Beacon hinzufügen; ein vorhandenes Script allein beweist keine Übertragung beim Besuch.",
+    "cache": "Der Service Worker speichert Ressourcen und besuchte Seiten im Browser für die Offlinenutzung; zum Entfernen die Website-Daten im Browser löschen. Keine Konten, Kontaktformulare, Buchungen oder Ticketverkäufe.",
+    "allow": "Analyse erlauben",
+    "deny": "Ablehnen oder widerrufen",
+    "on": "Einwilligung erteilt.",
+    "off": "Analyse aus.",
+    "error": "Analyse auf dieser Seite aus. Ihre Wahl konnte nicht gespeichert werden. Löschen Sie die Websitedaten, um eine frühere Wahl zu entfernen."
+  }
+}[locale];
 const site = Astro.site;
 const origin = site ? site.toString().replace(/\/$/, '') : '';
 const canonicalURL = site ? new URL(path, site).toString() : undefined;
@@ -91,13 +125,6 @@ const navItems = dest ? ['highlights','itinerary','visit','questions'].map((id,i
     {schema.map((item) => (
       <script type="application/ld+json" is:inline set:html={JSON.stringify(item)}></script>
     ))}
-    <script async is:inline src="https://www.googletagmanager.com/gtag/js?id=G-HXM22WWPKP"></script>
-    <script is:inline>
-      window.dataLayer = window.dataLayer || [];
-      function gtag() { dataLayer.push(arguments); }
-      gtag('js', new Date());
-      gtag('config', 'G-HXM22WWPKP', { anonymize_ip: true });
-    </script>
     <script is:inline>
       if ('serviceWorker' in navigator && (location.protocol === 'https:' || ['localhost', '127.0.0.1'].includes(location.hostname))) {
         window.addEventListener('load', function () {
@@ -188,9 +215,91 @@ const navItems = dest ? ['highlights','itinerary','visit','questions'].map((id,i
         {content.footer.photoCredit} {origin && <a href={`${origin}/`} class="underline decoration-white/20 underline-offset-4">{SITE_NAMES[locale]}</a>}
       </div>
       </>}
-      <section class="shell privacy-note" aria-labelledby="privacy-title"><h2 id="privacy-title">{disclosure.title}</h2><p>{disclosure.ga} <a class="underline" href="https://policies.google.com/privacy">Google</a></p><p>{disclosure.map} <a class="underline" href="https://developers.cloudflare.com/web-analytics/data-metrics/data-origin-and-collection/">Cloudflare</a></p><p>{disclosure.cache}</p></section>
+      <section class="shell privacy-note" aria-labelledby="privacy-title">
+        <h2 id="privacy-title">{disclosure.title}</h2>
+        <p>{disclosure.ga} <a class="underline" href="https://policies.google.com/privacy">Google</a></p>
+        <div id="analytics-choice" hidden>
+          <button type="button" id="analytics-allow">{disclosure.allow}</button>
+          <button type="button" id="analytics-deny">{disclosure.deny}</button>
+          <p role="status" data-on={disclosure.on} data-off={disclosure.off} data-error={disclosure.error}></p>
+        </div>
+        <p>{disclosure.map} <a class="underline" href="https://developers.cloudflare.com/web-analytics/data-metrics/data-origin-and-collection/">Cloudflare</a></p>
+        <p>{disclosure.cache}</p>
+      </section>
     </footer>
+    <script is:inline>
+      (() => {
+        const id = 'G-HXM22WWPKP';
+        const key = 'aspendos.analytics.v1';
+        const panel = document.getElementById('analytics-choice');
+        const status = panel.querySelector('[role=status]');
+        let started = false;
+        let failed = false;
+
+        function apply() {
+          let allowed = false;
+          try { allowed = !failed && localStorage.getItem(key) === 'allow'; }
+          catch { failed = true; }
+          window['ga-disable-' + id] = !allowed;
+          status.textContent = failed ? status.dataset.error : allowed ? status.dataset.on : status.dataset.off;
+          if (!allowed) {
+            for (const name of ['_ga', '_ga_HXM22WWPKP']) {
+              for (const domain of ['', '; Domain=aspendostheater.com']) {
+                try { document.cookie = name + '=; Path=/; Max-Age=0' + domain; } catch {}
+              }
+            }
+            if (started && !failed) location.reload();
+            return;
+          }
+          if (started) return;
+          started = true;
+          window.dataLayer = window.dataLayer || [];
+          window.gtag = function () { window.dataLayer.push(arguments); };
+          window.gtag('js', new Date());
+          window.gtag('config', id, { anonymize_ip: true, allow_google_signals: false, allow_ad_personalization_signals: false });
+          const script = document.createElement('script');
+          script.async = true;
+          script.src = 'https://www.googletagmanager.com/gtag/js?id=' + id;
+          document.head.appendChild(script);
+        }
+
+        function choose(value) {
+          try {
+            localStorage.setItem(key, value);
+            failed = localStorage.getItem(key) !== value;
+          } catch {
+            failed = true;
+            if (value === 'deny') {
+              try { localStorage.removeItem(key); failed = localStorage.getItem(key) !== null; } catch {}
+            }
+          }
+          apply();
+        }
+
+        document.getElementById('analytics-allow').onclick = () => choose('allow');
+        document.getElementById('analytics-deny').onclick = () => choose('deny');
+        window.addEventListener('storage', event => {
+          if (event.key === key || event.key === null) apply();
+        });
+        window.addEventListener('pageshow', event => { if (event.persisted) apply(); });
+        panel.hidden = false;
+        apply();
+      })();
+    </script>
   </body>
 </html>
 
 <style>header:has(.guide-head) ~ :is(main,footer){overflow-wrap:anywhere} header .guide-head{height:auto;min-height:5rem;padding-block:1rem;flex-wrap:wrap;overflow-wrap:anywhere} .guide-head svg{flex-shrink:0}</style>
+<style>
+  #analytics-choice button {
+    border: 1px solid currentColor;
+    border-radius: 1.5rem;
+    color: white;
+    min-height: 44px;
+    max-width: 100%;
+    margin: .25rem .5rem .25rem 0;
+    padding: .5rem 1rem;
+    cursor: pointer;
+  }
+  #analytics-choice button:focus-visible { outline: 3px solid #dfb68c; outline-offset: 3px; }
+</style>

@@ -14,6 +14,30 @@ interface Props {
 
 const { locale } = Astro.props;
 const c = getContent(locale);
+const dayTour = {
+  tr: {
+    title: 'Antalya çıkışlı rehberli günübirlik tur',
+    body: 'Perge, Aspendos Tiyatrosu ve Side’yi İngilizce rehberli bir grupla gezebilirsiniz. Giriş ücretlerinin fiyata dahil olup olmadığı seçtiğiniz pakete bağlıdır.',
+    action: 'Klook’ta tur fiyatlarına bak',
+    disclosure: 'Bu bağlantıdan rezervasyon yaparsanız komisyon alabiliriz. Klook bu bağlantı üzerinden yönlendirmeleri takip eder. Rezervasyon Klook’ta yapılır. Önce gizlilik politikasını, toplam ücreti ve iptal koşullarını inceleyin.',
+    solo: 'Bireysel ziyaret için resmî giriş bilgileri',
+  },
+  en: {
+    title: 'Guided day trip from Antalya',
+    body: 'Join an English-speaking guide and a group to visit Perge, Aspendos Theatre and Side. Whether admission fees are included depends on the package you choose.',
+    action: 'Check tour prices on Klook',
+    disclosure: 'We may earn a commission if you book through this link. Klook tracks referrals through this link. Bookings are made on Klook. Check its privacy policy, total fees and cancellation terms before booking.',
+    solo: 'Visiting independently? Check official admission details',
+  },
+  de: {
+    title: 'Geführter Tagesausflug ab Antalya',
+    body: 'Besuchen Sie Perge, das Theater von Aspendos und Side auf einer Gruppenreise mit englischsprachiger Führung. Ob die Eintrittsgelder enthalten sind, hängt vom gewählten Paket ab.',
+    action: 'Tourpreise bei Klook prüfen',
+    disclosure: 'Wenn Sie über diesen Link buchen, erhalten wir möglicherweise eine Provision. Klook erfasst Empfehlungen über diesen Link. Sie buchen bei Klook. Prüfen Sie zuvor die Datenschutzhinweise, Gesamtkosten und Stornobedingungen.',
+    solo: 'Auf eigene Faust unterwegs? Offizielle Eintrittsinformationen',
+  },
+}[locale];
+const tourUrl = 'https://affiliate.klook.com/redirect?aid=151162&aff_adid=1721736&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F11356-perge-aspendos-side-kursunlu-waterfalls-day-tour-antalya%2F';
 const crumbCount = c.crumbs.length;
 ---
 
@@ -100,6 +124,13 @@ const crumbCount = c.crumbs.length;
     <p class="eyebrow">{c.visit.eyebrow}</p>
     <h2 class="section-title mt-4">{c.visit.title}</h2>
   </div>
+  <aside class="aspendos-tour stone-card">
+    <h3 class="display text-3xl">{dayTour.title}</h3>
+    <p>{dayTour.body}</p>
+    <a class="tour-price" href={tourUrl} rel="sponsored">{dayTour.action}</a>
+    <p class="tour-disclosure">{dayTour.disclosure}</p>
+    <a class="tour-solo" href="https://muze.gov.tr/muze-detay?SectionId=ASP01&DistId=ASP">{dayTour.solo}</a>
+  </aside>
   <div class="mt-14 grid gap-5 md:grid-cols-2 lg:grid-cols-4">
     {c.visit.cards.map((card) => (
       <article class="stone-card p-7"><span class="eyebrow">{card.label}</span><h3 class="display mt-3 text-3xl">{card.title === 'Perge' ? <a href={localeHref(locale, '/perge/')}>{card.title}</a> : ['Köprülü Kanyon','Köprülü Canyon','Köprülü-Kanyon'].includes(card.title) ? <a href={localeHref(locale, '/koprulu-kanyon/')}>{card.title}</a> : card.title}</h3><p class="mt-3 text-sm leading-6 text-neutral-600">{card.body}</p></article>
@@ -254,3 +285,19 @@ const crumbCount = c.crumbs.length;
     </div>
   </div>
 </section>
+
+<style is:global>
+  .aspendos-tour { margin-top: 2rem; padding: clamp(1rem, 4vw, 2rem); line-height: 1.6; overflow-wrap: anywhere; }
+  .aspendos-tour p { max-width: 68ch; margin-top: .6rem; }
+  .aspendos-tour .tour-price {
+    display: flex; align-items: center; justify-content: center; text-align: center;
+    width: 100%; min-height: 64px; margin-top: 1rem; padding: .5rem 1rem;
+    background: var(--terracotta); color: white; border-radius: 2rem;
+    font-size: 18px; font-weight: 700; line-height: 1.25; text-decoration: none;
+  }
+  @media (min-width: 640px) { .aspendos-tour .tour-price { width: 320px; max-width: 100%; } }
+  .aspendos-tour .tour-price:hover { background: #74341e; }
+  .aspendos-tour a:focus-visible { outline: 3px solid #221e19; outline-offset: 4px; }
+  .aspendos-tour .tour-disclosure { font-size: .9375rem; }
+  .aspendos-tour .tour-solo { display: inline-block; margin-top: 1rem; text-decoration: underline; text-underline-offset: .2em; }
+</style>
